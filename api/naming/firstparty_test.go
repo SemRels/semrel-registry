@@ -11,7 +11,7 @@ import (
 
 func TestFirstPartyCanonicalMappings(t *testing.T) {
 	plugins := FirstPartyPlugins()
-	require.Len(t, plugins, 45)
+	require.Len(t, plugins, 54)
 	expected := []string{
 		"analyzer-conventional", "analyzer-default",
 		"condition-bitbucket-pipelines", "condition-circleci", "condition-generic",
@@ -20,10 +20,11 @@ func TestFirstPartyCanonicalMappings(t *testing.T) {
 		"hook-discord", "hook-email", "hook-exec", "hook-gitplugin", "hook-jira", "hook-matrix", "hook-slack", "hook-teams",
 		"packager-nfpm",
 		"provider-bitbucket", "provider-git", "provider-gitea", "provider-github", "provider-gitlab",
-		"publisher-crates", "publisher-docker", "publisher-generic-http", "publisher-npm", "publisher-oci", "publisher-pypi",
+		"publisher-crates", "publisher-docker", "publisher-generic-http", "publisher-gradle-plugin", "publisher-hex", "publisher-maven",
+		"publisher-npm", "publisher-nuget", "publisher-oci", "publisher-pubdev", "publisher-pypi", "publisher-rubygems", "publisher-vscode",
 		"updater-cargo", "updater-composer", "updater-docker", "updater-go", "updater-gradle",
-		"updater-helm", "updater-homebrew", "updater-maven", "updater-npm", "updater-nuget",
-		"updater-pubspec", "updater-python", "updater-replace", "updater-terraform",
+		"updater-helm", "updater-homebrew", "updater-maven", "updater-mix", "updater-npm", "updater-nuget",
+		"updater-pubspec", "updater-python", "updater-replace", "updater-ruby", "updater-terraform",
 	}
 
 	actual := make([]string, 0, len(plugins))
@@ -44,6 +45,25 @@ func TestFirstPartyCanonicalMappings(t *testing.T) {
 		require.True(t, ok)
 		assert.Equal(t, plugin, mapped)
 		assert.Contains(t, plugin.Aliases, plugin.Repository)
+	}
+}
+
+func TestPlannedPluginsUseTypedReferencesOnly(t *testing.T) {
+	for _, repo := range []string{
+		"publisher-gradle-plugin", "publisher-hex", "publisher-maven", "publisher-nuget", "publisher-pubdev", "publisher-rubygems", "publisher-vscode", "updater-mix", "updater-ruby",
+	} {
+		plugin, ok := ResolveFirstPartyRef("@semrel/" + repo)
+		require.True(t, ok, repo)
+		assert.Equal(t, repo, plugin.Name)
+		assert.Equal(t, []string{repo}, plugin.Aliases)
+	}
+	for ref, expected := range map[string]string{
+		"maven": "updater-maven", "@semrel/maven": "updater-maven",
+		"nuget": "updater-nuget", "@semrel/nuget": "updater-nuget",
+	} {
+		plugin, ok := ResolveFirstPartyRef(ref)
+		require.True(t, ok, ref)
+		assert.Equal(t, expected, plugin.Name)
 	}
 }
 
