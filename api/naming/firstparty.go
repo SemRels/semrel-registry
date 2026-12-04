@@ -25,10 +25,12 @@ var firstPartyRepositories = []string{
 	"hook-discord", "hook-email", "hook-exec", "hook-gitplugin", "hook-jira", "hook-matrix", "hook-slack", "hook-teams",
 	"packager-nfpm",
 	"provider-bitbucket", "provider-git", "provider-gitea", "provider-github", "provider-gitlab",
-	"publisher-crates", "publisher-docker", "publisher-generic-http", "publisher-npm", "publisher-oci", "publisher-pypi",
+	"publisher-crates", "publisher-docker", "publisher-generic-http", "publisher-gradle-plugin", "publisher-hex",
+	"publisher-maven", "publisher-npm", "publisher-nuget", "publisher-oci", "publisher-pubdev", "publisher-pypi",
+	"publisher-rubygems", "publisher-vscode",
 	"updater-cargo", "updater-composer", "updater-docker", "updater-go", "updater-gradle",
-	"updater-helm", "updater-homebrew", "updater-maven", "updater-npm", "updater-nuget",
-	"updater-pubspec", "updater-python", "updater-replace", "updater-terraform",
+	"updater-helm", "updater-homebrew", "updater-maven", "updater-mix", "updater-npm", "updater-nuget",
+	"updater-pubspec", "updater-python", "updater-replace", "updater-ruby", "updater-terraform",
 }
 
 // legacyShortTargets records the historical owner of every short first-party

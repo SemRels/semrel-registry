@@ -46,11 +46,20 @@ const OFFICIAL_PLUGINS = [
   { repo: 'updater-homebrew', name: 'homebrew', category: 'updater', description: 'Homebrew formula updater', tags: ['formula', 'homebrew', 'updater'] },
   { repo: 'updater-terraform', name: 'terraform', category: 'updater', description: 'Terraform module updater', tags: ['terraform', 'modules', 'updater'] },
   { repo: 'updater-replace', name: 'replace', category: 'updater', description: 'Generic regex and literal file updater', tags: ['files', 'replace', 'updater'] },
+  { repo: 'updater-ruby', name: 'ruby', category: 'updater', description: 'Ruby gem version updater', tags: ['ruby', 'updater'], canonicalOnly: true },
+  { repo: 'updater-mix', name: 'mix', category: 'updater', description: 'Elixir Mix project version updater', tags: ['elixir', 'mix', 'updater'], canonicalOnly: true },
   { repo: 'packager-nfpm', name: 'nfpm', category: 'packager', description: 'nFPM package builder for deb/rpm/apk artifacts', tags: ['nfpm', 'packager', 'linux'] },
   // The catalog entry is emitted only after sync validates a real release and its checksummed assets.
   { repo: 'publisher-docker', name: 'docker', category: 'publisher', description: 'Existing Docker image publisher', tags: ['publisher', 'docker', 'images', 'registry'] },
   { repo: 'publisher-oci', name: 'oci', category: 'publisher', description: 'OCI artifact publisher', tags: ['publisher', 'oci', 'registry'] },
-  { repo: 'publisher-generic-http', name: 'generic-http', category: 'publisher', description: 'Generic HTTP artifact publisher', tags: ['publisher', 'http', 'artifacts'] }
+  { repo: 'publisher-generic-http', name: 'generic-http', category: 'publisher', description: 'Generic HTTP artifact publisher', tags: ['publisher', 'http', 'artifacts'] },
+  { repo: 'publisher-maven', name: 'maven', category: 'publisher', description: 'Maven package publisher', tags: ['publisher', 'maven'], canonicalOnly: true },
+  { repo: 'publisher-nuget', name: 'nuget', category: 'publisher', description: 'NuGet package publisher', tags: ['publisher', 'nuget'], canonicalOnly: true },
+  { repo: 'publisher-pubdev', name: 'pubdev', category: 'publisher', description: 'Dart and Flutter package publisher', tags: ['publisher', 'dart', 'pubdev'], canonicalOnly: true },
+  { repo: 'publisher-rubygems', name: 'rubygems', category: 'publisher', description: 'Ruby gem publisher', tags: ['publisher', 'ruby', 'rubygems'], canonicalOnly: true },
+  { repo: 'publisher-hex', name: 'hex', category: 'publisher', description: 'Hex package publisher', tags: ['publisher', 'elixir', 'hex'], canonicalOnly: true },
+  { repo: 'publisher-gradle-plugin', name: 'gradle-plugin', category: 'publisher', description: 'Gradle plugin publisher', tags: ['publisher', 'gradle'], canonicalOnly: true },
+  { repo: 'publisher-vscode', name: 'vscode', category: 'publisher', description: 'Visual Studio Code extension publisher', tags: ['publisher', 'vscode'], canonicalOnly: true }
 ];
 const SEMVER_SOURCE = '(0|[1-9]\\d*)\\.(0|[1-9]\\d*)\\.(0|[1-9]\\d*)(?:-((?:0|[1-9]\\d*|\\d*[A-Za-z-][0-9A-Za-z-]*)(?:\\.(?:0|[1-9]\\d*|\\d*[A-Za-z-][0-9A-Za-z-]*))*))?(?:\\+([0-9A-Za-z-]+(?:\\.[0-9A-Za-z-]+)*))?';
 
@@ -289,7 +298,7 @@ function buildPluginEntry(spec, owner, repoMetadata, existingPlugin) {
   const aliases = [spec.repo];
   // Historical short references stay with their original typed plugin.
   const shortAliasOwners = { docker: 'updater-docker', npm: 'updater-npm' };
-  if (!shortAliasOwners[spec.name] || shortAliasOwners[spec.name] === spec.repo) {
+  if (!spec.canonicalOnly && (!shortAliasOwners[spec.name] || shortAliasOwners[spec.name] === spec.repo)) {
     aliases.push(`@semrel/${spec.name}`, spec.name);
   }
   aliases.sort();
