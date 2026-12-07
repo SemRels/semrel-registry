@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-05T11:31:41.182Z",
+  "generatedAt": "2026-12-07T08:34:46.183Z",
   "plugins": [
     {
       "namespace": "@semrel",
@@ -14633,6 +14633,44 @@
     },
     {
       "namespace": "@semrel",
+      "name": "updater-mix",
+      "aliases": [
+        "updater-mix"
+      ],
+      "description": "Elixir Mix project version updater",
+      "author": "semrel Authors",
+      "license": "Apache-2.0",
+      "category": "updater",
+      "repository": "https://github.com/SemRels/updater-mix",
+      "tags": [
+        "elixir",
+        "mix",
+        "updater"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "releaseDate": "2026-12-07T08:12:02Z",
+          "downloadUrl": "https://github.com/SemRels/updater-mix/releases/download/v0.1.0/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "f0a8d5f4d0535e34c04a591d1b4f2438ffe0dc4aa2cd8cbcaaa4b85f0b2db2aa",
+            "linux_arm64": "e6963ca9b7e7b763b02704e5209dae36e3a19fd5dfc4b3b6fad15706505c3655",
+            "darwin_amd64": "56965d25bd5fedd2b4fc4f658f978ea77df6c5fdab9b9041a32c853a9ca607f5",
+            "darwin_arm64": "3a5fd6b48326fda3ef0ebababa20f11852f6de8392ad6818c25bc002544a253e",
+            "windows_amd64": "717ef3742c3a135518023b8489d045cd7a04e7e7b79e8c9462d15f24f11a742e",
+            "windows_arm64": "fd748289ddd9677f7fb66c387ca86065a3440934c86317331ea0744c5fc6ba19"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.1.0 (2026-12-07)\n\n### Features\n\n* add Mix version updater\n\n### Other Changes\n\n* initialize plugin repository"
+        }
+      ]
+    },
+    {
+      "namespace": "@semrel",
       "name": "updater-npm",
       "aliases": [
         "@semrel/npm",
@@ -16155,6 +16193,43 @@
             "gRPCVersion": "v1"
           },
           "changelog": "**Full Changelog**: https://github.com/SemRels/updater-replace/commits/v0.1.0\n\n**Full Changelog**: https://github.com/SemRels/updater-replace/commits/v0.1.0\n\n**Full Changelog**: https://github.com/SemRels/updater-replace/commits/v0.1.0\n\n**Full Changelog**: https://github.com/SemRels/updater-replace/commits/v0.1.0\n\n**Full Changelog**: https://github.com/SemRels/updater-replace/commits/v0.1.0\n\n**Full Changelog**: https://github.com/SemRels/updater-replace/commits/v0.1.0\n\n**Full Changelog**: https://github.com/SemRels/updater-replace/commits/v0.1.0"
+        }
+      ]
+    },
+    {
+      "namespace": "@semrel",
+      "name": "updater-ruby",
+      "aliases": [
+        "updater-ruby"
+      ],
+      "description": "Ruby gem version updater",
+      "author": "semrel Authors",
+      "license": "Apache-2.0",
+      "category": "updater",
+      "repository": "https://github.com/SemRels/updater-ruby",
+      "tags": [
+        "ruby",
+        "updater"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "releaseDate": "2026-12-07T08:12:29Z",
+          "downloadUrl": "https://github.com/SemRels/updater-ruby/releases/download/v0.1.0/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "2ab191671625223bd0c2d32b60c2e60f60ac3c8449842c9a8cbf959ed7965e56",
+            "linux_arm64": "bacf1cb8bb4d6b34968c62666a25757bdfb4c65991ad2378eea6fc7d9ad7a5d6",
+            "darwin_amd64": "9a69077a73583f9bbf34575fa0ff3668d4a34fcecaa1df8bef9308e75f79b4e1",
+            "darwin_arm64": "457e3605f9fd9cb0c18fa37b068825f03dc45aded6684aa2836306a08c72888b",
+            "windows_amd64": "886dc53d371f6e88e51424712a9e2e94f6b6d1f6340660debd34ce9d9b0db38f",
+            "windows_arm64": "35530d95e340056dbb2baef137c5d07d9651e43aee59b7f9f7e42706b71708a1"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.1.0 (2026-12-07)\n\n### Features\n\n* add Ruby version updater\n\n### Other Changes\n\n* initialize plugin repository"
         }
       ]
     },
@@ -18543,6 +18618,155 @@
     },
     {
       "namespace": "@semrel",
+      "name": "publisher-gradle-plugin",
+      "aliases": [
+        "publisher-gradle-plugin"
+      ],
+      "description": "Gradle plugin publisher",
+      "author": "semrel Authors",
+      "license": "Apache-2.0",
+      "category": "publisher",
+      "repository": "https://github.com/SemRels/publisher-gradle-plugin",
+      "tags": [
+        "publisher",
+        "gradle"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "releaseDate": "2026-12-07T08:13:00Z",
+          "downloadUrl": "https://github.com/SemRels/publisher-gradle-plugin/releases/download/v0.1.0/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "4d7ac945c7b15dfe6f8d9e531f14f06281b1131653ef3605df182b8534397f13",
+            "linux_arm64": "97883f818afebedd51c5222571cb500e3f5a14bf9c9262db0516f87d9ae45d90",
+            "darwin_amd64": "fd884ed8fcadd81f3e64de21066ee96da657321711095ed7020f560dd1e79d40",
+            "darwin_arm64": "49453e5d657680a251634a70509cdb75b86974a98c479a0332dc7e52cc7c22fc",
+            "windows_amd64": "47b4ed38c587630bea1232bf733c3648b8ea02a31cd3e17cb07caa1703386ab7",
+            "windows_arm64": "508699f45bcc64978743251993bc2d59675afdcc036c65bdc8cbb62c56c838ef"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.1.0 (2026-12-07)\n\n### Features\n\n* add Gradle plugin publisher\n\n### Other Changes\n\n* initialize repository"
+        }
+      ]
+    },
+    {
+      "namespace": "@semrel",
+      "name": "publisher-hex",
+      "aliases": [
+        "publisher-hex"
+      ],
+      "description": "Hex package publisher",
+      "author": "semrel Authors",
+      "license": "Apache-2.0",
+      "category": "publisher",
+      "repository": "https://github.com/SemRels/publisher-hex",
+      "tags": [
+        "publisher",
+        "elixir",
+        "hex"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "releaseDate": "2026-12-07T08:13:44Z",
+          "downloadUrl": "https://github.com/SemRels/publisher-hex/releases/download/v0.1.0/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "a26feed51bbcc1eaf8d8b49e3facffed7128a6e94864b7eb78e73645166e4b42",
+            "linux_arm64": "17c33c630f5a631f9cd2f463e6d5065d962bfb33fda4ff48f75ac24b7344f9cb",
+            "darwin_amd64": "089c6bbb407d905430ccaef62f7325919fe81c592d39a6077429bcfd8b45e995",
+            "darwin_arm64": "93840b443432caa6c7f4331c1954ab81efd684560c6b0a26698b4756e9db07a1",
+            "windows_amd64": "fa1fb1d8b40bb2d3f1317bd66c7bd1f5114c089676404576aebfcbfc016dd797",
+            "windows_arm64": "2f56546d397ae0d0022d1dbb85fbd57e55cff87099c3e46c2c287c18acb6f909"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.1.0 (2026-12-07)\n\n### Features\n\n* add Hex publisher\n\n### Other Changes\n\n* initialize repository"
+        }
+      ]
+    },
+    {
+      "namespace": "@semrel",
+      "name": "publisher-maven",
+      "aliases": [
+        "publisher-maven"
+      ],
+      "description": "Maven package publisher",
+      "author": "semrel Authors",
+      "license": "Apache-2.0",
+      "category": "publisher",
+      "repository": "https://github.com/SemRels/publisher-maven",
+      "tags": [
+        "publisher",
+        "maven"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "releaseDate": "2026-12-07T08:12:22Z",
+          "downloadUrl": "https://github.com/SemRels/publisher-maven/releases/download/v0.1.0/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "28a5d8ee49b3d63489dfb62366fef7672def5f0dd38316cedc1da59dafbf54e6",
+            "linux_arm64": "7b5bf93edac885c483af3abbd32645e2134cc77160cda182c2785526734531c0",
+            "darwin_amd64": "073922125610c4e064674395ee15c9e45f1a2d6239c7db5819c9f7429ddbe861",
+            "darwin_arm64": "b1a29045634c8ecc00e6c4c356b74f31d11524637b955592a65276faba428766",
+            "windows_amd64": "3b062c0fd1f0961993a0813f675f5577d504463fe4175ce3e32f57cb2409bf34",
+            "windows_arm64": "4464693fbcdae038d9925a7d65ef3c5ffd18df61eeee75d1d8dc63d2b7d88521"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.1.0 (2026-12-07)\n\n### Features\n\n* add Maven publisher\n\n### Other Changes\n\n* initialize plugin repository"
+        }
+      ]
+    },
+    {
+      "namespace": "@semrel",
+      "name": "publisher-nuget",
+      "aliases": [
+        "publisher-nuget"
+      ],
+      "description": "NuGet package publisher",
+      "author": "semrel Authors",
+      "license": "Apache-2.0",
+      "category": "publisher",
+      "repository": "https://github.com/SemRels/publisher-nuget",
+      "tags": [
+        "publisher",
+        "nuget"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "releaseDate": "2026-12-07T08:12:41Z",
+          "downloadUrl": "https://github.com/SemRels/publisher-nuget/releases/download/v0.1.0/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "627360d6e30f0d38d65857832240045128a6d321a8f96d23ca8644f13afc17f0",
+            "linux_arm64": "499062f9aadba1a61d820392973add2b75afdaa4cc6db447dc5e37eb9c7fb469",
+            "darwin_amd64": "5e0f5825f3aa2d8cb9b0ccd8be82402f1bc2a4f4730cf08f75c2aa6fef3d9f8e",
+            "darwin_arm64": "5f8c2e1d7c3ea28e01f3f416b68e43c94083ccc272e54fb140536935375118b6",
+            "windows_amd64": "771b355c7d595d4c16bc5f91f1b916e7a1ec1e97c44f0d2708b76b78fad6ea57",
+            "windows_arm64": "327fdcf4d5a27c90c224222157f6c8bbad193f3c7939b1af73fd415587a8b1b7"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.1.0 (2026-12-07)\n\n### Features\n\n* add NuGet publisher\n\n### Other Changes\n\n* initialize repository"
+        }
+      ]
+    },
+    {
+      "namespace": "@semrel",
       "name": "publisher-oci",
       "aliases": [
         "@semrel/oci",
@@ -18996,6 +19220,119 @@
             "gRPCVersion": "v1"
           },
           "changelog": "**Full Changelog**: https://github.com/SemRels/publisher-oci/commits/v0.1.0"
+        }
+      ]
+    },
+    {
+      "namespace": "@semrel",
+      "name": "publisher-pubdev",
+      "aliases": [
+        "publisher-pubdev"
+      ],
+      "description": "Dart and Flutter package publisher",
+      "author": "semrel Authors",
+      "license": "Apache-2.0",
+      "category": "publisher",
+      "repository": "https://github.com/SemRels/publisher-pubdev",
+      "tags": [
+        "publisher",
+        "dart",
+        "pubdev"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "releaseDate": "2026-12-07T08:13:02Z",
+          "downloadUrl": "https://github.com/SemRels/publisher-pubdev/releases/download/v0.1.0/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "a8d12971c759fab73187e0cca8dcc7766ee33a01f6439acd75f79c6ded214cab",
+            "linux_arm64": "903a0699df9a161e4bfd8783a6afceb5af94a165d168504b74abaf9f7b901295",
+            "darwin_amd64": "a4a2d1d81734839732a631f6045901523a144bb565690c8fdd068063dc0375e0",
+            "darwin_arm64": "9754924ef6336d3e78a8349fe139ca2ee949ec2de8ebf8231da3455c7be847a6",
+            "windows_amd64": "451890b063ed69db7320a2a9bd3936f10e972418687f2b47683594a84c681839",
+            "windows_arm64": "94a65ded3957b9254e385211a673ec9f1d5a0e95661c11b6b5eab9ae4489f50a"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.1.0 (2026-12-07)\n\n### Features\n\n* add pub.dev publisher\n\n### Other Changes\n\n* initialize plugin repository"
+        }
+      ]
+    },
+    {
+      "namespace": "@semrel",
+      "name": "publisher-rubygems",
+      "aliases": [
+        "publisher-rubygems"
+      ],
+      "description": "Ruby gem publisher",
+      "author": "semrel Authors",
+      "license": "Apache-2.0",
+      "category": "publisher",
+      "repository": "https://github.com/SemRels/publisher-rubygems",
+      "tags": [
+        "publisher",
+        "ruby",
+        "rubygems"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "releaseDate": "2026-12-07T08:14:03Z",
+          "downloadUrl": "https://github.com/SemRels/publisher-rubygems/releases/download/v0.1.0/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "080d808eb823d4584d42476d7030f899d7dad90533a2e52168462ff7bc048d7f",
+            "linux_arm64": "56f6f8b3e4235be1e15af5d79c721faeb43e0185a16a3e1c3fd080aca55a1391",
+            "darwin_amd64": "9b1ab736e33141bae88002aadc84cb36cf6e825dbbf57e0d5c0d839b70ba086f",
+            "darwin_arm64": "8507bce25286049910987e9182598696651479beec25093f351a10646025c897",
+            "windows_amd64": "20cf687fdbc3626e1b4ba4a136e342e63bc3765a39f1218dbaf21cf0684c7248",
+            "windows_arm64": "9280f12424da807927cf9412f368be72675d086e3a61034f3bd3ff3a6ffcf81b"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.1.0 (2026-12-07)\n\n### Features\n\n* add RubyGems publisher\n\n### Other Changes\n\n* initialize plugin repository"
+        }
+      ]
+    },
+    {
+      "namespace": "@semrel",
+      "name": "publisher-vscode",
+      "aliases": [
+        "publisher-vscode"
+      ],
+      "description": "Visual Studio Code extension publisher",
+      "author": "semrel Authors",
+      "license": "Apache-2.0",
+      "category": "publisher",
+      "repository": "https://github.com/SemRels/publisher-vscode",
+      "tags": [
+        "publisher",
+        "vscode"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "releaseDate": "2026-12-07T08:13:39Z",
+          "downloadUrl": "https://github.com/SemRels/publisher-vscode/releases/download/v0.1.0/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "b1ebe3cd901d0443031bbae039979cf0d0e99d2d9bd17059ff495453c70ebb8b",
+            "linux_arm64": "de2fae3765936031197b6d26a2ebd031043be2cad677accd4f45af4f4683fad6",
+            "darwin_amd64": "22dfde3937aa84c4743ed298a391d7a0e482e66b0183ea0c3e1bdb3d065a2057",
+            "darwin_arm64": "53473ffaba638df601a129861f79eaee0f4ccf4aa3c97664fa66d12f23cc17d1",
+            "windows_amd64": "ab4b0a6abbcd666a14c18fc238dac28ada25da0499cb313bd90bf9fc8e5b3078",
+            "windows_arm64": "5b4263d00e0843246424f93973a3bc458d249c7fe4c22aac837cb1273cf8db7d"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.1.0 (2026-12-07)\n\n### Features\n\n* add VS Code publisher\n\n### Other Changes\n\n* initialize repository"
         }
       ]
     }

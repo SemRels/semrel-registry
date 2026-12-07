@@ -63,6 +63,19 @@ const OFFICIAL_PLUGINS = [
 ];
 const SEMVER_SOURCE = '(0|[1-9]\\d*)\\.(0|[1-9]\\d*)\\.(0|[1-9]\\d*)(?:-((?:0|[1-9]\\d*|\\d*[A-Za-z-][0-9A-Za-z-]*)(?:\\.(?:0|[1-9]\\d*|\\d*[A-Za-z-][0-9A-Za-z-]*))*))?(?:\\+([0-9A-Za-z-]+(?:\\.[0-9A-Za-z-]+)*))?';
 
+function selectPlugins(repositories) {
+  if (!repositories.trim()) {
+    return OFFICIAL_PLUGINS;
+  }
+  const requested = new Set(repositories.split(',').map((name) => name.trim()).filter(Boolean));
+  const known = new Set(OFFICIAL_PLUGINS.map((spec) => spec.repo));
+  const unknown = [...requested].filter((name) => !known.has(name));
+  if (requested.size === 0 || unknown.length > 0) {
+    throw new Error(`Invalid plugin repository selection: ${unknown.join(', ') || repositories}`);
+  }
+  return OFFICIAL_PLUGINS.filter((spec) => requested.has(spec.repo));
+}
+
 function parseArgs(argv) {
   const args = {};
   for (let index = 2; index < argv.length; index += 1) {
@@ -363,7 +376,7 @@ async function main() {
     }
   }
 
-  for (const spec of OFFICIAL_PLUGINS) {
+  for (const spec of selectPlugins(process.env.PLUGIN_REPOSITORIES || '')) {
     summary.processedRepositories += 1;
     const existingPlugin = pluginsMap.get(spec.repo);
     const repoMetadata = await fetchRepoMetadata(owner, spec.repo, token, summary).catch(() => ({}));
@@ -462,11 +475,12 @@ async function main() {
 if (require.main === module) {
   main().catch((error) => {
     process.stdout.write(`::warning::${escapeWorkflowMessage(`Plugin sync terminated early: ${error.message}`)}\n`);
-    process.exitCode = 0;
+    process.exitCode = 1;
   });
 }
 
 module.exports = {
   OFFICIAL_PLUGINS,
-  buildPluginEntry
+  buildPluginEntry,
+  selectPlugins
 };

@@ -4,8 +4,16 @@
 
 const assert = require('node:assert/strict');
 const test = require('node:test');
-const { OFFICIAL_PLUGINS, buildPluginEntry } = require('./sync-plugins');
+const { OFFICIAL_PLUGINS, buildPluginEntry, selectPlugins } = require('./sync-plugins');
 const { validateVersion } = require('./registry-utils');
+
+test('repository selection limits sync and rejects unknown names', () => {
+  assert.equal(selectPlugins('').length, OFFICIAL_PLUGINS.length);
+  assert.deepEqual(selectPlugins('publisher-maven, updater-ruby').map((spec) => spec.repo),
+    ['updater-ruby', 'publisher-maven']);
+  assert.throws(() => selectPlugins('publisher-maven,unknown'), /unknown/);
+  assert.throws(() => selectPlugins(' , '), /Invalid plugin repository selection/);
+});
 
 test('Docker short aliases remain exclusive to updater-docker', () => {
   const updater = OFFICIAL_PLUGINS.find((plugin) => plugin.repo === 'updater-docker');
