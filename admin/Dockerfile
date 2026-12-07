@@ -15,7 +15,7 @@ USER root
 # fixes between its own rebuilds (curl, libexpat, libssl3, libuuid, libxml2
 # CVEs have all shown up here) — upgrade at build time instead of waiting on
 # nginxinc to cut a new tag.
-RUN apk update && apk upgrade --no-cache
+RUN apk update && apk upgrade --no-cache && apk add --no-cache 'nginx>=1.30.8-r2'
 COPY --from=builder /app/dist /usr/share/nginx/html
 COPY admin/nginx.conf /etc/nginx/templates/default.conf.template
 COPY admin/security-headers.conf /etc/nginx/snippets/security-headers.conf
