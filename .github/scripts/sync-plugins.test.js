@@ -23,6 +23,22 @@ test('Docker short aliases remain exclusive to updater-docker', () => {
   );
 });
 
+test('planned plugins use typed aliases and preserve historical Maven and NuGet aliases', () => {
+  for (const repo of [
+    'publisher-gradle-plugin', 'publisher-hex', 'publisher-maven', 'publisher-nuget',
+    'publisher-pubdev', 'publisher-rubygems', 'publisher-vscode', 'updater-mix', 'updater-ruby'
+  ]) {
+    const spec = OFFICIAL_PLUGINS.find((plugin) => plugin.repo === repo);
+    assert.ok(spec, repo);
+    assert.deepEqual(buildPluginEntry(spec, 'SemRels', null, null).aliases, [repo]);
+  }
+  for (const name of ['maven', 'nuget']) {
+    const spec = OFFICIAL_PLUGINS.find((plugin) => plugin.repo === `updater-${name}`);
+    assert.deepEqual(buildPluginEntry(spec, 'SemRels', null, null).aliases,
+      [`@semrel/${name}`, name, `updater-${name}`]);
+  }
+});
+
 test('semrelCore accepts comparator ranges and rejects malformed constraints', () => {
   const base = {
     version: '1.0.0',
