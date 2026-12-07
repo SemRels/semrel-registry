@@ -26,11 +26,16 @@
     },
     "SEMREL_DRY_RUN": {
       "type": "string",
-      "enum": ["true", "false"],
+      "enum": [
+        "true",
+        "false"
+      ],
       "default": "false",
       "description": "Validate the package without network access."
     }
   },
-  "required": ["SEMREL_PLUGIN_FILE"],
+  "required": [
+    "SEMREL_PLUGIN_FILE"
+  ],
   "additionalProperties": true
 }

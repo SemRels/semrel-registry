@@ -6,7 +6,9 @@
   "description": "Configuration for updating a Ruby gem version.",
   "type": "object",
   "x-semrel-dry-run": true,
-  "required": ["SEMREL_PLUGIN_FILE"],
+  "required": [
+    "SEMREL_PLUGIN_FILE"
+  ],
   "properties": {
     "SEMREL_PLUGIN_FILE": {
       "type": "string",
@@ -22,7 +24,10 @@
     },
     "SEMREL_DRY_RUN": {
       "type": "string",
-      "enum": ["true", "false"],
+      "enum": [
+        "true",
+        "false"
+      ],
       "default": "false",
       "description": "Preview the updated file without writing it."
     }

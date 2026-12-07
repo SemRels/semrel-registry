@@ -22,7 +22,10 @@
     },
     "SEMREL_DRY_RUN": {
       "type": "string",
-      "enum": ["true", "false"],
+      "enum": [
+        "true",
+        "false"
+      ],
       "default": "false",
       "description": "Preview publication without invoking Dart."
     }

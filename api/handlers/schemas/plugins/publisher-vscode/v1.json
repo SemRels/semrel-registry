@@ -13,7 +13,10 @@
     },
     "SEMREL_PLUGIN_AUTH": {
       "type": "string",
-      "enum": ["oidc", "azure"],
+      "enum": [
+        "oidc",
+        "azure"
+      ],
       "default": "oidc",
       "description": "Use GitHub Actions trusted publishing or Azure credentials."
     },
@@ -27,11 +30,16 @@
     },
     "SEMREL_DRY_RUN": {
       "type": "string",
-      "enum": ["true", "false"],
+      "enum": [
+        "true",
+        "false"
+      ],
       "default": "false",
       "description": "Validate and preview the publication without invoking vsce."
     }
   },
-  "required": ["SEMREL_PLUGIN_FILE"],
+  "required": [
+    "SEMREL_PLUGIN_FILE"
+  ],
   "additionalProperties": true
 }
