@@ -43,6 +43,8 @@ jobs:
           context: .
           file: ./api/Dockerfile
           push: true
+          pull: true
+          no-cache-filters: runtime
           tags: ghcr.io/semrels/semrel-registry:${{ github.sha }}
           cache-from: type=registry,ref=ghcr.io/semrels/semrel-registry:buildcache
           cache-to: type=registry,ref=ghcr.io/semrels/semrel-registry:buildcache,mode=max
@@ -80,6 +82,8 @@ jobs:
           context: .
           file: ./admin/Dockerfile
           push: true
+          pull: true
+          no-cache-filters: runtime
           tags: ghcr.io/semrels/semrel-registry-admin:${{ github.sha }}
           cache-from: type=registry,ref=ghcr.io/semrels/semrel-registry-admin:buildcache
           cache-to: type=registry,ref=ghcr.io/semrels/semrel-registry-admin:buildcache,mode=max
