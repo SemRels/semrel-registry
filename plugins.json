@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-07T08:34:46.183Z",
+  "generatedAt": "2026-12-09T16:08:46.752Z",
   "plugins": [
     {
       "namespace": "@semrel",
@@ -14116,6 +14116,44 @@
         "updater"
       ],
       "versions": [
+        {
+          "version": "0.6.3",
+          "releaseDate": "2026-12-09T08:38:47Z",
+          "downloadUrl": "https://github.com/SemRels/updater-maven/releases/download/v0.6.3/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "9f52e0a081a76e9936755a0f49e708fd04ba56fe9c0941070c29261ce5b3653a",
+            "linux_arm64": "7dc7b06c6fe34e5a71d6852ebe0f5f1693608fb38e362e4a431ad1aa60024475",
+            "darwin_amd64": "b6e1a3a496dc3aed945cb59149dc2c271bdd6de413b278a9654b5a86d927dcb3",
+            "darwin_arm64": "ea6d1a93df1e69c05e02bfe1f890428fc2637e68cdec1aa34c7af099eef99b5c",
+            "windows_amd64": "36e43d25aa681c10b55543b4be05c33a351a9cb28f223333eb5e701f0577461c",
+            "windows_arm64": "feab3fde9909ad023f5854c6c5b883c3b985803853cd46fa2038a23dad10680c"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.6.3 (2026-12-09)\n\n### Other Changes\n\n* **mise:** update dependency prek to v0.6.1 (#111)"
+        },
+        {
+          "version": "0.6.2",
+          "releaseDate": "2026-12-09T08:37:29Z",
+          "downloadUrl": "https://github.com/SemRels/updater-maven/releases/download/v0.6.2/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "95507e0a6e9afef14ddb02a9e25c6243b990cfc15e138ebfceac4ac49d77b7e3",
+            "linux_arm64": "ce990ca2eed762af453a9d33bd1fd3e7577c7f58f008099a337913683950f8a7",
+            "darwin_amd64": "06836f206a25cc7a34eec5bfa037deaf3befa8cc2846b62e1d5f578d305e329b",
+            "darwin_arm64": "d717fc76b72b066dff4b256df52ae0f2834331e80f81e3fef6595991b72c971f",
+            "windows_amd64": "9eea316a45c0d2d57ce9f5ab9bfc049ef020d3f4fedbc82c65204e38639f00e9",
+            "windows_arm64": "1482f57ec8e33d33e04980edf0d4b4c2bf3ff493ad0352ddf3573e59f0ea951d"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.6.2 (2026-12-09)\n\n### Bug Fixes\n\n* **maven:** update reactor versions recursively (#110)"
+        },
         {
           "version": "0.5.20",
           "releaseDate": "2026-12-02T02:50:23Z",
