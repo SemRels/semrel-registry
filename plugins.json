@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-09T16:08:46.752Z",
+  "generatedAt": "2026-12-10T17:51:29.972Z",
   "plugins": [
     {
       "namespace": "@semrel",
@@ -8238,7 +8238,7 @@
             "minSemrelVersion": "0.15.0",
             "gRPCVersion": "v1"
           },
-          "changelog": "**Full Changelog**: https://github.com/SemRels/hook-exec/commits/v0.1.0\n\n**Full Changelog**: https://github.com/SemRels/hook-exec/commits/v0.1.0\n\n**Full Changelog**: https://github.com/SemRels/hook-exec/commits/v0.1.0\n\n**Full Changelog**: https://github.com/SemRels/hook-exec/commits/v0.1.0\n\n**Full Changelog**: https://github.com/SemRels/hook-exec/commits/v0.1.0\n\n**Full Changelog**: https://github.com/SemRels/hook-exec/commits/v0.1.0"
+          "changelog": "**Full Changelog**: https://github.com/SemRels/hook-exec/commits/v0.1.0"
         }
       ]
     },
@@ -16230,7 +16230,7 @@
             "minSemrelVersion": "0.15.0",
             "gRPCVersion": "v1"
           },
-          "changelog": "**Full Changelog**: https://github.com/SemRels/updater-replace/commits/v0.1.0\n\n**Full Changelog**: https://github.com/SemRels/updater-replace/commits/v0.1.0\n\n**Full Changelog**: https://github.com/SemRels/updater-replace/commits/v0.1.0\n\n**Full Changelog**: https://github.com/SemRels/updater-replace/commits/v0.1.0\n\n**Full Changelog**: https://github.com/SemRels/updater-replace/commits/v0.1.0\n\n**Full Changelog**: https://github.com/SemRels/updater-replace/commits/v0.1.0\n\n**Full Changelog**: https://github.com/SemRels/updater-replace/commits/v0.1.0"
+          "changelog": "**Full Changelog**: https://github.com/SemRels/updater-replace/commits/v0.1.0"
         }
       ]
     },
