@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T17:51:29.972Z",
+  "generatedAt": "2026-12-11T19:16:18.581Z",
   "plugins": [
     {
       "namespace": "@semrel",
@@ -2195,6 +2195,44 @@
         "releases"
       ],
       "versions": [
+        {
+          "version": "0.8.2",
+          "releaseDate": "2026-12-11T05:38:35Z",
+          "downloadUrl": "https://github.com/SemRels/provider-gitlab/releases/download/v0.8.2/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "b2847841625e65a9b15d42e105e7b9fc52500cf888959d303f527657d75fd501",
+            "linux_arm64": "f54b870f30fca010b05e485af9ab79ad786f1e79833511af492bfbfc7d0e2eac",
+            "darwin_amd64": "e27a99285d8f610486734071f351b77c4a1d775de0a2aa847c454e90c8db3f1c",
+            "darwin_arm64": "2f6d5ecb1829ed062ca399ca34ff73f54f05851469d1f20500634664fd6bec6b",
+            "windows_amd64": "f1792253bcd53730cec18bd8007af68d4f2c076db0df347cfedf1441af0a2f5c",
+            "windows_arm64": "9af59487a71936930c579c16a65332b42ca04609b29213b2d1e163417a39ebc4"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.8.2 (2026-12-11)\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.30.1 (#120)"
+        },
+        {
+          "version": "0.8.1",
+          "releaseDate": "2026-12-11T05:19:25Z",
+          "downloadUrl": "https://github.com/SemRels/provider-gitlab/releases/download/v0.8.1/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "a383c4f5c3630b65bba7a6df2359f52833e04d7a4f791dcc9bcd1456209b8d93",
+            "linux_arm64": "6709ae2e6558762b9dbcbd71f6a0b98da24e298f59a773f71e54cadf312cd66c",
+            "darwin_amd64": "b8bb96a7d0e96bbf66350f4092f0af69d32949290ade183c7a4c15433cd9b710",
+            "darwin_arm64": "4520968eb5eb3d686440f4570b30c348950c63f9348953c3ff8d56d93f31c764",
+            "windows_amd64": "993a389518344a7d4b3ece84d5eeb9a5d1ba8ab861092b41153eeb30e7f6979f",
+            "windows_arm64": "c6c9f8bfaa51870be5ae7ed31ad7db70773e7e738043b29f942d4b06fe1676d7"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.8.1 (2026-12-11)\n\n### Bug Fixes\n\n* **ci:** grant pull-requests and issues write to semrel release workflow (#127)"
+        },
         {
           "version": "0.6.20",
           "releaseDate": "2026-12-02T03:38:12Z",
@@ -14116,6 +14154,25 @@
         "updater"
       ],
       "versions": [
+        {
+          "version": "0.6.6",
+          "releaseDate": "2026-12-11T09:47:03Z",
+          "downloadUrl": "https://github.com/SemRels/updater-maven/releases/download/v0.6.6/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "544ed91c9ae01a9a642ffcfb208c6de628165c0a9ece51d2b17505207ce7f4ed",
+            "linux_arm64": "99ba679937ffbbea8f877f72b125d68c7bb5595f8fbaf2faf38b549305d77b7a",
+            "darwin_amd64": "fb1f2344773f3fec8471d84849a8f9fe33219662163c88af7f8c93e77a7709aa",
+            "darwin_arm64": "b388d3613fc5959d5890abec37fba5f10dd9028d231daf0dbeb17a65268ecba9",
+            "windows_amd64": "618397dd7c2750ee026e86c151a67525a58bb82d7d5c8ac0ad8ee603bb16ff21",
+            "windows_arm64": "7faa5b1e4cb07f635fda71235de7e63a600a028580a095911d0eed65baccf8ce"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.6.6 (2026-12-11)\n\n### Bug Fixes\n\n* **ci:** grant pull-requests and issues write to semrel release workflow (#117)"
+        },
         {
           "version": "0.6.3",
           "releaseDate": "2026-12-09T08:38:47Z",
