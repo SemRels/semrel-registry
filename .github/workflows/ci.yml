@@ -21,7 +21,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        go: ["1.27"]
+        go: ["1.27.5"]
     defaults:
       run:
         working-directory: api
@@ -57,7 +57,7 @@ jobs:
       - name: Set up Go
         uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
-          go-version: "1.27"
+          go-version: "1.27.5"
           cache-dependency-path: api/go.sum
       # Reports only the vulnerabilities that are actually reachable from this
       # code, so a finding here is a real exposure rather than a version match.
@@ -86,7 +86,7 @@ jobs:
       - name: Set up Go
         uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
-          go-version: "1.27"
+          go-version: "1.27.5"
           cache-dependency-path: api/go.sum
       - name: Run golangci-lint
         working-directory: api
