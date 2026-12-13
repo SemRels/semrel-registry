@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-11T19:16:18.581Z",
+  "generatedAt": "2026-12-13T17:09:13.703Z",
   "plugins": [
     {
       "namespace": "@semrel",
@@ -2195,6 +2195,25 @@
         "releases"
       ],
       "versions": [
+        {
+          "version": "0.9.0",
+          "releaseDate": "2026-12-12T19:34:16Z",
+          "downloadUrl": "https://github.com/SemRels/provider-gitlab/releases/download/v0.9.0/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "789486b988daff68bc364206e03d7b2231e12656d390a347a51dd5f63be1d74b",
+            "linux_arm64": "5af5f5ea48c9252eb1945f62c13a15d9194678bfd1451ac79d019d0f174f6425",
+            "darwin_amd64": "973d27059bac276382076e4734a3cd54d17a40fd195a676dbcde91f246c0bab2",
+            "darwin_arm64": "199f3b82bc507bf28cddc9dad8f0f13d8fbbadfb6a5403432f71f4577097e704",
+            "windows_amd64": "bb3573bc2cc3797b1867a241cdc315286a3f74fa8dd848136e437e7159f5453f",
+            "windows_arm64": "a1df2cfde74d88cff1a3bd37b22c8ec677db4cca6d7d9b6a615ef9ea1c2771d0"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.9.0 (2026-12-12)\n\n### Features\n\n* **gitlab:** opt in to triggering release tag pipelines (#128)"
+        },
         {
           "version": "0.8.2",
           "releaseDate": "2026-12-11T05:38:35Z",
