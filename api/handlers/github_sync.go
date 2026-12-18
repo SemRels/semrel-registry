@@ -101,6 +101,39 @@ type VersionSyncResult struct {
 	Error   string `json:"error,omitempty"`
 }
 
+// SyncCatalogVersions discovers allowlisted first-party plugins before syncing
+// registered plugins, including community plugins, exactly once.
+func (h *SyncHandler) SyncCatalogVersions(ctx context.Context) ([]VersionSyncResult, error) {
+	orgs := strings.Split(os.Getenv("ALLOWED_GITHUB_ORGS"), ",")
+	var discoveryErrors []error
+	if len(orgs) == 1 && strings.TrimSpace(orgs[0]) == "" {
+		orgs[0] = "SemRels"
+	}
+	for _, org := range orgs {
+		org = strings.TrimSpace(org)
+		if org == "" {
+			continue
+		}
+		repos, err := fetchOrgRepos(ctx, org)
+		if err != nil {
+			discoveryErrors = append(discoveryErrors, fmt.Errorf("discover plugins in %s: %w", org, err))
+			continue
+		}
+		results, err := h.syncOrgRepositoriesWithVersions(ctx, org, repos, false)
+		if err != nil {
+			discoveryErrors = append(discoveryErrors, fmt.Errorf("discover plugins in %s: %w", org, err))
+			continue
+		}
+		for _, result := range results {
+			if result.Action == "error" {
+				discoveryErrors = append(discoveryErrors, fmt.Errorf("discover plugin %s/%s: %s", org, result.Repo, result.Error))
+			}
+		}
+	}
+	results, err := h.SyncRegisteredVersions(ctx, "", false)
+	return results, errors.Join(append(discoveryErrors, err)...)
+}
+
 // SyncRegisteredVersions imports GitHub releases for registered plugins.
 func (h *SyncHandler) SyncRegisteredVersions(ctx context.Context, pluginFilter string, refreshAdvisories bool) ([]VersionSyncResult, error) {
 	var allPlugins []models.Plugin
@@ -187,11 +220,21 @@ func (h *SyncHandler) PluginsJSON(c *gin.Context) {
 	params := service.ListPluginsParams{
 		Statuses: []string{"active"},
 		Limit:    100,
+		Page:     1,
 	}
 	result, err := h.svc.ListPlugins(ctx, params)
 	if err != nil {
 		InternalServerError(c, "failed to list plugins", err)
 		return
+	}
+	for params.Page < result.Pagination.Pages {
+		params.Page++
+		batch, err := h.svc.ListPlugins(ctx, params)
+		if err != nil {
+			InternalServerError(c, "failed to list plugins", err)
+			return
+		}
+		result.Data = append(result.Data, batch.Data...)
 	}
 
 	type semrelPluginVersion struct {
@@ -239,9 +282,10 @@ func (h *SyncHandler) PluginsJSON(c *gin.Context) {
 	registry := semrelRegistry{SchemaVersion: 2, Plugins: make([]semrelPlugin, 0, len(result.Data))}
 	for _, p := range result.Data {
 		// Use the canonical ref so namespaced plugins resolve correctly.
-		versions, listErr := h.svc.ListVersions(ctx, p.Ref(), 100, 0)
+		versions, listErr := h.listAllVersions(ctx, p.Ref())
 		if listErr != nil {
-			continue
+			InternalServerError(c, "failed to list plugin versions", listErr)
+			return
 		}
 		svs := make([]semrelPluginVersion, 0, len(versions))
 		for _, v := range versions {
@@ -469,12 +513,26 @@ func (h *SyncHandler) performOrgSync(ctx context.Context, org string) ([]syncRes
 func (h *SyncHandler) syncOrgRepositories(
 	ctx context.Context, org string, repos []ghRepo,
 ) ([]syncResult, error) {
+	return h.syncOrgRepositoriesWithVersions(ctx, org, repos, true)
+}
+
+func (h *SyncHandler) syncOrgRepositoriesWithVersions(
+	ctx context.Context, org string, repos []ghRepo, syncVersions bool,
+) ([]syncResult, error) {
 	// The GITHUB_ORG_NAMESPACE env var maps a GitHub org to a plugin namespace,
 	// e.g. org="SemRels" → namespace="@semrel". Plugins from this org are stored
 	// and looked up as "@semrel/analyzer-default", etc.
 	orgNS := namespaceForOrg(org)
 
 	var results []syncResult
+
+	syncReleases := func(plugin *models.Plugin) (int, error) {
+		if !syncVersions {
+			return 0, nil
+		}
+		created, _, err := h.syncPluginReleases(ctx, plugin)
+		return created, err
+	}
 
 	for _, repo := range repos {
 		if repo.Private || repo.Archived || repo.Fork {
@@ -513,7 +571,11 @@ func (h *SyncHandler) syncOrgRepositories(
 					log.Printf("version sync: namespace migration error for %s: %v", repo.Name, patchErr)
 					continue
 				}
-				createdV, _, _ := h.syncPluginReleases(ctx, &migrated)
+				createdV, syncErr := syncReleases(&migrated)
+				if syncErr != nil {
+					results = append(results, syncResult{Repo: repo.Name, Action: "error", Error: syncErr.Error()})
+					continue
+				}
 				results = append(results, syncResult{Repo: repo.Name, Action: "migrated", Versions: createdV})
 				continue
 			}
@@ -543,11 +605,15 @@ func (h *SyncHandler) syncOrgRepositories(
 				log.Printf("version sync: create plugin error for %s: %v", repo.Name, createErr)
 				continue
 			}
-			createdV, _, _ := h.syncPluginReleases(ctx, &created)
+			createdV, syncErr := syncReleases(&created)
+			if syncErr != nil {
+				results = append(results, syncResult{Repo: repo.Name, Action: "error", Error: syncErr.Error()})
+				continue
+			}
 			results = append(results, syncResult{Repo: repo.Name, Action: "created", Versions: createdV})
 		} else {
 			// Plugin exists — sync versions only.
-			createdV, _, syncErr := h.syncPluginReleases(ctx, &existing)
+			createdV, syncErr := syncReleases(&existing)
 			if syncErr != nil {
 				results = append(results, syncResult{Repo: repo.Name, Action: "error", Error: syncErr.Error()})
 				log.Printf("version sync: release sync error for %s: %v", repo.Name, syncErr)
@@ -689,12 +755,26 @@ func (h *SyncHandler) syncPluginReleasesWithOptions(ctx context.Context, p *mode
 	return created, skipped, firstErr
 }
 
+func (h *SyncHandler) listAllVersions(ctx context.Context, ref string) ([]models.PluginVersion, error) {
+	var versions []models.PluginVersion
+	for offset := 0; ; offset += 100 {
+		batch, err := h.svc.ListVersions(ctx, ref, 100, offset)
+		if err != nil {
+			return nil, err
+		}
+		versions = append(versions, batch...)
+		if len(batch) < 100 {
+			return versions, nil
+		}
+	}
+}
+
 func (h *SyncHandler) upsertVersion(ctx context.Context, p *models.Plugin, rel *ghRelease) (bool, error) {
 	tag := strings.TrimPrefix(rel.TagName, "v")
 	ref := p.Ref()
 
 	// Check if already exists.
-	existing, err := h.svc.ListVersions(ctx, ref, 100, 0)
+	existing, err := h.listAllVersions(ctx, ref)
 	if err != nil {
 		return false, err
 	}
@@ -933,19 +1013,28 @@ func ghRequest(ctx context.Context, url string) ([]byte, int, error) {
 }
 
 func fetchGHReleases(ctx context.Context, owner, repo string) ([]ghRelease, error) {
-	url := fmt.Sprintf("https://api.github.com/repos/%s/%s/releases?per_page=100", owner, repo)
-	body, status, err := ghRequest(ctx, url)
-	if err != nil {
-		return nil, err
-	}
-	if status == http.StatusNotFound {
-		return nil, nil
-	}
-	if status != http.StatusOK {
-		return nil, githubAPIError(owner, repo, status, body)
-	}
 	var releases []ghRelease
-	return releases, json.Unmarshal(body, &releases)
+	for page := 1; ; page++ {
+		url := fmt.Sprintf("https://api.github.com/repos/%s/%s/releases?per_page=100&page=%d", owner, repo, page)
+		body, status, err := ghRequest(ctx, url)
+		if err != nil {
+			return nil, err
+		}
+		if status == http.StatusNotFound && page == 1 {
+			return nil, nil
+		}
+		if status != http.StatusOK {
+			return nil, githubAPIError(owner, repo, status, body)
+		}
+		var batch []ghRelease
+		if err := json.Unmarshal(body, &batch); err != nil {
+			return nil, err
+		}
+		releases = append(releases, batch...)
+		if len(batch) < 100 {
+			return releases, nil
+		}
+	}
 }
 
 func fetchGHRelease(ctx context.Context, owner, repo, tag string) (*ghRelease, error) {

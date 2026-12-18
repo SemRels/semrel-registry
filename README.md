@@ -20,7 +20,7 @@ The registry is the canonical source for published semrel plugins.
 
 1. Plugin authors publish versioned GitHub Releases in their own repositories.
 2. A `repository_dispatch` webhook notifies the registry (`POST /api/v1/webhooks/release`) so new releases are imported promptly.
-3. The API also checks registered plugins' GitHub Releases once at startup and hourly, importing any versions missed by webhooks.
+3. At startup and hourly, the API discovers allowlisted first-party repositories in `ALLOWED_GITHUB_ORGS` (default: `SemRels`), then checks all registered plugins' GitHub Releases, importing versions missed by webhooks. New first-party repository names must first be added to the canonical catalog in `api/naming/firstparty.go`; unrelated repositories are never auto-registered.
 4. The registry validates metadata and stores plugin and version records in its configured storage backend.
 5. Consumers fetch the index via `GET /plugins.json` or browse individual plugins via the REST API.
 6. The `semrel` CLI respects `SEMREL_REGISTRY_URL` to discover plugins from a custom registry.
@@ -32,6 +32,12 @@ process. The admin endpoint `POST /api/v1/admin/sync-versions` remains
 available for manual runs.
 
 For update-aware clients, each plugin's `versions` array is the source for version checks; clients are expected to select the highest stable release (`prerelease: false`) as the default update target.
+
+Version histories and `latestVersion` use semantic-version precedence, not
+publication dates. Retrospectively published historical releases therefore
+cannot replace a higher stable release as the default. The public and admin
+version screens, GitHub importer and generated API index paginate through the
+complete history rather than truncating it at 20, 50 or 100 entries.
 
 Supported plugin categories in the registry are currently `provider`, `analyzer`, `generator`, `condition`, `hook`, `updater`, plus parity-foundation categories `packager` and `publisher`.
 
