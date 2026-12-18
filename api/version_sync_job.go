@@ -37,10 +37,9 @@ func logScheduledVersionSync(ctx context.Context, syncHandler *handlers.SyncHand
 		defer releaseVersionSyncLock(conn)
 	}
 
-	results, err := syncHandler.SyncRegisteredVersions(ctx, "", false)
+	results, err := syncHandler.SyncCatalogVersions(ctx)
 	if err != nil {
 		log.Printf("scheduled version sync failed: %v", err)
-		return
 	}
 
 	created, failed := 0, 0

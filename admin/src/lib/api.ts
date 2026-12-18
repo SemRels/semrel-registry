@@ -121,11 +121,14 @@ export interface PluginVersion {
   id: number;
   pluginId: number;
   version: string;
-  releaseDate?: string;
+  releaseDate?: string | null;
   changelog: string;
   downloadUrl: string;
+  downloadUrls?: Record<string, string>;
   checksums?: Record<string, string>;
   prerelease: boolean;
+  compatibility?: { semrelCore?: string };
+  yanked?: boolean;
   views: number;
   downloads: number;
   createdAt: string;
@@ -333,7 +336,14 @@ export async function deleteAccount(data: {
 export async function listVersions(
   pluginId: string | number,
 ): Promise<{ data: PluginVersion[] }> {
-  return request<{ data: PluginVersion[] }>(`/plugins/${pluginId}/versions`);
+  const data: PluginVersion[] = [];
+  for (let offset = 0; ; offset += 100) {
+    const batch = await request<{ data: PluginVersion[] }>(
+      `/plugins/${pluginId}/versions?limit=100&offset=${offset}`,
+    );
+    data.push(...batch.data);
+    if (batch.data.length < 100) return { data };
+  }
 }
 
 export async function createVersion(
