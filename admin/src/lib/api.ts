@@ -511,8 +511,28 @@ export interface SyncVersionsResult {
   }>;
 }
 
+interface AdminSyncJob<T> {
+  id: string;
+  status: 'running' | 'succeeded' | 'failed';
+  result?: T;
+  error?: string;
+}
+
+async function runAdminSync<T>(path: string, options: RequestInit): Promise<T> {
+  let job = await request<AdminSyncJob<T>>(path, options);
+  const deadline = Date.now() + 21 * 60 * 1000;
+  while (job.status === 'running') {
+    if (Date.now() >= deadline) throw new Error('Sync status timed out; check the registry logs.');
+    await new Promise(resolve => setTimeout(resolve, 5000));
+    job = await request<AdminSyncJob<T>>(`/admin/sync-jobs/${encodeURIComponent(job.id)}`);
+  }
+  if (job.status === 'failed') throw new Error(job.error || 'Sync failed.');
+  if (job.status !== 'succeeded' || !job.result) throw new Error('Invalid sync job response.');
+  return job.result;
+}
+
 export async function syncVersions(plugin?: string): Promise<SyncVersionsResult> {
-  return request<SyncVersionsResult>('/admin/sync-versions', {
+  return runAdminSync<SyncVersionsResult>('/admin/sync-versions', {
     method: 'POST',
     body: JSON.stringify(plugin ? { plugin } : {}),
   });
@@ -645,7 +665,7 @@ export interface OrgSyncResult {
 }
 
 export async function syncGitHubOrg(): Promise<OrgSyncResult> {
-  return request<OrgSyncResult>('/admin/sync-github-org', { method: 'POST' });
+  return runAdminSync<OrgSyncResult>('/admin/sync-github-org', { method: 'POST' });
 }
 
 // ---- Plugin README ----

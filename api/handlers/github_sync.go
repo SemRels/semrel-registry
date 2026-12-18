@@ -19,6 +19,7 @@ import (
 	"strings"
 	"time"
 
+	appErrors "github.com/SemRels/semrel-registry/api/internal"
 	"github.com/SemRels/semrel-registry/api/models"
 	"github.com/SemRels/semrel-registry/api/naming"
 	"github.com/SemRels/semrel-registry/api/repository"
@@ -49,6 +50,7 @@ type ghAsset struct {
 type SyncHandler struct {
 	svc           service.PluginManager
 	webhookSecret string
+	jobs          *adminSyncJobs
 	// consumerWebhooks delivers outbound notifications to registry consumers
 	// who subscribed to a plugin's events — distinct from webhookSecret, which
 	// authenticates the *inbound* release notification a plugin repository
@@ -57,13 +59,13 @@ type SyncHandler struct {
 }
 
 func NewSyncHandler(s service.PluginManager) *SyncHandler {
-	return &SyncHandler{svc: s, webhookSecret: strings.TrimSpace(os.Getenv("WEBHOOK_SECRET"))}
+	return &SyncHandler{svc: s, webhookSecret: strings.TrimSpace(os.Getenv("WEBHOOK_SECRET")), jobs: newAdminSyncJobs(nil)}
 }
 
 // NewSyncHandlerWithSecret builds a sync handler with an explicit webhook
 // secret rather than reading the environment.
 func NewSyncHandlerWithSecret(s service.PluginManager, secret string) *SyncHandler {
-	return &SyncHandler{svc: s, webhookSecret: strings.TrimSpace(secret)}
+	return &SyncHandler{svc: s, webhookSecret: strings.TrimSpace(secret), jobs: newAdminSyncJobs(nil)}
 }
 
 // WithWebhooks wires consumer webhook delivery into the handler.
@@ -81,17 +83,10 @@ func (h *SyncHandler) SyncVersions(c *gin.Context) {
 	}
 	_ = c.ShouldBindJSON(&body)
 
-	results, err := h.SyncRegisteredVersions(c.Request.Context(), body.Plugin, true)
-	if err != nil {
-		if isGitHubRateLimitError(err) {
-			writeError(c, http.StatusTooManyRequests, "GITHUB_RATE_LIMIT", "GitHub API rate limit exceeded. Configure GITHUB_TOKEN for higher limits.", err)
-			return
-		}
-		InternalServerError(c, "failed to sync plugin versions", err)
-		return
-	}
-
-	c.JSON(http.StatusOK, gin.H{"results": results})
+	h.jobs.start(c, "versions", func(ctx context.Context) (any, error) {
+		results, err := h.SyncRegisteredVersions(ctx, body.Plugin, true)
+		return gin.H{"results": results}, err
+	})
 }
 
 type VersionSyncResult struct {
@@ -481,17 +476,10 @@ func (h *SyncHandler) SyncGitHubOrg(c *gin.Context) {
 		org = strings.TrimSpace(org[:idx])
 	}
 
-	results, err := h.performOrgSync(c.Request.Context(), org)
-	if err != nil {
-		if isGitHubRateLimitError(err) {
-			writeError(c, http.StatusTooManyRequests, "GITHUB_RATE_LIMIT", "GitHub API rate limit exceeded. Configure GITHUB_TOKEN for higher limits.", err)
-			return
-		}
-		InternalServerError(c, "failed to fetch org repos: "+err.Error(), nil)
-		return
-	}
-
-	c.JSON(http.StatusOK, gin.H{"org": org, "results": results, "total": len(results)})
+	h.jobs.start(c, "organization", func(ctx context.Context) (any, error) {
+		results, err := h.performOrgSync(ctx, org)
+		return gin.H{"org": org, "results": results, "total": len(results)}, err
+	})
 }
 
 func (h *SyncHandler) performOrgSync(ctx context.Context, org string) ([]syncResult, error) {
@@ -726,6 +714,14 @@ func (h *SyncHandler) syncPluginReleasesWithOptions(ctx context.Context, p *mode
 	if err != nil {
 		return 0, 0, err
 	}
+	existing, err := h.listAllVersions(ctx, p.Ref())
+	if err != nil {
+		return 0, 0, err
+	}
+	known := make(map[string]bool, len(existing))
+	for _, version := range existing {
+		known[version.Version] = true
+	}
 	var firstErr error
 	for i := range releases {
 		rel := &releases[i]
@@ -733,7 +729,27 @@ func (h *SyncHandler) syncPluginReleasesWithOptions(ctx context.Context, p *mode
 			skipped++
 			continue
 		}
-		ok, upsertErr := h.upsertVersion(ctx, p, rel)
+		tag := strings.TrimPrefix(rel.TagName, "v")
+		if known[tag] {
+			skipped++
+			continue
+		}
+		ok, upsertErr := h.createVersionFromRelease(ctx, p, rel)
+		if errors.Is(upsertErr, appErrors.ErrDuplicatePlugin) {
+			// Another sync may have added this release since the initial listing.
+			current, listErr := h.listAllVersions(ctx, p.Ref())
+			if listErr == nil {
+				for _, version := range current {
+					if version.Version == tag {
+						known[tag] = true
+						upsertErr = nil
+						break
+					}
+				}
+			} else {
+				upsertErr = fmt.Errorf("check concurrent release %s: %w", rel.TagName, listErr)
+			}
+		}
 		if upsertErr != nil {
 			// Log the individual version failure but continue with remaining releases.
 			log.Printf("version sync: skipping release %s for plugin %q: %v", rel.TagName, p.Name, upsertErr)
@@ -745,6 +761,7 @@ func (h *SyncHandler) syncPluginReleasesWithOptions(ctx context.Context, p *mode
 		}
 		if ok {
 			created++
+			known[tag] = true
 		} else {
 			skipped++
 		}
@@ -784,6 +801,12 @@ func (h *SyncHandler) upsertVersion(ctx context.Context, p *models.Plugin, rel *
 		}
 	}
 
+	return h.createVersionFromRelease(ctx, p, rel)
+}
+
+func (h *SyncHandler) createVersionFromRelease(ctx context.Context, p *models.Plugin, rel *ghRelease) (bool, error) {
+	tag := strings.TrimPrefix(rel.TagName, "v")
+	ref := p.Ref()
 	downloadURL := pickDownloadURL(rel.Assets)
 	if downloadURL == "" {
 		// Release exists on GitHub but has no binary assets (e.g. source-only or
