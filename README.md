@@ -28,8 +28,12 @@ The registry is the canonical source for published semrel plugins.
 The scheduled sync requires `GITHUB_TOKEN` to stay within GitHub's authenticated
 API rate limit. PostgreSQL-backed instances coordinate so only one runs the
 scheduled sync at a time; file-backed deployments coordinate within their
-process. The admin endpoint `POST /api/v1/admin/sync-versions` remains
-available for manual runs.
+process. The admin endpoints `POST /api/v1/admin/sync-versions` and
+`POST /api/v1/admin/sync-github-org` start manual runs and return HTTP 202 with
+a job ID. Poll `GET /api/v1/admin/sync-jobs/{id}` for `running`, `succeeded`
+(with `result`) or `failed` (with `error`); the dashboard does this automatically.
+Jobs time out after 20 minutes. PostgreSQL stores job status across instances;
+file-backed deployments keep it in memory and lose it on restart.
 
 For update-aware clients, each plugin's `versions` array is the source for version checks; clients are expected to select the highest stable release (`prerelease: false`) as the default update target.
 

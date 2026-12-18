@@ -128,6 +128,7 @@ func main() {
 	}
 
 	syncHandler := handlers.NewSyncHandlerWithSecret(pluginService, cfg.WebhookSecret).WithWebhooks(webhookRepo)
+	syncHandler.ConfigureAdminSyncJobs(pool)
 	router := newRouter(pluginService, routerDependencies{
 		metrics:  metricsRecorder,
 		stats:    statsProvider,
@@ -201,6 +202,7 @@ func main() {
 	if shutdownErr := server.Shutdown(shutdownCtx); shutdownErr != nil {
 		log.Printf("graceful shutdown failed: %v", shutdownErr)
 	}
+	syncHandler.StopAdminSyncJobs(shutdownCtx)
 	select {
 	case <-versionSyncDone:
 	case <-shutdownCtx.Done():
@@ -390,6 +392,7 @@ func newRouter(pluginService service.PluginManager, deps ...routerDependencies) 
 	adminRoutes.GET("/admin/status", adminHandler.Status)
 	adminRoutes.POST("/admin/sync-versions", syncHandler.SyncVersions)
 	adminRoutes.POST("/admin/sync-github-org", syncHandler.SyncGitHubOrg)
+	adminRoutes.GET("/admin/sync-jobs/:id", rlPublic, syncHandler.AdminSyncJob)
 	adminRoutes.PUT("/admin/plugins/:id/approve", pluginHandler.ApprovePlugin)
 	adminRoutes.PUT("/admin/plugins/:id/reject", pluginHandler.RejectPlugin)
 	adminRoutes.POST("/admin/plugins/:id/revalidate", pluginHandler.RevalidatePlugin)
