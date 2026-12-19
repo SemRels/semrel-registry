@@ -4,6 +4,7 @@
   "title": "generator-changelog-md plugin configuration",
   "description": "Schema v1 for the generator-changelog-md semrel plugin. Configure via SEMREL_PLUGIN_* environment variables.",
   "type": "object",
+  "x-semrel-dry-run": true,
   "properties": {
     "SEMREL_PLUGIN_GROUP_BY_TYPE": {
       "type": "string",
@@ -72,7 +73,7 @@
     },
     "SEMREL_PLUGIN_SECTIONS_JSON": {
       "type": "string",
-      "description": "JSON array overriding the built-in feat/fix/perf→section mapping used to group changelog entries, similar to the 'presetConfig.types' option of @semantic-release/release-notes-generator. Each object has a required 'type' (conventional-commit type, e.g. 'feat'), an optional 'section' (custom heading; commits are grouped under the first matching rule's section, in declaration order) and an optional 'hidden' (bool, drops matching commits entirely). Types with no matching rule fall back to 'Other Changes'. BREAKING CHANGE commits and '!' markers always go to 'Breaking Changes'.",
+      "description": "JSON array overriding the built-in feat/fix/perf→section mapping used to group changelog entries, similar to the 'presetConfig.types' option of @semantic-release/release-notes-generator. Each object has a required 'type' (conventional-commit type, e.g. 'feat'), an optional 'section' (custom heading; commits are grouped under the first matching rule's section, in declaration order) and an optional 'hidden' (bool, drops matching commits entirely). Without a matching rule, ci, chore, build, style, test, docs and refactor are hidden; other types fall back to 'Other Changes'. BREAKING CHANGE commits and '!' markers always go to 'Breaking Changes'. Filtering also applies to flat lists.",
       "examples": [
         "[{\"type\":\"feat\",\"section\":\"Features\"},{\"type\":\"fix\",\"section\":\"Bugfixes\"},{\"type\":\"deps\",\"section\":\"Dependencies\"},{\"type\":\"chore\",\"section\":\"Miscellaneous\"},{\"type\":\"docs\",\"hidden\":true},{\"type\":\"refactor\",\"hidden\":true}]"
       ]
