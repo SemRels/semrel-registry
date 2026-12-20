@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-20T09:14:09.844Z",
+  "generatedAt": "2026-12-20T14:20:18.108Z",
   "plugins": [
     {
       "namespace": "@semrel",
@@ -16861,6 +16861,53 @@
     },
     {
       "namespace": "@semrel",
+      "name": "updater-ai-plugin",
+      "aliases": [
+        "@semrel/ai-plugin",
+        "@semrel/updater-agent-plugin",
+        "ai-plugin",
+        "updater-ai-plugin"
+      ],
+      "description": "Updates AI agent plugins, marketplaces, extensions and skills (Claude Code, Copilot, Codex, Gemini CLI, Agent Skills)",
+      "author": "semrel Authors",
+      "license": "Apache-2.0",
+      "category": "updater",
+      "repository": "https://github.com/SemRels/updater-ai-plugin",
+      "tags": [
+        "ai",
+        "agents",
+        "claude-code",
+        "copilot",
+        "gemini-cli",
+        "agent-skills",
+        "codex",
+        "plugins",
+        "skills"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "releaseDate": "2026-12-20T13:38:45Z",
+          "downloadUrl": "https://github.com/SemRels/updater-ai-plugin/releases/download/v0.1.0/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "f128aafdd3b41e8c65e0b82d6d41490e6734561e0c007d4668ebe6f27548fad9",
+            "linux_arm64": "5963f777237907ae56a3b2c95dd1abb22fc650fc0df49108c38fcbccdeb693ae",
+            "darwin_amd64": "ab837f066b74ee0e0ee78b60e1257c5ce69b4c3e60cf3832ab2ea125189d42fe",
+            "darwin_arm64": "bf31c5ff8dfa3ff9047af32d9144bd8730efc0cde9004a5ec7735e5fe9e78266",
+            "windows_amd64": "95b993009cc9b658090645157fbd8c2479ab05833e6c2a44179d283ba3d40296",
+            "windows_arm64": "ccc5f31fd9a5ca98aa65a1ccf5bf32b1dc2bc34774a10880a306a089a90bcd08"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.1.0 (2026-12-20)\n\n### Features\n\n* implement AI agent plugin, skill and extension version updater (#2)"
+        }
+      ]
+    },
+    {
+      "namespace": "@semrel",
       "name": "updater-cargo",
       "aliases": [
         "@semrel/cargo",
@@ -22741,6 +22788,48 @@
             "gRPCVersion": "v1"
           },
           "changelog": "## What's Changed\n* feat: migrate implementation from semrel core by @mwaldheim in https://github.com/SemRels/updater-maven/pull/7\n* Bump softprops/action-gh-release from 2 to 3 by @dependabot[bot] in https://github.com/SemRels/updater-maven/pull/6\n* Bump actions/checkout from 4 to 6 by @dependabot[bot] in https://github.com/SemRels/updater-maven/pull/5\n* Bump actions/upload-artifact from 4 to 7 by @dependabot[bot] in https://github.com/SemRels/updater-maven/pull/3\n* Bump actions/download-artifact from 4 to 8 by @dependabot[bot] in https://github.com/SemRels/updater-maven/pull/2\n* Bump actions/setup-go from 5 to 6 by @dependabot[bot] in https://github.com/SemRels/updater-maven/pull/1\n\n## New Contributors\n* @mwaldheim made their first contribution in https://github.com/SemRels/updater-maven/pull/7\n* @dependabot[bot] made their first contribution in https://github.com/SemRels/updater-maven/pull/6\n\n**Full Changelog**: https://github.com/SemRels/updater-maven/commits/v0.1.0"
+        }
+      ]
+    },
+    {
+      "namespace": "@semrel",
+      "name": "updater-mcp",
+      "aliases": [
+        "@semrel/mcp",
+        "mcp",
+        "updater-mcp"
+      ],
+      "description": "Updates MCP server manifests (server.json) and pinned MCP client references",
+      "author": "semrel Authors",
+      "license": "Apache-2.0",
+      "category": "updater",
+      "repository": "https://github.com/SemRels/updater-mcp",
+      "tags": [
+        "mcp",
+        "model-context-protocol",
+        "server-json",
+        "ai",
+        "updater"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "releaseDate": "2026-12-20T13:39:01Z",
+          "downloadUrl": "https://github.com/SemRels/updater-mcp/releases/download/v0.1.0/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "7081beaf68a0fd3e49b4df8a115064f5a47caac3c1a41fe68d980ee16bb0fc58",
+            "linux_arm64": "b44a81ae5a1c9d439aa001d58ee7794447ee883d180ef6ca356051cad49eb6c6",
+            "darwin_amd64": "b7d62b23c225e39ed287b70dffab1cbc5686c1c97d81998a1be1dc3d57bdbaef",
+            "darwin_arm64": "f6d4783585cf375fcaeddb8747cef9bbaf47390eba5a338c8457e3ad9042a50c",
+            "windows_amd64": "297ecf677aec97bc6f6efd94f3e51b76c425af20d9c13669430a1392ecd917cd",
+            "windows_arm64": "033758b43ab8696c8f58b72cc505e0cfd9938b0ddb05cc39a156a4cd5cec4dae"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.1.0 (2026-12-20)\n\n### Features\n\n* update MCP server.json manifests and client config pins (#2)"
         }
       ]
     },
