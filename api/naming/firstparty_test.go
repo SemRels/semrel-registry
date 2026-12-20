@@ -91,6 +91,9 @@ func TestAIUpdaterAliases(t *testing.T) {
 	aiPlugin, ok := FirstPartyByRepository("updater-ai-plugin")
 	require.True(t, ok)
 	assert.ElementsMatch(t, []string{"updater-ai-plugin", "@semrel/ai-plugin", "ai-plugin", "@semrel/updater-agent-plugin"}, aiPlugin.Aliases)
+	// Plugins added after migration 000009 never had a legacy stored name.
+	assert.Empty(t, mcp.LegacyName)
+	assert.Empty(t, aiPlugin.LegacyName)
 
 	for ref, expected := range map[string]string{
 		"mcp": "updater-mcp", "@semrel/mcp": "updater-mcp", "@semrel/updater-mcp": "updater-mcp",
@@ -116,6 +119,7 @@ func TestAmbiguousNPMAliasHasHistoricalTarget(t *testing.T) {
 	updater, ok := FirstPartyByRepository("updater-npm")
 	require.True(t, ok)
 	assert.ElementsMatch(t, []string{"updater-npm", "@semrel/npm", "npm"}, updater.Aliases)
+	assert.Equal(t, "npm", updater.LegacyName)
 
 	publisher, ok := FirstPartyByRepository("publisher-npm")
 	require.True(t, ok)
