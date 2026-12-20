@@ -14,6 +14,9 @@ type FirstPartyPlugin struct {
 	Repository string
 	Category   string
 	Name       string
+	// LegacyName is the bare name the plugin was stored under before
+	// migration 9 canonicalized first-party names; empty for newer plugins.
+	LegacyName string
 	Aliases    []string
 }
 
@@ -27,14 +30,16 @@ var firstPartyRepositories = []string{
 	"provider-bitbucket", "provider-git", "provider-gitea", "provider-github", "provider-gitlab",
 	"publisher-crates", "publisher-docker", "publisher-generic-http", "publisher-gradle-plugin", "publisher-hex", "publisher-maven",
 	"publisher-npm", "publisher-nuget", "publisher-oci", "publisher-pubdev", "publisher-pypi", "publisher-rubygems", "publisher-vscode",
-	"updater-cargo", "updater-composer", "updater-docker", "updater-go", "updater-gradle",
-	"updater-helm", "updater-homebrew", "updater-maven", "updater-mix", "updater-npm", "updater-nuget",
+	"updater-ai-plugin", "updater-cargo", "updater-composer", "updater-docker", "updater-go", "updater-gradle",
+	"updater-helm", "updater-homebrew", "updater-maven", "updater-mcp", "updater-mix", "updater-npm", "updater-nuget",
 	"updater-pubspec", "updater-python", "updater-replace", "updater-ruby", "updater-terraform",
 }
 
 // legacyShortTargets records the historical owner of every short first-party
 // reference. It is intentionally explicit: notably, "npm" belongs to
 // updater-npm and must never resolve according to iteration or insertion order.
+// It mirrors the catalog frozen in migration 000009 and must not grow; use
+// shortAliasTargets for short references of plugins added afterwards.
 var legacyShortTargets = map[string]string{
 	"conventional": "analyzer-conventional", "default": "analyzer-default",
 	"bitbucket-pipelines": "condition-bitbucket-pipelines", "circleci": "condition-circleci",
@@ -54,6 +59,18 @@ var legacyShortTargets = map[string]string{
 	"homebrew": "updater-homebrew", "maven": "updater-maven", "npm": "updater-npm",
 	"nuget": "updater-nuget", "pubspec": "updater-pubspec", "python": "updater-python",
 	"replace": "updater-replace", "terraform": "updater-terraform",
+}
+
+// shortAliasTargets grants short references to plugins introduced after the
+// canonical-name migration. These were never stored as plugin names.
+var shortAliasTargets = map[string]string{
+	"ai-plugin": "updater-ai-plugin", "mcp": "updater-mcp",
+}
+
+// additionalAliases lists extra compatibility references that cannot be
+// derived from the repository name.
+var additionalAliases = map[string][]string{
+	"updater-ai-plugin": {FirstPartyNamespace + "/updater-agent-plugin"},
 }
 
 var firstPartyByRepository = buildFirstPartyIndex()
@@ -83,13 +100,19 @@ func buildFirstPartyIndex() map[string]FirstPartyPlugin {
 			panic("invalid first-party repository: " + repository)
 		}
 		aliases := []string{repository}
+		legacyName := ""
 		if legacyShortTargets[short] == repository {
+			legacyName = short
+		}
+		if legacyName != "" || shortAliasTargets[short] == repository {
 			aliases = append(aliases, FirstPartyNamespace+"/"+short, short)
 		}
+		aliases = append(aliases, additionalAliases[repository]...)
 		result[repository] = FirstPartyPlugin{
 			Repository: repository,
 			Category:   category,
 			Name:       repository,
+			LegacyName: legacyName,
 			Aliases:    aliases,
 		}
 	}

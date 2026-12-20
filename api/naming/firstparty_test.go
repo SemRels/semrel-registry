@@ -11,7 +11,7 @@ import (
 
 func TestFirstPartyCanonicalMappings(t *testing.T) {
 	plugins := FirstPartyPlugins()
-	require.Len(t, plugins, 54)
+	require.Len(t, plugins, 56)
 	expected := []string{
 		"analyzer-conventional", "analyzer-default",
 		"condition-bitbucket-pipelines", "condition-circleci", "condition-generic",
@@ -22,8 +22,8 @@ func TestFirstPartyCanonicalMappings(t *testing.T) {
 		"provider-bitbucket", "provider-git", "provider-gitea", "provider-github", "provider-gitlab",
 		"publisher-crates", "publisher-docker", "publisher-generic-http", "publisher-gradle-plugin", "publisher-hex", "publisher-maven",
 		"publisher-npm", "publisher-nuget", "publisher-oci", "publisher-pubdev", "publisher-pypi", "publisher-rubygems", "publisher-vscode",
-		"updater-cargo", "updater-composer", "updater-docker", "updater-go", "updater-gradle",
-		"updater-helm", "updater-homebrew", "updater-maven", "updater-mix", "updater-npm", "updater-nuget",
+		"updater-ai-plugin", "updater-cargo", "updater-composer", "updater-docker", "updater-go", "updater-gradle",
+		"updater-helm", "updater-homebrew", "updater-maven", "updater-mcp", "updater-mix", "updater-npm", "updater-nuget",
 		"updater-pubspec", "updater-python", "updater-replace", "updater-ruby", "updater-terraform",
 	}
 
@@ -83,6 +83,30 @@ func TestNewPluginAliases(t *testing.T) {
 	}
 }
 
+func TestAIUpdaterAliases(t *testing.T) {
+	mcp, ok := FirstPartyByRepository("updater-mcp")
+	require.True(t, ok)
+	assert.ElementsMatch(t, []string{"updater-mcp", "@semrel/mcp", "mcp"}, mcp.Aliases)
+
+	aiPlugin, ok := FirstPartyByRepository("updater-ai-plugin")
+	require.True(t, ok)
+	assert.ElementsMatch(t, []string{"updater-ai-plugin", "@semrel/ai-plugin", "ai-plugin", "@semrel/updater-agent-plugin"}, aiPlugin.Aliases)
+	// Plugins added after migration 000009 never had a legacy stored name.
+	assert.Empty(t, mcp.LegacyName)
+	assert.Empty(t, aiPlugin.LegacyName)
+
+	for ref, expected := range map[string]string{
+		"mcp": "updater-mcp", "@semrel/mcp": "updater-mcp", "@semrel/updater-mcp": "updater-mcp",
+		"ai-plugin": "updater-ai-plugin", "@semrel/ai-plugin": "updater-ai-plugin",
+		"@semrel/updater-agent-plugin": "updater-ai-plugin", "@semrel/updater-ai-plugin": "updater-ai-plugin",
+	} {
+		plugin, found := ResolveFirstPartyRef(ref)
+		require.True(t, found, ref)
+		assert.Equal(t, expected, plugin.Name, ref)
+		assert.Equal(t, "updater", plugin.Category, ref)
+	}
+}
+
 func TestFirstPartyCategoriesIncludeAllCurrentTypes(t *testing.T) {
 	for _, category := range []string{"analyzer", "condition", "generator", "hook", "packager", "provider", "publisher", "updater"} {
 		assert.True(t, IsFirstPartyCategory(category), category)
@@ -95,6 +119,7 @@ func TestAmbiguousNPMAliasHasHistoricalTarget(t *testing.T) {
 	updater, ok := FirstPartyByRepository("updater-npm")
 	require.True(t, ok)
 	assert.ElementsMatch(t, []string{"updater-npm", "@semrel/npm", "npm"}, updater.Aliases)
+	assert.Equal(t, "npm", updater.LegacyName)
 
 	publisher, ok := FirstPartyByRepository("publisher-npm")
 	require.True(t, ok)

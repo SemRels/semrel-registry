@@ -47,6 +47,15 @@ test('planned plugins use typed aliases and preserve historical Maven and NuGet 
   }
 });
 
+test('AI updaters expose their short and compatibility aliases', () => {
+  const entry = (repo) => buildPluginEntry(OFFICIAL_PLUGINS.find((plugin) => plugin.repo === repo), 'SemRels', null, null);
+  assert.deepEqual(entry('updater-mcp').aliases, ['@semrel/mcp', 'mcp', 'updater-mcp']);
+  assert.deepEqual(entry('updater-ai-plugin').aliases,
+    ['@semrel/ai-plugin', '@semrel/updater-agent-plugin', 'ai-plugin', 'updater-ai-plugin']);
+  assert.equal(entry('updater-mcp').category, 'updater');
+  assert.deepEqual(entry('updater-mcp').versions, []);
+});
+
 test('semrelCore accepts comparator ranges and rejects malformed constraints', () => {
   const base = {
     version: '1.0.0',
