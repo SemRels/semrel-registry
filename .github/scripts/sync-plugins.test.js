@@ -56,6 +56,14 @@ test('AI updaters expose their short and compatibility aliases', () => {
   assert.deepEqual(entry('updater-mcp').versions, []);
 });
 
+test('released first-party plugins are synced with registry API aliases', () => {
+  const entry = (repo) => buildPluginEntry(OFFICIAL_PLUGINS.find((plugin) => plugin.repo === repo), 'SemRels', null, null);
+  assert.deepEqual(entry('hook-discord').aliases, ['@semrel/discord', 'discord', 'hook-discord']);
+  assert.deepEqual(entry('condition-circleci').aliases, ['@semrel/circleci', 'circleci', 'condition-circleci']);
+  assert.deepEqual(entry('publisher-npm').aliases, ['publisher-npm']);
+  assert.deepEqual(entry('updater-pubspec').aliases, ['@semrel/pubspec', 'pubspec', 'updater-pubspec']);
+});
+
 test('semrelCore accepts comparator ranges and rejects malformed constraints', () => {
   const base = {
     version: '1.0.0',
