@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-19T09:19:43.204Z",
+  "generatedAt": "2026-12-20T09:14:09.844Z",
   "plugins": [
     {
       "namespace": "@semrel",
@@ -21,6 +21,25 @@
         "releases"
       ],
       "versions": [
+        {
+          "version": "0.7.4",
+          "releaseDate": "2026-12-19T09:19:51Z",
+          "downloadUrl": "https://github.com/SemRels/provider-bitbucket/releases/download/v0.7.4/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "2b784baaa3b8744d0ad75b73c6ad3de4fd7bf3ad14cfcaf906a806a00221cc01",
+            "linux_arm64": "6eeaa5ea16245524ce696df0be7d3d0072b418675d3675a89c123139e1a4c201",
+            "darwin_amd64": "eea40c7fb06430774e1b6050b85a92e6fa2f2c4ec37884f4d5d4a83c4709396e",
+            "darwin_arm64": "2728c4655c7d2a93685d4a056e1b9d7f8404db17601fd1d54e2765a644173b9d",
+            "windows_amd64": "af17898cf81ab4b9d8c724701cb4f4678e506f19bc839fdd76d7ef7c8678935d",
+            "windows_arm64": "7c6f49b9132ad98c5283bc73f3df5e6a974fb6f3c3fc8f2935fba0adea51b4a9"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.7.4 (2026-12-19)\n\n### Other Changes\n\n* **deps:** update debian:13-slim docker digest to 353279d (#123)\n* **release:** run daily and on demand"
+        },
         {
           "version": "0.7.3",
           "releaseDate": "2026-12-18T06:59:34Z",
@@ -840,6 +859,25 @@
         "repository"
       ],
       "versions": [
+        {
+          "version": "0.6.16",
+          "releaseDate": "2026-12-19T09:05:09Z",
+          "downloadUrl": "https://github.com/SemRels/provider-git/releases/download/v0.6.16/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "10dd4d2c0c4c04d4bd6f0d4f8c5ad5d2c39db6aad8f352b7b4b5e4bba23f5ade",
+            "linux_arm64": "8958925180c37a967d6735979f9f61d30245caf6e8c9206271231f61723ffd67",
+            "darwin_amd64": "0aa3e237fc2f826fddfbcb72a9cda7fb5ff0a676fcc62aa74858b6079849ba20",
+            "darwin_arm64": "f4571fbe87f817326059f9c619affd1366224580ade9e61ac74696aa246e6a75",
+            "windows_amd64": "95e06dd70890bd1571636ca431c3761d116e01f5546ec54df1972dc6db1bcfd0",
+            "windows_arm64": "1a53903d898be183a8129397d39ed86cf9fa9881b829b0fc760f159da8e87747"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.6.16 (2026-12-19)\n\n### Other Changes\n\n* **deps:** update debian:13-slim docker digest to 353279d (#126)\n* **release:** run daily and on demand"
+        },
         {
           "version": "0.6.15",
           "releaseDate": "2026-12-18T07:10:28Z",
@@ -1679,6 +1717,25 @@
       ],
       "versions": [
         {
+          "version": "0.7.4",
+          "releaseDate": "2026-12-19T09:12:58Z",
+          "downloadUrl": "https://github.com/SemRels/provider-gitea/releases/download/v0.7.4/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "784c9ce1c594d35f8dda270ceb1173f3a3ebc146462a7855cfcbdb27c5fdea47",
+            "linux_arm64": "3625dad840769657c57e5b322fa4d91b6b6849d180ab7beb59544c2bf9327ea1",
+            "darwin_amd64": "fbdf92840b0d56b6c2a7a8a965672af8dd0edf381f03e78aa9e206429596f1ea",
+            "darwin_arm64": "f02443dc555b647b569f4548f7ba84ef9cc5f5abc58484c557a16edb87fd0995",
+            "windows_amd64": "bdc3dad27abe7310a7f183b947398da3b7d93b94f1ea3dc98bedc4be6deefb0f",
+            "windows_arm64": "d8bfb3841277936a1065deae092836a58daebb5012035d96bb6c9e61cc6d9809"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.7.4 (2026-12-19)\n\n### Other Changes\n\n* **deps:** update debian:13-slim docker digest to 353279d (#129)\n* **release:** run daily and on demand"
+        },
+        {
           "version": "0.7.3",
           "releaseDate": "2026-12-18T07:06:24Z",
           "downloadUrl": "https://github.com/SemRels/provider-gitea/releases/download/v0.7.3/plugin-linux-amd64",
@@ -2497,6 +2554,25 @@
         "releases"
       ],
       "versions": [
+        {
+          "version": "0.7.5",
+          "releaseDate": "2026-12-19T09:25:50Z",
+          "downloadUrl": "https://github.com/SemRels/provider-github/releases/download/v0.7.5/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "99aa6ccfdf4529bb35efc81ce2c4224085b4a782caf6f39853df34aaf9b115fb",
+            "linux_arm64": "90099c259a69cded4166534c54cd410a4b2098a804411336905889796515278d",
+            "darwin_amd64": "bbfbef0b5337ca710035e47197c58fd9bd05a6d945f74c55ddc80f56345dfe41",
+            "darwin_arm64": "279439a34c443351fdf8fcb4d530d892999fabc7fab1afdcd711bb348fa40119",
+            "windows_amd64": "5b6e3699826b4ff928f049d16fc28580c3309a8ffba31b3504acc1ebdb97d6a5",
+            "windows_arm64": "20a0f0c444390db00a523c02f8ce3cbf322aa1a1f76055ededd5c0cf212c57a9"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.7.5 (2026-12-19)\n\n### Other Changes\n\n* **deps:** update debian:13-slim docker digest to 353279d (#132)\n* **release:** run daily and on demand"
+        },
         {
           "version": "0.7.4",
           "releaseDate": "2026-12-18T07:07:14Z",
@@ -3335,6 +3411,25 @@
         "releases"
       ],
       "versions": [
+        {
+          "version": "0.9.3",
+          "releaseDate": "2026-12-19T09:09:12Z",
+          "downloadUrl": "https://github.com/SemRels/provider-gitlab/releases/download/v0.9.3/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "2f27a5c8a9545b46ef80c2cc54bbf319854dc5953a5770c0297acbe1ca49e064",
+            "linux_arm64": "590b72a3c4917d3e9a68a47169509ea4b58eded5acf577c8d0e75e3419b6ac92",
+            "darwin_amd64": "d29df32670b24010f4dd4b459e62ed6c9884f4bd09e9f1561b2374b6304ce9bf",
+            "darwin_arm64": "6e5c62a92474154968e9fcf3c06e5b9dac115b002ab66ef36337b9b307f3e1d8",
+            "windows_amd64": "3e833f038cba399f3e9a8d33523b6e9289d50a8ef48446568fd51daec5c5e164",
+            "windows_arm64": "dc44200af5d0874f0de7d8b488ba11390a428e4474387d43fbf46f07e13074fe"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.9.3 (2026-12-19)\n\n### Other Changes\n\n* **deps:** update debian:13-slim docker digest to 353279d (#136)\n* **release:** run daily and on demand"
+        },
         {
           "version": "0.9.2",
           "releaseDate": "2026-12-18T03:45:07Z",
@@ -4193,6 +4288,25 @@
       ],
       "versions": [
         {
+          "version": "0.5.4",
+          "releaseDate": "2026-12-19T09:21:01Z",
+          "downloadUrl": "https://github.com/SemRels/analyzer-conventional/releases/download/v0.5.4/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "a02badadbcd08120a85569bd58e54134347de550707ba2385fc91dd016e07fe7",
+            "linux_arm64": "41214062d8afb800073b6e78bc5739fc6ce2c491d7d5ac8c55d8d7ede33078f3",
+            "darwin_amd64": "28f80d4fe9bab6f754dc36ab93d063a48ab3c504503f30f0aa4ca4d1e1512d2a",
+            "darwin_arm64": "bf949996f619262a67575689ca7a9c54627e27cbabb14656bfb5ab89cfa0e706",
+            "windows_amd64": "521a469efba6daa71248f86a842c1d44cb5e1a4b068a3c6a17582e638b3af77f",
+            "windows_arm64": "5c81d67382dc588b7be6d3ed6094bd7c05f0a8e77d596db53d8ef5702a77dfe4"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.5.4 (2026-12-19)\n\n### Other Changes\n\n* **deps:** update debian:13-slim docker digest to 353279d (#134)\n* **release:** run daily and on demand"
+        },
+        {
           "version": "0.5.3",
           "releaseDate": "2026-12-18T06:56:50Z",
           "downloadUrl": "https://github.com/SemRels/analyzer-conventional/releases/download/v0.5.3/plugin-linux-amd64",
@@ -4954,6 +5068,25 @@
         "semver"
       ],
       "versions": [
+        {
+          "version": "0.6.0",
+          "releaseDate": "2026-12-19T09:11:49Z",
+          "downloadUrl": "https://github.com/SemRels/analyzer-default/releases/download/v0.6.0/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "3287e885a5ab175cf0be11aec4e6e4ffe1ac192dfb8f06541821ebe4b8bbe009",
+            "linux_arm64": "f9db52958e89991bf8d2729e8dcb074e9d33753f13a7fce4d0d530f4b9018bce",
+            "darwin_amd64": "afc8351bd926a31d82559f10fecd15f13c84efdee3278ad8aed13e4962070ecd",
+            "darwin_arm64": "50c6975ed48b046102d432a6c4b5790b09cecd134bf02a4e9c87773a15b68f62",
+            "windows_amd64": "8e51938a77ef3e73572f59410f72dd70cf073cca76d817ae5108ed23191aa390",
+            "windows_arm64": "f407f9cc5facaf1c81a341343de0280841f14ef3403cc12c3599a46711506bb8"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.6.0 (2026-12-19)\n\n### Features\n\n* **dry-run:** implement dry-run output contract (#77)\n\n### Other Changes\n\n* **deps:** update debian:13-slim docker digest to 353279d (#138)\n* **release:** run daily and on demand"
+        },
         {
           "version": "0.5.28",
           "releaseDate": "2026-12-18T06:56:22Z",
@@ -5773,6 +5906,25 @@
         "generator"
       ],
       "versions": [
+        {
+          "version": "0.8.4",
+          "releaseDate": "2026-12-19T09:12:32Z",
+          "downloadUrl": "https://github.com/SemRels/generator-changelog-html/releases/download/v0.8.4/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "ab274fa8ff9bc4237d551d3b18ff5ffe5b457cf71af1e2d046d0f06a05c719a8",
+            "linux_arm64": "9a8c9a46cb43b409726e22518cf2fcd404d30c7c987bbabbf299a063998317df",
+            "darwin_amd64": "464cdfffc3e73571bf2a4664d2f9bcff2392537ccdcb3302a0f0564497302f12",
+            "darwin_arm64": "a528fed8337894d0909d2b0b8332212a6aeaa6c45352d89824dfd7ba568f4d79",
+            "windows_amd64": "988cc135ea5c0eeb0ab3c02f3660fe8e07fa7e0ff61073608e64e5d604aaa07b",
+            "windows_arm64": "d5ece27b58042a89fd772ad0218ca39b6ac065bb3cbcef84c704ddd762e7fdab"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.8.4 (2026-12-19)\n\n### Other Changes\n\n* **deps:** update debian:13-slim docker digest to 353279d (#126)\n* **release:** run daily and on demand"
+        },
         {
           "version": "0.8.3",
           "releaseDate": "2026-12-18T07:03:40Z",
@@ -6668,6 +6820,25 @@
         "generator"
       ],
       "versions": [
+        {
+          "version": "0.10.3",
+          "releaseDate": "2026-12-19T09:23:32Z",
+          "downloadUrl": "https://github.com/SemRels/generator-changelog-md/releases/download/v0.10.3/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "a422d64e94872cf2d13e093e372ffef7e0654b9aed0154bcbcc7c00dcb8f39ea",
+            "linux_arm64": "9090aee15490d7d70a07f2d87fa00804160a19909b4f991afadef9c240b32d63",
+            "darwin_amd64": "aa0c5b3f7a07c6e221ea0a59e32340d5249bdc19f9dd3de975b9cae39945bd25",
+            "darwin_arm64": "51e6cc9a69bb389594bcd4b81cf3c653c1b51a95b00d0a3ae0a6aad86a3290a9",
+            "windows_amd64": "138c983dfc5a2953688e6a7c41c3356ff129836d33663038f18458b8c91b67b9",
+            "windows_arm64": "2aff08bb980454551decb3b248ffd3404caddba81559c7df2541e0421007ad2b"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.10.3 (2026-12-19)\n\n### Other Changes\n\n* **deps:** update debian:13-slim docker digest to 353279d (#133)\n* **release:** run daily and on demand"
+        },
         {
           "version": "0.10.2",
           "releaseDate": "2026-12-18T07:02:27Z",
@@ -7659,6 +7830,25 @@
       ],
       "versions": [
         {
+          "version": "0.8.4",
+          "releaseDate": "2026-12-19T09:21:01Z",
+          "downloadUrl": "https://github.com/SemRels/generator-release-notes/releases/download/v0.8.4/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "5b1d0c7890be57373929675fe7e35f3ca452875dbf625d835fbba2a3aedbe98a",
+            "linux_arm64": "60b5cc4edd5263443fd3a62386ae493c8f5fab637c4f3f28412faf9d330b122c",
+            "darwin_amd64": "b2476e25dd82819b3fdf262696fe68d114c9e1377cb81f464226ddbee25d0cc1",
+            "darwin_arm64": "301cf1cc558dd1686654236d155c3f13b5896bb8cb7c2854c62450eb56a54851",
+            "windows_amd64": "d58e48b17308808f27c6e376432d43422ba530b6ecf8eec2e02d07afb2cadb5a",
+            "windows_arm64": "8bc5fecf172aa8a699e781c84b24c4531b3047a10bf1692dac53b6a83ccdccdc"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.8.4 (2026-12-19)\n\n### Other Changes\n\n* **deps:** update debian:13-slim docker digest to 353279d (#121)\n* **release:** run daily and on demand"
+        },
+        {
           "version": "0.8.3",
           "releaseDate": "2026-12-18T06:54:42Z",
           "downloadUrl": "https://github.com/SemRels/generator-release-notes/releases/download/v0.8.3/plugin-linux-amd64",
@@ -8497,6 +8687,25 @@
       ],
       "versions": [
         {
+          "version": "0.6.5",
+          "releaseDate": "2026-12-19T09:21:17Z",
+          "downloadUrl": "https://github.com/SemRels/condition-generic/releases/download/v0.6.5/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "624126d284923abfc57314a3d707026c64b718fa3d7852f68d2a1a5ef155e5ea",
+            "linux_arm64": "b393ab033a40260da12c39337bb82584629b0351ac61e8a9d9c2d57cdf387de4",
+            "darwin_amd64": "62d533c26e4657455411f85de284f9c464c50308272238b5a9ec2883596895d9",
+            "darwin_arm64": "e00cb4cdf0da1898441bd1dbd6c2985a6b51c8fd6f22607379aebc6acf461e08",
+            "windows_amd64": "4aa43ad658fbb9c4c66a23f5d999fdb8137cf900f14f5f23cdaed8fad5992992",
+            "windows_arm64": "d2b19e8075b312a1f8bc6bde07cf714df1561fdb87afaf8b036c05dabcf366d2"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.6.5 (2026-12-19)\n\n### Other Changes\n\n* **deps:** update debian:13-slim docker digest to 353279d (#124)\n* **release:** run daily and on demand"
+        },
+        {
           "version": "0.6.4",
           "releaseDate": "2026-12-18T07:08:25Z",
           "downloadUrl": "https://github.com/SemRels/condition-generic/releases/download/v0.6.4/plugin-linux-amd64",
@@ -9315,6 +9524,25 @@
         "ci"
       ],
       "versions": [
+        {
+          "version": "0.5.4",
+          "releaseDate": "2026-12-19T09:13:11Z",
+          "downloadUrl": "https://github.com/SemRels/condition-gitea-actions/releases/download/v0.5.4/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "0bba1ae9a1fa925335744b69e208483f15a62f7c7d5b662dd7a6d9083eaf0511",
+            "linux_arm64": "7730ceda40bd2ade9986b06fa5af3e541849b1918b2302a1199eb11b19eb2fe1",
+            "darwin_amd64": "a592dd8c6d9f7577d55e2d9d0290b163e0b05fe840cf5c0ff94484f9c7f725d4",
+            "darwin_arm64": "727a7247ac89b5624724fead846305d07cfe01bb64e1a7f7c327baf0b0d2d445",
+            "windows_amd64": "38c3ea032acd51ad8a2438f23ebb58f2f447ce7401f163bd12e8724bdd861c99",
+            "windows_arm64": "0593cb5b4ffb4ed6111169946f1a3da563c0da98b288061c863238b60decc042"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.5.4 (2026-12-19)\n\n### Other Changes\n\n* **deps:** update debian:13-slim docker digest to 353279d (#133)\n* **release:** run daily and on demand"
+        },
         {
           "version": "0.5.3",
           "releaseDate": "2026-12-18T06:54:18Z",
@@ -10135,6 +10363,25 @@
       ],
       "versions": [
         {
+          "version": "0.4.4",
+          "releaseDate": "2026-12-19T09:16:11Z",
+          "downloadUrl": "https://github.com/SemRels/condition-github-actions/releases/download/v0.4.4/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "79f9ae2fc6b077df728734ef8d6458a9ccaeff2fa611e368015415d6cc0f0dd2",
+            "linux_arm64": "f4e5db40a8d56bb67df64e1a01f2afc7c7256a26d98d2f02de7cc1ffc5a609e2",
+            "darwin_amd64": "e174bddb8f02f8e271d26b8fd8d529d200c1e3557183fb379017fd911b6a176a",
+            "darwin_arm64": "e8e59319ff94e8c2382d63fa45ab705944e16092564947f82e208f5efde614e2",
+            "windows_amd64": "45c3fc37252943f062b87bea1033f221762b81ad1d4b6fbcc9dd11f1d329b331",
+            "windows_arm64": "9bc2e0955f5949c6a2615eda2bdfaa0ef1b7d65aef19c029276d133dcf32d572"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.4.4 (2026-12-19)\n\n### Other Changes\n\n* **deps:** update debian:13-slim docker digest to 353279d (#132)\n* **release:** run daily and on demand"
+        },
+        {
           "version": "0.4.3",
           "releaseDate": "2026-12-18T06:58:10Z",
           "downloadUrl": "https://github.com/SemRels/condition-github-actions/releases/download/v0.4.3/plugin-linux-amd64",
@@ -10858,6 +11105,25 @@
         "ci"
       ],
       "versions": [
+        {
+          "version": "0.6.5",
+          "releaseDate": "2026-12-19T09:18:55Z",
+          "downloadUrl": "https://github.com/SemRels/condition-gitlab-ci/releases/download/v0.6.5/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "af563d389a451bec7a00445c34fee11e9400fa0230284d78d41d65d0e598dc00",
+            "linux_arm64": "903367d1296646992d84ffd6615936e146b4388c72f8484b67db082324f8c635",
+            "darwin_amd64": "23b9bb9d467204a0b896126caf2ca4c13758734cf975e84ce85b0e7cb42892ae",
+            "darwin_arm64": "49da19d1aba8556327656548b95db12542ae49cf8f09c7ab959fbadd6bc722e7",
+            "windows_amd64": "dcec61c5e109aa0edd8dff40383931e4cf6bec2307c597229d8c3a9c22519fdf",
+            "windows_arm64": "bbacbb6013b6c744ca8ed928a2391e1294a2de5c9b6cec22e8baf4d48fa39ecf"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.6.5 (2026-12-19)\n\n### Other Changes\n\n* **deps:** update debian:13-slim docker digest to 353279d (#128)\n* **release:** run daily and on demand"
+        },
         {
           "version": "0.6.4",
           "releaseDate": "2026-12-18T06:55:28Z",
@@ -11677,6 +11943,25 @@
         "notifications"
       ],
       "versions": [
+        {
+          "version": "0.5.5",
+          "releaseDate": "2026-12-19T09:16:05Z",
+          "downloadUrl": "https://github.com/SemRels/hook-email/releases/download/v0.5.5/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "82329443bf9dbca3ef506844713d6407fd6ff6bacbdb60df3b103986b004970d",
+            "linux_arm64": "877c98e6ee0ebf4d2a9f02cd556e461604301ea0aa1dae738672d403ebbd3256",
+            "darwin_amd64": "8c4dc907aea88461e9fc32acd369e9ce563e6e58706fe2d3e5b27b1bc7a22d1a",
+            "darwin_arm64": "0b92753895b0c17fe436d464f5b74246c140026fd4272460a539ea82385c22c2",
+            "windows_amd64": "0168a4e41e189ec21bf67a93f99b92499db0c65c619f2da3c17c5f0c25624d9d",
+            "windows_arm64": "6666d32948e700f1921e57cd4519a644c1f8b5a610e38c9c0bb4d31abe34661f"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.5.5 (2026-12-19)\n\n### Other Changes\n\n* **deps:** update debian:13-slim docker digest to 353279d (#129)\n* **release:** run daily and on demand"
+        },
         {
           "version": "0.5.4",
           "releaseDate": "2026-12-18T06:48:31Z",
@@ -12518,6 +12803,25 @@
       ],
       "versions": [
         {
+          "version": "0.5.4",
+          "releaseDate": "2026-12-19T09:13:05Z",
+          "downloadUrl": "https://github.com/SemRels/hook-gitplugin/releases/download/v0.5.4/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "fda97040e46e6bcfe5b8cb1fc3dcd76b1ae29fcdcbedbdc24d94690527f0a0b4",
+            "linux_arm64": "212ebe418d7558e046d1a4ade1355c52cfecca95a6b536869e24d2bfd67b409f",
+            "darwin_amd64": "e58847822dff2d5d8af8c5190b98ae86047dc6dcdfb03a6a7bc4cfd52076a6b0",
+            "darwin_arm64": "199e01bc1cb9592e6edec9ed240dd9fb1789907443c55271e624d521f85ff601",
+            "windows_amd64": "de16a4fdd2408b1300041fdd1170befcbb378b68ce7454df5c538a18acc370e4",
+            "windows_arm64": "c2fdbba4cf5fa92854f0b6a6de1ed2d6c4926fad794a5b47c69b8cee62ecc020"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.5.4 (2026-12-19)\n\n### Other Changes\n\n* **deps:** update debian:13-slim docker digest to 353279d (#127)\n* **release:** run daily and on demand"
+        },
+        {
           "version": "0.5.3",
           "releaseDate": "2026-12-18T07:00:35Z",
           "downloadUrl": "https://github.com/SemRels/hook-gitplugin/releases/download/v0.5.3/plugin-linux-amd64",
@@ -13318,6 +13622,25 @@
       ],
       "versions": [
         {
+          "version": "0.5.4",
+          "releaseDate": "2026-12-19T09:23:27Z",
+          "downloadUrl": "https://github.com/SemRels/hook-jira/releases/download/v0.5.4/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "db8ed9ccfa5c86890967cc7cef113428e7d68d092db6daeecbd58c9e4d163e0e",
+            "linux_arm64": "1ed0408d8a77b5f42e9b923d87727d2ef0451693f0a26cdd8e791b9722326888",
+            "darwin_amd64": "52771aebd5b3fc1b370d735f80a8819ada586b02b39f3594ab56fad6cbeaa2ac",
+            "darwin_arm64": "3c70308b017fc3fc8e311d5c6652b2b5747bc269c7f24f01675b286a7b064f91",
+            "windows_amd64": "6fe2e4ee0f72e7d8e9e60b18095333253aafbc4603b1c80eb986a63127e66780",
+            "windows_arm64": "c13a67dffbea11f113d48967637c1784d5eed07ede7666ab109becfc781adcb9"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.5.4 (2026-12-19)\n\n### Other Changes\n\n* **deps:** update debian:13-slim docker digest to 353279d (#127)\n* **release:** run daily and on demand"
+        },
+        {
           "version": "0.5.3",
           "releaseDate": "2026-12-18T06:51:31Z",
           "downloadUrl": "https://github.com/SemRels/hook-jira/releases/download/v0.5.3/plugin-linux-amd64",
@@ -14117,6 +14440,25 @@
         "notifications"
       ],
       "versions": [
+        {
+          "version": "0.6.4",
+          "releaseDate": "2026-12-19T09:20:46Z",
+          "downloadUrl": "https://github.com/SemRels/hook-matrix/releases/download/v0.6.4/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "da14e93ca5b48b9e9ac1b891c84322edf65cd4cf33f5fb49df523b9bdf3d2184",
+            "linux_arm64": "73b7cbf51a8f1bdc55a60014e93a34c4cda48670b2cc738189fd8ddeed0a00ad",
+            "darwin_amd64": "097c19e9ed8d5be017eb903b9f216b0719c3e0cb7b8f3e259b00f2e471bb2448",
+            "darwin_arm64": "e66e765bcd117e21f3e795a7b3b56e97a2089260993f99fd3a2de0dcd780ec72",
+            "windows_amd64": "5a6f100438ec9909b18003b7bb7c5d00f961cc75aad7b8669599685d9166e1b8",
+            "windows_arm64": "594c3b0b64750b2b5a34d56ec32729c3b607daaf86d6c9591d7b6a9cdb6e6159"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.6.4 (2026-12-19)\n\n### Other Changes\n\n* **deps:** update debian:13-slim docker digest to 353279d (#135)\n* **release:** run daily and on demand"
+        },
         {
           "version": "0.6.3",
           "releaseDate": "2026-12-18T06:59:49Z",
@@ -14936,6 +15278,25 @@
         "slack"
       ],
       "versions": [
+        {
+          "version": "0.6.4",
+          "releaseDate": "2026-12-19T09:19:33Z",
+          "downloadUrl": "https://github.com/SemRels/hook-slack/releases/download/v0.6.4/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "d3b30808c6affab896c53e07f7067a251d9915fe243b218d6a5a2b1c1d7708a1",
+            "linux_arm64": "642cd53e6621dee3831f47a0bc13df3ee8037652419af4cd2dffc8660549239d",
+            "darwin_amd64": "650b521f82047d62cc3cc71cff5ba1cc63ffa537a0642ba8e9971ad2b88535ff",
+            "darwin_arm64": "2b6730b8b1a05c682a3771cfafe68b76890e24d1f349a94a0bfe74a7d0ff7ffc",
+            "windows_amd64": "8fd79edf6e17f2acd7a7ebeee30db13a0e7eca2e6635ede73f9fd8b42590c69b",
+            "windows_arm64": "26f4243a11e0ae217b846d56df82419ff02c1efc139f9bd2bc8c616f0ec27bba"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.6.4 (2026-12-19)\n\n### Other Changes\n\n* **deps:** update debian:13-slim docker digest to 353279d (#133)\n* **release:** run daily and on demand"
+        },
         {
           "version": "0.6.3",
           "releaseDate": "2026-12-18T06:50:32Z",
@@ -15775,6 +16136,25 @@
       ],
       "versions": [
         {
+          "version": "0.5.3",
+          "releaseDate": "2026-12-19T09:25:28Z",
+          "downloadUrl": "https://github.com/SemRels/hook-teams/releases/download/v0.5.3/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "6e0a07541aaf1b679bef8626a534db8e9c342e3ed95133dba38cad68f595a2eb",
+            "linux_arm64": "6e641086700b6bbe1420c9ee168dc9acb8f8918622ca39d6bcfe7a4c661b899e",
+            "darwin_amd64": "ee7d2e4e2244e0bc9930cfcfbd3d097f826b7ab22851368d9981b9af4734d81b",
+            "darwin_arm64": "e86ebe882c38499e51c2f95e1c2da25baf851490656a7b9c0ff0fa8a247eeef2",
+            "windows_amd64": "40a9dc4bdb9cefd1eb9e3e94ce746bb38e395a2ad38ce608277c9ecb2f71a648",
+            "windows_arm64": "c19533b1e08476ff34cd48ffb4e41488614f9055192898a60d327bf6b466b759"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.5.3 (2026-12-19)\n\n### Other Changes\n\n* **deps:** update debian:13-slim docker digest to 353279d (#95)\n* **release:** run daily and on demand"
+        },
+        {
           "version": "0.5.2",
           "releaseDate": "2026-12-18T06:50:30Z",
           "downloadUrl": "https://github.com/SemRels/hook-teams/releases/download/v0.5.2/plugin-linux-amd64",
@@ -16498,6 +16878,25 @@
         "updater"
       ],
       "versions": [
+        {
+          "version": "0.6.7",
+          "releaseDate": "2026-12-19T09:23:33Z",
+          "downloadUrl": "https://github.com/SemRels/updater-cargo/releases/download/v0.6.7/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "4f4731314749835a8446e2d3cc3d1315936862ab6d5719af92fca49eb141922a",
+            "linux_arm64": "fc90fed19f5c727adb9e0b95ad54c2e6128f867d23566e8986b9c27bd3c870c2",
+            "darwin_amd64": "938b183bf0c6f183b46e7aa93bc98ba522a42ca5cb34a9b1ff4f599a89e7efa0",
+            "darwin_arm64": "88256796cfe6163c2a4a25151d87fbaaa38d871a84a11773b76e5bee6afa25fd",
+            "windows_amd64": "909ac43831f0d6f7e71d5384d7ebb9225bf7c61073c21b60d1e5ed6e32b4d48e",
+            "windows_arm64": "921b53d21f49f9b5a3ab79fb88d061a0be74ea2b6931d336b76f7849f4d10fb9"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.6.7 (2026-12-19)\n\n### Other Changes\n\n* **deps:** update debian:13-slim docker digest to 353279d (#127)\n* **release:** run daily and on demand"
+        },
         {
           "version": "0.6.6",
           "releaseDate": "2026-12-18T06:50:15Z",
@@ -17318,6 +17717,25 @@
       ],
       "versions": [
         {
+          "version": "0.6.6",
+          "releaseDate": "2026-12-19T09:20:58Z",
+          "downloadUrl": "https://github.com/SemRels/updater-docker/releases/download/v0.6.6/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "92f94741cf6207d1b5558fa8418aa8a5a49949dfef1a8490ee713c8895f7e645",
+            "linux_arm64": "1360be86c02871fedb9068bbf7cca4d620f7f45727936786519515f3d4ad2721",
+            "darwin_amd64": "125d38c2782b48d4c2f149c6b9763ec0171573461a2ae7a90b4c5a34b819b5ff",
+            "darwin_arm64": "042449b3aa6c4d3f8444e89e6b8ccfaf06153d7e1961d0c69737c8505073f785",
+            "windows_amd64": "f7fcc45a1164187b20976dd30c7190174bfbaf274fa2834b28dfc88547a33374",
+            "windows_arm64": "342460de953aee3910e043dfa5e9096185e022e70a5cd8b308a11836e73ce1c2"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.6.6 (2026-12-19)\n\n### Other Changes\n\n* **deps:** update debian:13-slim docker digest to 353279d (#125)\n* **release:** run daily and on demand"
+        },
+        {
           "version": "0.6.5",
           "releaseDate": "2026-12-18T07:00:13Z",
           "downloadUrl": "https://github.com/SemRels/updater-docker/releases/download/v0.6.5/plugin-linux-amd64",
@@ -18137,6 +18555,25 @@
       ],
       "versions": [
         {
+          "version": "0.6.6",
+          "releaseDate": "2026-12-19T09:05:29Z",
+          "downloadUrl": "https://github.com/SemRels/updater-go/releases/download/v0.6.6/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "6ed778026067ccd1425f2043ecea40d2590e279ae88d5cb32b5fb8a8735659f7",
+            "linux_arm64": "ffc1ee44e5e590cebdd8aa3c1c595a173039d74fc8bf516b6b05bab1feae6e11",
+            "darwin_amd64": "37477ef94aef72478248afdf006bd5fda31148d132ce16d181c2cf5c3724c6f9",
+            "darwin_arm64": "dbe735f3f400c30f34053dd4e6f726b578bb943b382c645aef56257149e1892e",
+            "windows_amd64": "5eff44cecadd0713670b659a7c049021217c10f0bca2e85ecd7b56ab62aed31d",
+            "windows_arm64": "7b27a66b13b2ee77770d440ca6aa23cad263fe5b4bbf547472cfa328fdefc231"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.6.6 (2026-12-19)\n\n### Other Changes\n\n* **deps:** update debian:13-slim docker digest to 353279d (#132)\n* **release:** run daily and on demand"
+        },
+        {
           "version": "0.6.5",
           "releaseDate": "2026-12-18T07:13:47Z",
           "downloadUrl": "https://github.com/SemRels/updater-go/releases/download/v0.6.5/plugin-linux-amd64",
@@ -18955,6 +19392,25 @@
         "updater"
       ],
       "versions": [
+        {
+          "version": "0.6.7",
+          "releaseDate": "2026-12-19T09:19:02Z",
+          "downloadUrl": "https://github.com/SemRels/updater-gradle/releases/download/v0.6.7/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "f586d359939fb4d67a7c996a387959ce206b28eb3d2f67c97e21711cb506449f",
+            "linux_arm64": "e0c2862ad6114d4e940b94ecf4436f7139a3df8a64a1e91ffe96a5ba41443237",
+            "darwin_amd64": "5415fc590deb02fe1325aa63733c2acf9c53a512f552f4eba4fc813bb5ae0d58",
+            "darwin_arm64": "4ccd7a4c3b8225cfe477f0a9a60046c36be888b7c93d1fa992a0eef6965d80be",
+            "windows_amd64": "6bdc0e5540799a8be67e30498c3ac0a373a3aa41d1c6910b6c6cc9e3e0efcc88",
+            "windows_arm64": "e8fa5e4bc4a53efc0b132188f20673a7202978dc6b5285b399a14755232cb176"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.6.7 (2026-12-19)\n\n### Other Changes\n\n* **deps:** update debian:13-slim docker digest to 353279d (#125)\n* **release:** run daily and on demand"
+        },
         {
           "version": "0.6.6",
           "releaseDate": "2026-12-18T06:56:45Z",
@@ -19793,6 +20249,25 @@
         "updater"
       ],
       "versions": [
+        {
+          "version": "0.7.10",
+          "releaseDate": "2026-12-19T09:18:57Z",
+          "downloadUrl": "https://github.com/SemRels/updater-helm/releases/download/v0.7.10/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "0ba43c468d9b1dea9df112c9577d9aaf451181e44837d25bd12648a1e7678d7a",
+            "linux_arm64": "2883f7e67260e2ec837f5b5ad69a9b86fd026a7226577881141701d7beea81c7",
+            "darwin_amd64": "8d378e48ba630bfaaf398878bca179df60dc56e4dff22d87f63f13440def3311",
+            "darwin_arm64": "aa3dd2d89fa26314bc24cb8b4005cff88b5fd049369b517c5ef2e5afd2777b87",
+            "windows_amd64": "161102287daa0072f5e4b72ed7c3eb402b0f4b47f0dc00835ef08b8cc9892ad5",
+            "windows_arm64": "f44db47dfada44e2ba79ea8280941c2532b75b698659d83a42eaf07df9501ba6"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.7.10 (2026-12-19)\n\n### Other Changes\n\n* **deps:** update debian:13-slim docker digest to 353279d (#126)\n* **release:** run daily and on demand"
+        },
         {
           "version": "0.7.9",
           "releaseDate": "2026-12-18T06:58:23Z",
@@ -21432,6 +21907,25 @@
       ],
       "versions": [
         {
+          "version": "0.6.9",
+          "releaseDate": "2026-12-19T09:24:38Z",
+          "downloadUrl": "https://github.com/SemRels/updater-maven/releases/download/v0.6.9/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "7f3ed6a23d1a67b1350e33b76358431382c9cd31a79a99629525ab0ad3b61ca7",
+            "linux_arm64": "65fa48354bb9c92b99a508ad8fcf835a469c64af1609d5e3e4afe4e235c265c0",
+            "darwin_amd64": "92ea8ce79e75a7a0511b712fc2bf382b5abd4bf360d91a80acd924c1c6b07532",
+            "darwin_arm64": "1a19c6ec0292f85a718cceace94ddeb4863c3c827aa52d8b63df798ca7adceb8",
+            "windows_amd64": "7947c3cecfda5a757818f58109f613c8bbd5667970cfc64d966f26274d273a08",
+            "windows_arm64": "a44e19d46b468e8cc8d32de92f7022e15b77142545d23f2eba2e753824e25df4"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.6.9 (2026-12-19)\n\n### Other Changes\n\n* **deps:** update debian:13-slim docker digest to 353279d (#126)\n* **release:** run daily and on demand"
+        },
+        {
           "version": "0.6.8",
           "releaseDate": "2026-12-17T22:42:50Z",
           "downloadUrl": "https://github.com/SemRels/updater-maven/releases/download/v0.6.8/plugin-linux-amd64",
@@ -22327,6 +22821,25 @@
       ],
       "versions": [
         {
+          "version": "0.7.10",
+          "releaseDate": "2026-12-19T09:06:23Z",
+          "downloadUrl": "https://github.com/SemRels/updater-npm/releases/download/v0.7.10/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "b3e7f988f37c4eccd6d3702a6d3f901f454e8b909e012d0c15126fcbd22e5d09",
+            "linux_arm64": "658fbe7f90556c2a902038fba2561b886be5b9895c5bc93ea057051ffeff37c9",
+            "darwin_amd64": "8943a4357995122aeaf2c0ac9d1b83227e975549591b96c8044de320ec943587",
+            "darwin_arm64": "68107b0129a3ce52485290b73cf8093fad5bdf312e1741dd4f9319dd76b44c0b",
+            "windows_amd64": "b218cb80fa9eee6f37655153873cb09642db76972659931af5c79fa779da633b",
+            "windows_arm64": "5722c65080fef1ed5468fa836692dd2e46c46129facb32277907a6d594a2774b"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.7.10 (2026-12-19)\n\n### Other Changes\n\n* **deps:** update debian:13-slim docker digest to 353279d (#133)\n* **release:** run daily and on demand"
+        },
+        {
           "version": "0.7.9",
           "releaseDate": "2026-12-18T07:04:57Z",
           "downloadUrl": "https://github.com/SemRels/updater-npm/releases/download/v0.7.9/plugin-linux-amd64",
@@ -23165,6 +23678,25 @@
       ],
       "versions": [
         {
+          "version": "0.6.8",
+          "releaseDate": "2026-12-19T09:13:10Z",
+          "downloadUrl": "https://github.com/SemRels/updater-nuget/releases/download/v0.6.8/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "1eeef1f2e9f9154d1262784a0e46aca3d5666a7ebb85e00efd7a6855a003843c",
+            "linux_arm64": "dcbcd24db8bee74682894ca874d677ce5d70de138ee3b4ba25949b6ff50c9f4f",
+            "darwin_amd64": "fcea3da21e132d1c9bb207ca12c9f4e5757f76d89a5ad8df5b20e9839e4151c2",
+            "darwin_arm64": "1ce91bb66b1f7016d812947feb3422e5913f40876bee02d3aa2563bc2615942e",
+            "windows_amd64": "07f5c3998a54a47af9d1eaad3db656998b18e4afc366d2722a84a37def1c1390",
+            "windows_arm64": "6e26cbff9657d23f2c1844595189bd87f0165ab17fe6d36b5480be87f33590c8"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.6.8 (2026-12-19)\n\n### Other Changes\n\n* **deps:** update debian:13-slim docker digest to 353279d (#127)\n* **release:** run daily and on demand"
+        },
+        {
           "version": "0.6.7",
           "releaseDate": "2026-12-18T07:01:09Z",
           "downloadUrl": "https://github.com/SemRels/updater-nuget/releases/download/v0.6.7/plugin-linux-amd64",
@@ -23983,6 +24515,25 @@
         "updater"
       ],
       "versions": [
+        {
+          "version": "0.6.7",
+          "releaseDate": "2026-12-19T09:12:52Z",
+          "downloadUrl": "https://github.com/SemRels/updater-python/releases/download/v0.6.7/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "3fefd1364c401c2e15d6737155acb33910c80ad0bac2881a1fa233ef9ca584c1",
+            "linux_arm64": "1de2e9005823b1e963add366a931b45ff9f2408fbee52ac9d146a88be9ee00ca",
+            "darwin_amd64": "eb56faac7d3ea2fbb4e5c6d54cdd89af4c7548178fe3496a4665365bc9606e2e",
+            "darwin_arm64": "eeb03bfb0a93e8e39194cc8d5f5f1311121c65b29456ecd5661c447ac019b249",
+            "windows_amd64": "92406fd71b6977ba220759effe1ff218dc673818df4c9174beb460bb21348caf",
+            "windows_arm64": "051a5c878a6a739a0eb8f4a49c902c1ed07070c6384a2dccad157b5fa0c92c27"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.6.7 (2026-12-19)\n\n### Other Changes\n\n* **deps:** update debian:13-slim docker digest to 353279d (#135)\n* **release:** run daily and on demand"
+        },
         {
           "version": "0.6.6",
           "releaseDate": "2026-12-18T07:05:05Z",
@@ -26365,6 +26916,25 @@
       ],
       "versions": [
         {
+          "version": "0.5.6",
+          "releaseDate": "2026-12-19T09:16:43Z",
+          "downloadUrl": "https://github.com/SemRels/packager-nfpm/releases/download/v0.5.6/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "33327dfd1ea3bc4ebd4fe917c956af03c7289166499d7284275183fa88f77c4d",
+            "linux_arm64": "ccad37b2d73086f42fd1b24e09ba60acf67113a50a9ada2e583c0abcbef67514",
+            "darwin_amd64": "43b7a151158db415bbdeb48b255c2abef71cc5b24a6ca53ac166a18d14746ea7",
+            "darwin_arm64": "80630c3ac1554c2aef3b9a0b3ea07a790d76d57dc842bf3f4bff15fea94bb1ec",
+            "windows_amd64": "107a4f53e67ace9501e4f77ab2879d22b62e692d1ee00c0fe65709c7395c5fc8",
+            "windows_arm64": "0e051cb3703ab71a891a8c55231345e4a20e7e53c386c59edce7be02924ebf4f"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.5.6 (2026-12-19)\n\n### Other Changes\n\n* **deps:** update debian:13-slim docker digest to 353279d (#85)\n* **release:** run daily and on demand"
+        },
+        {
           "version": "0.5.5",
           "releaseDate": "2026-12-18T06:52:43Z",
           "downloadUrl": "https://github.com/SemRels/packager-nfpm/releases/download/v0.5.5/plugin-linux-amd64",
@@ -27450,6 +28020,25 @@
       ],
       "versions": [
         {
+          "version": "0.5.6",
+          "releaseDate": "2026-12-19T09:24:29Z",
+          "downloadUrl": "https://github.com/SemRels/publisher-generic-http/releases/download/v0.5.6/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "253bc5238c4d53a3622f0c63eba858b4fd274b244306c0f5481bf2ff20d9102a",
+            "linux_arm64": "3ac72342e3e3c5c637398b8ca1653ede48e4eca5f6faef461182b3694f1ac0ef",
+            "darwin_amd64": "2a0e485e05913b241a56bc1ccafc68290a2ed2a82c2c49ad06deb069219bd067",
+            "darwin_arm64": "e6b5981642c1578838cdccd2f8f8de4a9356ff8993486e31d674a4287d347ee8",
+            "windows_amd64": "5a2de9bde5efb1c21f0dee8bb613f25017b6029e009f8f5da800f6c213d1d519",
+            "windows_arm64": "90e9702f1cc6a97652a99c4ef6facacadbbc2a637b75b3f466de1e3486ad7f7e"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.5.6 (2026-12-19)\n\n### Other Changes\n\n* **deps:** update debian:13-slim docker digest to 353279d (#89)\n* **release:** run daily and on demand"
+        },
+        {
           "version": "0.5.5",
           "releaseDate": "2026-12-18T07:07:40Z",
           "downloadUrl": "https://github.com/SemRels/publisher-generic-http/releases/download/v0.5.5/plugin-linux-amd64",
@@ -28322,6 +28911,25 @@
         "registry"
       ],
       "versions": [
+        {
+          "version": "0.5.6",
+          "releaseDate": "2026-12-19T09:18:27Z",
+          "downloadUrl": "https://github.com/SemRels/publisher-oci/releases/download/v0.5.6/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "dbfb96d9b2fbd9256de27e2e7ff0cf4671389904bf936396144ce5782e2b34e3",
+            "linux_arm64": "576bb757fb5afa548feaaec8c7be29c3ad6226c4271c87e99164b1a3e96ffbde",
+            "darwin_amd64": "a4b35f239e468a009ab339f14a0ea3ba3751e3aa82885d92fc9dc0866776dc9b",
+            "darwin_arm64": "273fc36352b76e44f4599b9070758e7cd1d00835a7687e009237967c763e2321",
+            "windows_amd64": "16d0d88c1fc66b803bbbccad57539048ebe9e0216a115ceecfd400565895aae9",
+            "windows_arm64": "e0624fd1b886576390d0c42569993bef6d49f68e3963138280070cf6202a2dd0"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.5.6 (2026-12-19)\n\n### Other Changes\n\n* **deps:** update debian:13-slim docker digest to 353279d (#90)\n* **release:** run daily and on demand"
+        },
         {
           "version": "0.5.5",
           "releaseDate": "2026-12-18T06:46:28Z",
