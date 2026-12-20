@@ -48,6 +48,8 @@ const OFFICIAL_PLUGINS = [
   { repo: 'updater-replace', name: 'replace', category: 'updater', description: 'Generic regex and literal file updater', tags: ['files', 'replace', 'updater'] },
   { repo: 'updater-ruby', name: 'ruby', category: 'updater', description: 'Ruby gem version updater', tags: ['ruby', 'updater'], canonicalOnly: true },
   { repo: 'updater-mix', name: 'mix', category: 'updater', description: 'Elixir Mix project version updater', tags: ['elixir', 'mix', 'updater'], canonicalOnly: true },
+  { repo: 'updater-mcp', name: 'mcp', category: 'updater', description: 'Updates MCP server manifests (server.json) and pinned MCP client references', tags: ['mcp', 'model-context-protocol', 'server-json', 'ai', 'updater'] },
+  { repo: 'updater-ai-plugin', name: 'ai-plugin', category: 'updater', description: 'Updates AI agent plugins, marketplaces, extensions and skills (Claude Code, Copilot, Codex, Gemini CLI, Agent Skills)', tags: ['ai', 'agents', 'claude-code', 'copilot', 'gemini-cli', 'agent-skills', 'codex', 'plugins', 'skills'], aliases: ['@semrel/updater-agent-plugin'] },
   { repo: 'packager-nfpm', name: 'nfpm', category: 'packager', description: 'nFPM package builder for deb/rpm/apk artifacts', tags: ['nfpm', 'packager', 'linux'] },
   // The catalog entry is emitted only after sync validates a real release and its checksummed assets.
   { repo: 'publisher-docker', name: 'docker', category: 'publisher', description: 'Existing Docker image publisher', tags: ['publisher', 'docker', 'images', 'registry'] },
@@ -314,6 +316,7 @@ function buildPluginEntry(spec, owner, repoMetadata, existingPlugin) {
   if (!spec.canonicalOnly && (!shortAliasOwners[spec.name] || shortAliasOwners[spec.name] === spec.repo)) {
     aliases.push(`@semrel/${spec.name}`, spec.name);
   }
+  aliases.push(...(spec.aliases || []));
   aliases.sort();
   return {
     namespace: '@semrel',

@@ -27,8 +27,8 @@ var firstPartyRepositories = []string{
 	"provider-bitbucket", "provider-git", "provider-gitea", "provider-github", "provider-gitlab",
 	"publisher-crates", "publisher-docker", "publisher-generic-http", "publisher-gradle-plugin", "publisher-hex", "publisher-maven",
 	"publisher-npm", "publisher-nuget", "publisher-oci", "publisher-pubdev", "publisher-pypi", "publisher-rubygems", "publisher-vscode",
-	"updater-cargo", "updater-composer", "updater-docker", "updater-go", "updater-gradle",
-	"updater-helm", "updater-homebrew", "updater-maven", "updater-mix", "updater-npm", "updater-nuget",
+	"updater-ai-plugin", "updater-cargo", "updater-composer", "updater-docker", "updater-go", "updater-gradle",
+	"updater-helm", "updater-homebrew", "updater-maven", "updater-mcp", "updater-mix", "updater-npm", "updater-nuget",
 	"updater-pubspec", "updater-python", "updater-replace", "updater-ruby", "updater-terraform",
 }
 
@@ -54,6 +54,13 @@ var legacyShortTargets = map[string]string{
 	"homebrew": "updater-homebrew", "maven": "updater-maven", "npm": "updater-npm",
 	"nuget": "updater-nuget", "pubspec": "updater-pubspec", "python": "updater-python",
 	"replace": "updater-replace", "terraform": "updater-terraform",
+	"ai-plugin": "updater-ai-plugin", "mcp": "updater-mcp",
+}
+
+// additionalAliases lists extra compatibility references that cannot be
+// derived from the repository name.
+var additionalAliases = map[string][]string{
+	"updater-ai-plugin": {FirstPartyNamespace + "/updater-agent-plugin"},
 }
 
 var firstPartyByRepository = buildFirstPartyIndex()
@@ -86,6 +93,7 @@ func buildFirstPartyIndex() map[string]FirstPartyPlugin {
 		if legacyShortTargets[short] == repository {
 			aliases = append(aliases, FirstPartyNamespace+"/"+short, short)
 		}
+		aliases = append(aliases, additionalAliases[repository]...)
 		result[repository] = FirstPartyPlugin{
 			Repository: repository,
 			Category:   category,
