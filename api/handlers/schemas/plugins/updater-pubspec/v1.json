@@ -3,6 +3,7 @@
   "$id": "https://registry.semrel.io/schemas/plugins/updater-pubspec/v1.json",
   "title": "updater-pubspec plugin configuration",
   "description": "Schema v1 for the updater-pubspec semrel plugin. Configure via SEMREL_* environment variables.",
+  "x-semrel-dry-run": true,
   "type": "object",
   "properties": {
     "SEMREL_PLUGIN_PUBSPEC_PATH": {
@@ -18,19 +19,11 @@
         "release-count"
       ],
       "default": "none",
-      "description": "How to compute the pubspec build number suffix (\"version+build\"). \"none\" leaves the build number untouched, \"increment\" bumps the existing build number by one, \"release-count\" sets it from SEMREL_RELEASE_COUNT (or SEMREL_BUILD_NUMBER as a fallback)."
+      "description": "Build suffix strategy: none, increment, or release-count."
     },
     "SEMREL_PLUGIN_PUBSPEC_BUILD_NUMBER": {
       "type": "string",
-      "description": "Explicit build number to use, overriding SEMREL_PLUGIN_PUBSPEC_BUILD_STRATEGY entirely."
-    },
-    "SEMREL_RELEASE_COUNT": {
-      "type": "string",
-      "description": "Total number of releases so far, supplied by semrel core. Used as the build number when SEMREL_PLUGIN_PUBSPEC_BUILD_STRATEGY is \"release-count\"."
-    },
-    "SEMREL_BUILD_NUMBER": {
-      "type": "string",
-      "description": "Fallback build number supplied by semrel core, used when SEMREL_RELEASE_COUNT is unavailable."
+      "description": "Explicit build number override."
     },
     "SEMREL_VERSION": {
       "type": "string",
