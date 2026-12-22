@@ -2,9 +2,25 @@
 package handlers
 
 import (
+	"context"
+	"crypto/sha256"
+	"encoding/hex"
+	"encoding/json"
+	"net/http"
+	"net/http/httptest"
 	"reflect"
 	"testing"
+
+	"github.com/SemRels/semrel-registry/api/models"
+	"github.com/SemRels/semrel-registry/api/repository"
+	"github.com/SemRels/semrel-registry/api/service"
+	"github.com/gin-gonic/gin"
 )
+
+func digestOf(name string) string {
+	sum := sha256.Sum256([]byte(name))
+	return hex.EncodeToString(sum[:])
+}
 
 func releaseAssets(names ...string) []ghAsset {
 	assets := make([]ghAsset, 0, len(names))
@@ -12,7 +28,7 @@ func releaseAssets(names ...string) []ghAsset {
 		assets = append(assets, ghAsset{
 			Name:               name,
 			BrowserDownloadURL: "https://github.com/SemRels/provider-github/releases/download/v1.0.0/" + name,
-			Digest:             "sha256:" + name,
+			Digest:             "sha256:" + digestOf(name),
 		})
 	}
 	return assets
@@ -68,7 +84,7 @@ func TestPickChecksumsAndDeriveURLsSupportAssetNamingFamilies(t *testing.T) {
 				t.Fatalf("checksums = %v, want platforms of %v", checksums, tt.want)
 			}
 			for platform, url := range tt.want {
-				if got := checksums[platform]; got != url[len(prefix):] {
+				if got := checksums[platform]; got != digestOf(url[len(prefix):]) {
 					t.Errorf("checksum[%s] = %q, want digest of %q", platform, got, url[len(prefix):])
 				}
 			}
@@ -90,6 +106,64 @@ func TestParsePluginAssetRejectsUnrelatedAssets(t *testing.T) {
 	} {
 		if _, ok := parsePluginAsset(name); ok {
 			t.Errorf("parsePluginAsset(%q) matched, want no match", name)
+		}
+	}
+}
+
+// Plugins may switch the asset naming between releases; every version must keep
+// resolving to the assets of its own release.
+func TestExportKeepsPerVersionAssetNamingAcrossReleases(t *testing.T) {
+	store, err := repository.NewFileRepository(t.TempDir())
+	if err != nil {
+		t.Fatal(err)
+	}
+	ctx := context.Background()
+	manager := service.NewPluginService(store)
+	plugin, err := manager.CreatePlugin(ctx, models.Plugin{
+		Name: "provider-github", Category: "provider", Author: "SemRels",
+		Repository: "https://github.com/SemRels/provider-github", Status: models.StatusActive,
+	})
+	if err != nil {
+		t.Fatal(err)
+	}
+	releases := map[string][]string{
+		"0.8.0": {"plugin-linux-amd64", "plugin-darwin-arm64"},
+		"0.9.0": {"semrel-plugin-provider-github-linux-amd64", "semrel-plugin-provider-github-darwin-arm64"},
+	}
+	for version, names := range releases {
+		assets := releaseAssets(names...)
+		if _, err := manager.CreateVersion(ctx, plugin.Ref(), models.PluginVersion{
+			PluginID: plugin.ID, Version: version,
+			DownloadURL: pickDownloadURL(assets), Checksums: pickChecksums(assets),
+		}); err != nil {
+			t.Fatal(err)
+		}
+	}
+
+	router := gin.New()
+	router.GET("/plugins.json", NewSyncHandler(manager).PluginsJSON)
+	response := httptest.NewRecorder()
+	router.ServeHTTP(response, httptest.NewRequest(http.MethodGet, "/plugins.json", nil))
+	var index struct {
+		Plugins []struct {
+			Versions []struct {
+				Version      string
+				DownloadURLs map[string]string `json:"downloadUrls"`
+			}
+		}
+	}
+	if err := json.Unmarshal(response.Body.Bytes(), &index); err != nil || len(index.Plugins) != 1 {
+		t.Fatalf("unexpected export (%v): %s", err, response.Body)
+	}
+	const prefix = "https://github.com/SemRels/provider-github/releases/download/v1.0.0/"
+	for _, v := range index.Plugins[0].Versions {
+		want := map[string]string{}
+		for _, name := range releases[v.Version] {
+			parsed, _ := parsePluginAsset(name)
+			want[parsed.platform] = prefix + name
+		}
+		if !reflect.DeepEqual(v.DownloadURLs, want) {
+			t.Errorf("version %s downloadUrls = %v, want %v", v.Version, v.DownloadURLs, want)
 		}
 	}
 }

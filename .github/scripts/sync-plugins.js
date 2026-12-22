@@ -432,6 +432,9 @@ async function main() {
         version,
         releaseDate: release.published_at || release.created_at || new Date().toISOString(),
         downloadUrl: checksumResult.binaryUrls.linux_amd64 || Object.values(checksumResult.binaryUrls)[0] || release.html_url,
+        // Explicit per-version URLs keep older releases installable when a
+        // plugin changes its asset naming in a later release.
+        downloadUrls: checksumResult.binaryUrls,
         checksums: checksumResult.checksums,
         prerelease: Boolean(release.prerelease),
         compatibility: {
