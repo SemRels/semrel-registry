@@ -229,40 +229,50 @@ function extractChecksum(content) {
   return match ? match[0].toLowerCase() : null;
 }
 
-function detectPlatform(assetName, pluginName) {
-  const escapedName = escapeRegExp(pluginName);
-  const patterns = [
-    new RegExp(`^semrel-plugin-${escapedName}_(linux|darwin|windows)_(amd64|arm64)(?:\\.exe)?$`),
-    new RegExp(`^plugin-(linux|darwin|windows)-(amd64|arm64)(?:\\.exe)?$`)
-  ];
+// Supported release asset layouts (must stay in sync with api/handlers/download_urls.go):
+//   plugin-{os}-{arch}[.exe]                (legacy)
+//   semrel-plugin-{name}-{os}-{arch}[.exe]  (full binary name, e.g. for go install)
+//   semrel-plugin-{name}_{os}_{arch}[.exe]  (GoReleaser style)
+const PLATFORM_ASSET_PATTERN = /^(plugin|semrel-plugin-[a-z0-9][a-z0-9._-]*?)([-_])(linux|darwin|windows)\2(amd64|arm64)(?:\.exe)?$/;
 
-  for (const pattern of patterns) {
-    const match = assetName.match(pattern);
-    if (match) {
-      return `${match[1]}_${match[2]}`;
-    }
+function detectPlatform(assetName) {
+  const match = String(assetName || '').match(PLATFORM_ASSET_PATTERN);
+  if (!match) {
+    return null;
   }
-
-  return null;
+  return { family: `${match[1]}${match[2]}`, platform: `${match[3]}_${match[4]}` };
 }
 
 async function resolveChecksums(release, pluginName, token, summary) {
   const binaryUrls = {};
   const checksumAssets = {};
 
+  const binaries = [];
+  const checksumFiles = [];
   for (const asset of release.assets || []) {
     const name = asset.name || '';
-    if (name.endsWith('.sha256')) {
-      const platform = detectPlatform(name.slice(0, -7), pluginName);
-      if (platform) {
-        checksumAssets[platform] = asset;
-      }
-      continue;
+    const isChecksum = name.endsWith('.sha256');
+    const detected = detectPlatform(isChecksum ? name.slice(0, -7) : name);
+    if (detected) {
+      (isChecksum ? checksumFiles : binaries).push({ ...detected, asset });
     }
+  }
 
-    const platform = detectPlatform(name, pluginName);
-    if (platform) {
-      binaryUrls[platform] = asset.browser_download_url;
+  // Use a single naming family per release so binaries and checksums match,
+  // preferring legacy "plugin-" assets while both layouts are published.
+  const families = binaries.map((entry) => entry.family);
+  const family = families.find((name) => name === 'plugin-')
+    || binaries.find((entry) => entry.platform === 'linux_amd64')?.family
+    || families[0];
+
+  for (const entry of binaries) {
+    if (entry.family === family) {
+      binaryUrls[entry.platform] = entry.asset.browser_download_url;
+    }
+  }
+  for (const entry of checksumFiles) {
+    if (entry.family === family) {
+      checksumAssets[entry.platform] = entry.asset;
     }
   }
 
@@ -493,5 +503,6 @@ if (require.main === module) {
 module.exports = {
   OFFICIAL_PLUGINS,
   buildPluginEntry,
+  detectPlatform,
   selectPlugins
 };
