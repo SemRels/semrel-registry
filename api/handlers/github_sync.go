@@ -1156,32 +1156,30 @@ func ownerRepoFromURL(repoURL string) (string, string) {
 // GitHub provides a "digest" field ("sha256:hexhash") for each asset, which
 // we use directly — no need to download the individual .sha256 files.
 // Keys use the semrel convention: "linux_amd64", "darwin_arm64", etc.
+// Asset names may use the legacy "plugin-{os}-{arch}" or a full binary name
+// (see pluginAssetPattern); only one naming family is used per release.
 func pickChecksums(assets []ghAsset) map[string]string {
 	checksums := make(map[string]string)
+	family := preferredAssetFamily(assets)
 	for _, a := range assets {
-		// Skip checksum text files and non-binary assets.
-		if strings.HasSuffix(a.Name, ".sha256") || strings.HasSuffix(a.Name, ".txt") {
-			continue
-		}
 		if a.Digest == "" {
 			continue
 		}
-		// Parse platform from name: "plugin-linux-amd64" or "plugin-windows-arm64.exe"
-		base := strings.TrimPrefix(a.Name, "plugin-")
-		base = strings.TrimSuffix(base, ".exe")
-		// Convert "linux-amd64" → "linux_amd64" (semrel convention)
-		parts := strings.SplitN(base, "-", 2)
-		if len(parts) != 2 {
+		parsed, ok := parsePluginAsset(a.Name)
+		if !ok || parsed.family() != family {
 			continue
 		}
-		key := parts[0] + "_" + parts[1]
-		// Strip "sha256:" prefix from digest
-		hash := strings.TrimPrefix(a.Digest, "sha256:")
-		checksums[key] = hash
+		checksums[parsed.platform] = strings.TrimPrefix(a.Digest, "sha256:")
 	}
 	return checksums
 }
 func pickDownloadURL(assets []ghAsset) string {
+	family := preferredAssetFamily(assets)
+	for _, a := range assets {
+		if parsed, ok := parsePluginAsset(a.Name); ok && parsed.family() == family && parsed.platform == "linux_amd64" {
+			return a.BrowserDownloadURL
+		}
+	}
 	for _, a := range assets {
 		if strings.HasSuffix(a.Name, ".sha256") || strings.HasSuffix(a.Name, ".txt") {
 			continue

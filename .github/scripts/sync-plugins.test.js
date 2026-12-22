@@ -4,7 +4,7 @@
 
 const assert = require('node:assert/strict');
 const test = require('node:test');
-const { OFFICIAL_PLUGINS, buildPluginEntry, selectPlugins } = require('./sync-plugins');
+const { OFFICIAL_PLUGINS, buildPluginEntry, detectPlatform, selectPlugins } = require('./sync-plugins');
 const { validateVersion } = require('./registry-utils');
 
 test('repository selection limits sync and rejects unknown names', () => {
@@ -90,4 +90,19 @@ test('new plugins expose canonical and short aliases', () => {
     buildPluginEntry(replace, 'SemRels', null, null).aliases,
     ['@semrel/replace', 'replace', 'updater-replace']
   );
+});
+
+test('detectPlatform accepts legacy and full binary asset names', () => {
+  assert.deepEqual(detectPlatform('plugin-linux-amd64'), { family: 'plugin-', platform: 'linux_amd64' });
+  assert.deepEqual(detectPlatform('plugin-windows-arm64.exe'), { family: 'plugin-', platform: 'windows_arm64' });
+  assert.deepEqual(
+    detectPlatform('semrel-plugin-provider-github-darwin-arm64'),
+    { family: 'semrel-plugin-provider-github-', platform: 'darwin_arm64' }
+  );
+  assert.deepEqual(
+    detectPlatform('semrel-plugin-github_linux_amd64'),
+    { family: 'semrel-plugin-github_', platform: 'linux_amd64' }
+  );
+  assert.equal(detectPlatform('plugin-linux_amd64'), null);
+  assert.equal(detectPlatform('checksums.txt'), null);
 });
