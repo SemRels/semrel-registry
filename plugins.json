@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-21T11:13:03.883Z",
+  "generatedAt": "2026-12-22T10:26:55.698Z",
   "plugins": [
     {
       "namespace": "@semrel",
@@ -21,6 +21,25 @@
         "releases"
       ],
       "versions": [
+        {
+          "version": "0.7.5",
+          "releaseDate": "2026-12-21T10:44:00Z",
+          "downloadUrl": "https://github.com/SemRels/provider-bitbucket/releases/download/v0.7.5/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "ffd91a6c22d957eb1af97dd4f9f9b8ba8711c9e397c41e1f5d7d7aa37a213dfd",
+            "linux_arm64": "67c1d5b1a8f931acca4b981905be8e168dcaf659e7949a59db5b10ab7d615527",
+            "darwin_amd64": "4cdbffae1c2b12eda872765167147dd363a2f5cd947b4d488b678d7e1c4061be",
+            "darwin_arm64": "63bac84550b10d9f15ed11383c690886e031d18048026c388652953d0da5c988",
+            "windows_amd64": "f2641eb734424fe2a0e586698662fdc94aa1f55e420fb5a2894d387eb3da9d07",
+            "windows_arm64": "c970f04ff8c6c9106805c0896d3aabcb54c405fcf46b33328213ae963ba842b7"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.7.5 (2026-12-21)\n\n### Other Changes\n\n* **mise:** update dependency prek to v0.6.2 (#127)\n* **release:** announce releases on Discord via hook-discord\n* **deps:** update debian:13-slim docker digest to faa19aa (#126)\n* **tools:** update softprops/action-gh-release digest to b8fc24e (#124)"
+        },
         {
           "version": "0.7.4",
           "releaseDate": "2026-12-19T09:19:51Z",
@@ -859,6 +878,25 @@
         "repository"
       ],
       "versions": [
+        {
+          "version": "0.6.17",
+          "releaseDate": "2026-12-21T10:26:20Z",
+          "downloadUrl": "https://github.com/SemRels/provider-git/releases/download/v0.6.17/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "f43a5c814a7c018f9083d7fb6da738c4f419c3f9f387512f91292b3b443bef14",
+            "linux_arm64": "c1b2e5e49fdb574763352f711e4210412549feaacd3591823449a92f3c23963d",
+            "darwin_amd64": "5c1c112f856b00c6d8f08b1edf1f14e33c8581ec747a9b1c62bca6711889820c",
+            "darwin_arm64": "b96671de845732ec480fad2ba50a477267a19d92851b8c556c494e945156dcd0",
+            "windows_amd64": "0c65380b334e5277dc5eaf3064ebc36379c115b5159bfb52373601516d7ea9ad",
+            "windows_arm64": "29f9e5324b3d8f4ffc7e09b13cd3bc7d559290702abedd42f7120a98ab6b54a4"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.6.17 (2026-12-21)\n\n### Other Changes\n\n* **mise:** update dependency prek to v0.6.2 (#130)\n* **release:** announce releases on Discord via hook-discord\n* **deps:** update debian:13-slim docker digest to faa19aa (#129)\n* **tools:** update softprops/action-gh-release digest to b8fc24e (#127)"
+        },
         {
           "version": "0.6.16",
           "releaseDate": "2026-12-19T09:05:09Z",
@@ -1717,6 +1755,25 @@
       ],
       "versions": [
         {
+          "version": "0.7.5",
+          "releaseDate": "2026-12-21T10:33:56Z",
+          "downloadUrl": "https://github.com/SemRels/provider-gitea/releases/download/v0.7.5/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "853c871be8b316066b7f0abf6bb3180b43a7e20666019df37457f86bb45826c4",
+            "linux_arm64": "cdebdf0a4124840db651b9be6f7757f038f0e9fb5416dd56b3045e8ca55ed394",
+            "darwin_amd64": "02f9e726920d7ec3d9dbe0f52cc5f7d12810f053ad4b301cc123f6b1e0e14076",
+            "darwin_arm64": "e961eb2ca823e94728f8c6878ac41006c1aba48c3340b068d55d7623e5bb30c3",
+            "windows_amd64": "71926d31ea391705b5b84ed2acce530fa5ea7c20ea11e4c289200bba9b8eced8",
+            "windows_arm64": "509f948cafb8da3b3f76f70d632f29912858e943e4b4364bac696e3004f22c13"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.7.5 (2026-12-21)\n\n### Other Changes\n\n* **release:** announce releases on Discord via hook-discord\n* **mise:** update dependency prek to v0.6.2 (#133)\n* **deps:** update debian:13-slim docker digest to faa19aa (#132)\n* **tools:** update softprops/action-gh-release digest to b8fc24e (#130)"
+        },
+        {
           "version": "0.7.4",
           "releaseDate": "2026-12-19T09:12:58Z",
           "downloadUrl": "https://github.com/SemRels/provider-gitea/releases/download/v0.7.4/plugin-linux-amd64",
@@ -2554,6 +2611,25 @@
         "releases"
       ],
       "versions": [
+        {
+          "version": "0.8.0",
+          "releaseDate": "2026-12-21T10:52:09Z",
+          "downloadUrl": "https://github.com/SemRels/provider-github/releases/download/v0.8.0/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "9912a1c766e360b8e4558e6d0caad8f837f510fcdfd7e263efd3eaaf798e8f9d",
+            "linux_arm64": "ee2437c46ef1ac567cc5708cd97536373637ee877da6a9fb33107f481db9c33c",
+            "darwin_amd64": "ea11377e0b8fd6d8fa66c6f20f65e02059542f2ee444188a8540147804484755",
+            "darwin_arm64": "534d0e8c4354ddee47c126efe7f726a8db1108111f5517b5478c80409213b513",
+            "windows_amd64": "216960e520aa02739b2fd955d54a96f3805578091e88357c459bffe1dfa605a8",
+            "windows_arm64": "3cbd37dcadd075d73bea9a2f319ca3ac06530e5647cd062def310cdb6ca54625"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.8.0 (2026-12-21)\n\n### Features\n\n* support release-PR mode pull-request operations (#134)\n\n### Other Changes\n\n* **release:** announce releases on Discord via hook-discord\n* **mise:** update dependency prek to v0.6.2 (#137)\n* **deps:** update debian:13-slim docker digest to faa19aa (#136)\n* **tools:** update softprops/action-gh-release digest to b8fc24e (#133)"
+        },
         {
           "version": "0.7.5",
           "releaseDate": "2026-12-19T09:25:50Z",
@@ -3411,6 +3487,25 @@
         "releases"
       ],
       "versions": [
+        {
+          "version": "0.10.0",
+          "releaseDate": "2026-12-21T10:28:54Z",
+          "downloadUrl": "https://github.com/SemRels/provider-gitlab/releases/download/v0.10.0/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "972aa88878471ddd8087f5518968eef250649a6ae339f0a529868a9f2513cf47",
+            "linux_arm64": "34d652e0d896367f2520f5f8de4a987a791dd3d918060416a1bcd258e8808940",
+            "darwin_amd64": "4344b7c1dcd516073e529e2c814737ad5b1914d09784ab08491919cff4916a93",
+            "darwin_arm64": "f8660a867962073b3338a3a296687c581d94181b96f8e13003096a4847428933",
+            "windows_amd64": "1fc23ff093fbbb4293734f83732f2430a93c00cc7e421d87ba75ceebff96ada9",
+            "windows_arm64": "0d99f8adce823a0d8b598cdff654d7964d0e5d49db4e0a63b97ad7f7b1ae80e1"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.10.0 (2026-12-21)\n\n### Features\n\n* support release-PR mode merge-request operations (#138)\n\n### Other Changes\n\n* **release:** announce releases on Discord via hook-discord\n* **mise:** update dependency prek to v0.6.2 (#141)\n* **deps:** update debian:13-slim docker digest to faa19aa (#140)\n* **tools:** update softprops/action-gh-release digest to b8fc24e (#137)"
+        },
         {
           "version": "0.9.3",
           "releaseDate": "2026-12-19T09:09:12Z",
@@ -4288,6 +4383,25 @@
       ],
       "versions": [
         {
+          "version": "0.5.5",
+          "releaseDate": "2026-12-21T10:45:06Z",
+          "downloadUrl": "https://github.com/SemRels/analyzer-conventional/releases/download/v0.5.5/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "6d829e94360e9b9beb21ecb982ab13fcfde8d190991e8b90dca0766143d4c770",
+            "linux_arm64": "cc85be45410190a14139a7dd17db3a46802ce843c88261c7cccb39c7da6f29de",
+            "darwin_amd64": "d38438e698513f74bf99f19730b058ad6c615a84e18005e4c29eb61fb24988b7",
+            "darwin_arm64": "4df6a75efdccd8ce3dccaa9c02cf355e4dd29149828bc8ed26e3bb89ba13f76d",
+            "windows_amd64": "ed58c1f09f4f8b765c07a68525c7bcb634da65807703686016f50d2c968e2c92",
+            "windows_arm64": "35791d6ee76b3d0c8ae5d7db425955240586e8d5a48c491d651083a9f4377ea5"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.5.5 (2026-12-21)\n\n### Other Changes\n\n* **mise:** update dependency prek to v0.6.2 (#138)\n* **release:** announce releases on Discord via hook-discord\n* **deps:** update debian:13-slim docker digest to faa19aa (#137)\n* **tools:** update softprops/action-gh-release digest to b8fc24e (#135)"
+        },
+        {
           "version": "0.5.4",
           "releaseDate": "2026-12-19T09:21:01Z",
           "downloadUrl": "https://github.com/SemRels/analyzer-conventional/releases/download/v0.5.4/plugin-linux-amd64",
@@ -5068,6 +5182,25 @@
         "semver"
       ],
       "versions": [
+        {
+          "version": "0.6.1",
+          "releaseDate": "2026-12-21T10:31:43Z",
+          "downloadUrl": "https://github.com/SemRels/analyzer-default/releases/download/v0.6.1/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "350410592a3d9fcba72bcf26d30d915352b8644a4f29b06a825eedd123250f7a",
+            "linux_arm64": "01ba37309740502f3e60d6dd574edb53a32694c779999dfff4181dfdb845b3e2",
+            "darwin_amd64": "bf63a55664670a2dfdb039ed53f09c1900292a06da62ba98d71b798525087491",
+            "darwin_arm64": "e06feb16e63bf26cd15d7cca37c335a89ccc284c17d79c66d7a658212a66bea9",
+            "windows_amd64": "cd6ff3bf1844eff5bc5f185cd1c31cb4b1867d85aba686120b6aa7f612b3ddce",
+            "windows_arm64": "cf25410cbc887ea9837423e1f808c3c1d90858741fb31958bcf2b93d55f3a644"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.6.1 (2026-12-21)\n\n### Other Changes\n\n* **release:** announce releases on Discord via hook-discord\n* **mise:** update dependency prek to v0.6.2 (#142)\n* **deps:** update debian:13-slim docker digest to faa19aa (#141)\n* **tools:** update softprops/action-gh-release digest to b8fc24e (#139)"
+        },
         {
           "version": "0.6.0",
           "releaseDate": "2026-12-19T09:11:49Z",
@@ -5906,6 +6039,25 @@
         "generator"
       ],
       "versions": [
+        {
+          "version": "0.8.5",
+          "releaseDate": "2026-12-21T10:33:04Z",
+          "downloadUrl": "https://github.com/SemRels/generator-changelog-html/releases/download/v0.8.5/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "bb402831d30a410b699c851d117953f641a19eed2fd825b960bd5ec072ec8072",
+            "linux_arm64": "453d9883f8fbb5c4e6916c07222d4a791b720d95a34facf69a14a50017629b0e",
+            "darwin_amd64": "7ce907601b3b76de2b3d4963fbb782ac9f3eedcf0264b197c9ab33add52b5bab",
+            "darwin_arm64": "36be35a5d1d5b1e3dc68a6c743d07831bd477c35496ac9802e10e684c748ea3d",
+            "windows_amd64": "4bbc29009fba90093594fc144e934129443268ebbb49450b8b702a12e55052f1",
+            "windows_arm64": "1589d396f5a8b4aee2f718736b68fc987ce5bd4e19283113b8c0096006c2a00c"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.8.5 (2026-12-21)\n\n### Other Changes\n\n* **release:** announce releases on Discord via hook-discord\n* **mise:** update dependency prek to v0.6.2 (#130)\n* **deps:** update debian:13-slim docker digest to faa19aa (#129)\n* **tools:** update softprops/action-gh-release digest to b8fc24e (#127)"
+        },
         {
           "version": "0.8.4",
           "releaseDate": "2026-12-19T09:12:32Z",
@@ -6820,6 +6972,25 @@
         "generator"
       ],
       "versions": [
+        {
+          "version": "0.10.4",
+          "releaseDate": "2026-12-21T10:49:18Z",
+          "downloadUrl": "https://github.com/SemRels/generator-changelog-md/releases/download/v0.10.4/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "c008e1b75ea85f8ab4886e104199823a32e4b9964c7bdcd41c06e4961f2831b4",
+            "linux_arm64": "afeaff3b25c7db4fc640673f21dbc0381985a27722f4e55bd74068c70c0263e5",
+            "darwin_amd64": "3cc55296b5a2a8091a2e12fbf7074efb7066f88958b2deaa859f94cca91a6229",
+            "darwin_arm64": "a110c4fe2c8874fc7b6addccffd3b2c837b19135494531b95f56c75426a4ffe3",
+            "windows_amd64": "52f4765d2bac08c9f90de3b51c8403cc15cd2f799f5ec76752e4ee6fe917cf6d",
+            "windows_arm64": "ecb7e55fbe2115c649c4cd18e90a31334f920b520da5b6dc3a2ec118a072d248"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.10.4 (2026-12-21)\n\n### Other Changes\n\n* **mise:** update dependency prek to v0.6.2 (#137)\n* **release:** announce releases on Discord via hook-discord\n* **deps:** update debian:13-slim docker digest to faa19aa (#136)\n* **tools:** update softprops/action-gh-release digest to b8fc24e (#134)"
+        },
         {
           "version": "0.10.3",
           "releaseDate": "2026-12-19T09:23:32Z",
@@ -7830,6 +8001,25 @@
       ],
       "versions": [
         {
+          "version": "0.8.5",
+          "releaseDate": "2026-12-21T10:45:35Z",
+          "downloadUrl": "https://github.com/SemRels/generator-release-notes/releases/download/v0.8.5/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "c5baaf98142c9d90f4beab7231ee8c672eb794aa8588108ec1c161809727a17c",
+            "linux_arm64": "d5621dba6483cd9b743c174b35d80918581a9269c4eaf2ba30916d36e3440547",
+            "darwin_amd64": "9d48af39cc88b5558fbe69e2f74853f145da44f5d09688deccaa18260440197d",
+            "darwin_arm64": "01e1aeeea3d2b7a84f869226746b2d09760e10603d457f48d07512a00e2eb428",
+            "windows_amd64": "c1804557cc355f8f4b50af2caccffe340d8e09fbc37f35e633ac97cfe9dd1619",
+            "windows_arm64": "cbd35201828f425fb3ff02564cbc33fe75d39b506881b6a9fa534e7d879d46a4"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.8.5 (2026-12-21)\n\n### Other Changes\n\n* **mise:** update dependency prek to v0.6.2 (#125)\n* **release:** announce releases on Discord via hook-discord\n* **deps:** update debian:13-slim docker digest to faa19aa (#124)\n* **tools:** update softprops/action-gh-release digest to b8fc24e (#122)"
+        },
+        {
           "version": "0.8.4",
           "releaseDate": "2026-12-19T09:21:01Z",
           "downloadUrl": "https://github.com/SemRels/generator-release-notes/releases/download/v0.8.4/plugin-linux-amd64",
@@ -8687,6 +8877,25 @@
       ],
       "versions": [
         {
+          "version": "0.3.5",
+          "releaseDate": "2026-12-21T10:44:07Z",
+          "downloadUrl": "https://github.com/SemRels/condition-bitbucket-pipelines/releases/download/v0.3.5/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "28879599f66de1cb2f2e7e107e9e0542bcf3fec4d1d9481edcd039bf33525cd3",
+            "linux_arm64": "0546d2cd3d9a5f426eaa315cf45b851d99c75a5861e2046930aec45118ae9a40",
+            "darwin_amd64": "20dc6f6b26681e838168c33c1c2b32dd3fbad74352710a1bcfc380fe1f3e3b64",
+            "darwin_arm64": "f346a5a21cabe95ba16a1c897be7f21eb72b22bd67436da23182742e4b11d254",
+            "windows_amd64": "0875103559e2cdff471b30db7521186120404065bf41a266d110983d97a6d408",
+            "windows_arm64": "b0d89557acd4265b74ef8d7dcb33fb8b976a0706fa6ddfff68fc050119ae9dc0"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.3.5 (2026-12-21)\n\n### Other Changes\n\n* **mise:** update dependency prek to v0.6.2 (#105)\n* **release:** announce releases on Discord via hook-discord\n* **deps:** update debian:13-slim docker digest to faa19aa (#104)\n* **tools:** update softprops/action-gh-release digest to b8fc24e (#102)"
+        },
+        {
           "version": "0.3.4",
           "releaseDate": "2026-12-19T09:19:59Z",
           "downloadUrl": "https://github.com/SemRels/condition-bitbucket-pipelines/releases/download/v0.3.4/plugin-linux-amd64",
@@ -9392,6 +9601,25 @@
       ],
       "versions": [
         {
+          "version": "0.3.5",
+          "releaseDate": "2026-12-21T10:39:12Z",
+          "downloadUrl": "https://github.com/SemRels/condition-circleci/releases/download/v0.3.5/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "8456a0a8543d9515232a26f39d5e15e995c9480a073d7ed5be25a7c266eaf0a5",
+            "linux_arm64": "e60c3dea58ff299806f3a236abcac0ddb27d813d7938cd2fb8dc16e79cfcd275",
+            "darwin_amd64": "7e0e280996ec6106460daf8dace003348f5b51d075016e04502e7ee20e77f61e",
+            "darwin_arm64": "86afd9274a032f61e50072ad6afa8dd1e68d175d9646e45ac82a8e07045255cc",
+            "windows_amd64": "61d1baada7f51d6e0ab041cbc925712a999b3809c1cd9a619cb8d168eaf11412",
+            "windows_arm64": "79b83750d9c797686b0e0b421a1a4c066e56cf9437c066eb60e69b40d502877a"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.3.5 (2026-12-21)\n\n### Other Changes\n\n* **mise:** update dependency prek to v0.6.2 (#106)\n* **release:** announce releases on Discord via hook-discord\n* **deps:** update debian:13-slim docker digest to faa19aa (#105)\n* **tools:** update softprops/action-gh-release digest to b8fc24e (#103)"
+        },
+        {
           "version": "0.3.4",
           "releaseDate": "2026-12-19T09:16:03Z",
           "downloadUrl": "https://github.com/SemRels/condition-circleci/releases/download/v0.3.4/plugin-linux-amd64",
@@ -10096,6 +10324,25 @@
         "workflow"
       ],
       "versions": [
+        {
+          "version": "0.6.6",
+          "releaseDate": "2026-12-21T10:45:52Z",
+          "downloadUrl": "https://github.com/SemRels/condition-generic/releases/download/v0.6.6/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "a9c28fcd3d636f8ee67b8aa8dd21c6d29722acfebc6b960dfebad10489dac43b",
+            "linux_arm64": "01840aa518104b835dc5d5e606db487829ce60617b99ef71ecb4ff6414bc2adf",
+            "darwin_amd64": "53c45082fd3a8838c538178a65c90a0b370dc2dad6a983a6ca6adfd674249a1b",
+            "darwin_arm64": "df7164aed67e97f8d69ac52907173034d9ffd64485129bff8666b94e93a6a0e4",
+            "windows_amd64": "3ec244a3dc1ab3fc4091f20b49f00261fe00b4d9e4abc9a7f4d2d0daf365aa99",
+            "windows_arm64": "0af4c9ef984db96f9e94c14577786aa747d4f45c2ca561642023ccf82d623518"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.6.6 (2026-12-21)\n\n### Other Changes\n\n* **release:** announce releases on Discord via hook-discord\n* **mise:** update dependency prek to v0.6.2 (#128)\n* **deps:** update debian:13-slim docker digest to faa19aa (#127)\n* **tools:** update softprops/action-gh-release digest to b8fc24e (#125)"
+        },
         {
           "version": "0.6.5",
           "releaseDate": "2026-12-19T09:21:17Z",
@@ -10935,6 +11182,25 @@
       ],
       "versions": [
         {
+          "version": "0.5.5",
+          "releaseDate": "2026-12-21T10:34:43Z",
+          "downloadUrl": "https://github.com/SemRels/condition-gitea-actions/releases/download/v0.5.5/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "90ac343103144ce747f5c3b0f862d24d192a581dad91554b93725843a6458f77",
+            "linux_arm64": "e843d9b491ff6dc29ea3cc2ade958b6eecf92190766e0eb9db64a4abe4f669ea",
+            "darwin_amd64": "9f5e748750c733953359df86a267b919a5353d273cc096bf4628a3782677c738",
+            "darwin_arm64": "323e5129205d5e1d331326e99d8c6899419018723f1a0ffa1867dc4c6e3f1333",
+            "windows_amd64": "0f72a948c96456aecbbc9664787a78b509a6adaf55d0e6140ebf504aebbe82bd",
+            "windows_arm64": "928cd8b8ffb2700eab735a30644bcdaf891679133aec6d338433a381d10f7189"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.5.5 (2026-12-21)\n\n### Other Changes\n\n* **mise:** update dependency prek to v0.6.2 (#137)\n* **release:** announce releases on Discord via hook-discord\n* **deps:** update debian:13-slim docker digest to faa19aa (#136)\n* **tools:** update softprops/action-gh-release digest to b8fc24e (#134)"
+        },
+        {
           "version": "0.5.4",
           "releaseDate": "2026-12-19T09:13:11Z",
           "downloadUrl": "https://github.com/SemRels/condition-gitea-actions/releases/download/v0.5.4/plugin-linux-amd64",
@@ -11773,6 +12039,25 @@
       ],
       "versions": [
         {
+          "version": "0.4.5",
+          "releaseDate": "2026-12-21T10:39:03Z",
+          "downloadUrl": "https://github.com/SemRels/condition-github-actions/releases/download/v0.4.5/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "a33139528bbd2ebbc792bff4c3434efbe95ff8ab6d99a5d97f2cb4deb710f068",
+            "linux_arm64": "b5ba14d6f2a2dafb8ab3b3ce1f670107fdcbf46153eb2cefce506fad1199e802",
+            "darwin_amd64": "00494184d71281fdde3e7ed048c7dcd5ac07fe4547322cd4b78a1bcf2c353b4f",
+            "darwin_arm64": "0b8be1a4bf7d9560f5ae2253e6d7637503737a30544a2c5ee70863309e5f0ffa",
+            "windows_amd64": "e212f5206958efd74b97d31002ea4b3ffd6d5d45bd3e19073a547544b05ee852",
+            "windows_arm64": "546f024305fd9717b957ba90b33e1547533b46ec0ce3f286b7a6c626093c4ace"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.4.5 (2026-12-21)\n\n### Other Changes\n\n* **mise:** update dependency prek to v0.6.2 (#136)\n* **release:** announce releases on Discord via hook-discord\n* **deps:** update debian:13-slim docker digest to faa19aa (#135)\n* **tools:** update softprops/action-gh-release digest to b8fc24e (#133)"
+        },
+        {
           "version": "0.4.4",
           "releaseDate": "2026-12-19T09:16:11Z",
           "downloadUrl": "https://github.com/SemRels/condition-github-actions/releases/download/v0.4.4/plugin-linux-amd64",
@@ -12515,6 +12800,25 @@
         "ci"
       ],
       "versions": [
+        {
+          "version": "0.6.6",
+          "releaseDate": "2026-12-21T10:43:17Z",
+          "downloadUrl": "https://github.com/SemRels/condition-gitlab-ci/releases/download/v0.6.6/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "50e3ced31b10b88bd1f1765da84ac2914a4b5bd4d8d3658689fcb251db49fb0a",
+            "linux_arm64": "6b28ac318a89902955dd9995e55d988f3d14c890d0805263822333ceefee1099",
+            "darwin_amd64": "ebab598dc05500e8c7407e20a2b15da4250988f29d715919ccc908d4b216d007",
+            "darwin_arm64": "aafb4ca3d4d9daa4cbd9f5dad28465c0a6fc88de19878ab5dc66b48430c2d0b8",
+            "windows_amd64": "9a44559c9f148e65a0ea3debdb0c735fe88a860bc390544514e6ae1933f3644d",
+            "windows_arm64": "84ecae792a10b6017f340668c927b7bfd952ac95256594d157529dead1b7457b"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.6.6 (2026-12-21)\n\n### Other Changes\n\n* **mise:** update dependency prek to v0.6.2 (#132)\n* **release:** announce releases on Discord via hook-discord\n* **deps:** update debian:13-slim docker digest to faa19aa (#131)\n* **tools:** update softprops/action-gh-release digest to b8fc24e (#129)"
+        },
         {
           "version": "0.6.5",
           "releaseDate": "2026-12-19T09:18:55Z",
@@ -13354,6 +13658,25 @@
       ],
       "versions": [
         {
+          "version": "0.3.5",
+          "releaseDate": "2026-12-21T10:48:27Z",
+          "downloadUrl": "https://github.com/SemRels/hook-discord/releases/download/v0.3.5/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "7987248978c1ed709f7315f6797bc1eb029618447ea5fc8cfba0a42f76620af7",
+            "linux_arm64": "c390dc9d110ebd15853f9aae9b78548c0abdfbc1d8109f8ecb442b4183270c1a",
+            "darwin_amd64": "b0d631d8d3499d6458105b381ee084a471204dfa220077bc5c69ed6e9710dbb7",
+            "darwin_arm64": "06595de7d415845d6274f0f8545bc00173f76c749292a2af363484897b3a6ad7",
+            "windows_amd64": "12315c38632eac08f50ded33eab8c9e7ccf0dd2ce977f93b94e3199aab7871aa",
+            "windows_arm64": "f3fde08d9f7e3afe2fb3bb0161c97b75197cb432e53ff131b8f1360c20a2658c"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.3.5 (2026-12-21)\n\n### Bug Fixes\n\n* **plugin:** build release URL from the prefixed tag name\n\n### Other Changes\n\n* **release:** announce releases on Discord via hook-discord\n* **mise:** update dependency prek to v0.6.2 (#86)\n* **deps:** update debian:13-slim docker digest to faa19aa (#85)\n* **tools:** update softprops/action-gh-release digest to b8fc24e (#82)"
+        },
+        {
           "version": "0.3.4",
           "releaseDate": "2026-12-19T09:23:07Z",
           "downloadUrl": "https://github.com/SemRels/hook-discord/releases/download/v0.3.4/plugin-linux-amd64",
@@ -14001,6 +14324,25 @@
         "notifications"
       ],
       "versions": [
+        {
+          "version": "0.5.6",
+          "releaseDate": "2026-12-21T10:39:27Z",
+          "downloadUrl": "https://github.com/SemRels/hook-email/releases/download/v0.5.6/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "7f16c1553c32b98a5c1272e5a300602f29e6f8305d1dc27d358ec3e00803a124",
+            "linux_arm64": "83d9d09c2064fb12f34eb177fca657f309d391876bfe205d16fb7197f0051fc3",
+            "darwin_amd64": "10df7e7ea8813a6d3cb87e99f371d4755830c2b956ffbfe7c33fb22ded5c3326",
+            "darwin_arm64": "ab58cfb4165492e8a1a723fb0f1f8ce41405081d5b37477b769bbb0636daa596",
+            "windows_amd64": "616838f14997f1e83a80e687920408fafa74164f066d95976922a89116a841ac",
+            "windows_arm64": "72c998ba747d705610bc167397db57a2f8992791bad3bcfe9ea50b4a9c889fca"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.5.6 (2026-12-21)\n\n### Other Changes\n\n* **mise:** update dependency prek to v0.6.2 (#133)\n* **release:** announce releases on Discord via hook-discord\n* **deps:** update debian:13-slim docker digest to faa19aa (#132)\n* **tools:** update softprops/action-gh-release digest to b8fc24e (#130)"
+        },
         {
           "version": "0.5.5",
           "releaseDate": "2026-12-19T09:16:05Z",
@@ -14861,6 +15203,25 @@
       ],
       "versions": [
         {
+          "version": "0.5.5",
+          "releaseDate": "2026-12-21T10:34:03Z",
+          "downloadUrl": "https://github.com/SemRels/hook-gitplugin/releases/download/v0.5.5/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "3b38a984ab7e22d090938804c89f2af167b72bde3768171351848c8e287c81c4",
+            "linux_arm64": "01c4b41167438d37db3f31b197fb44e3d38f0e092747b6bfd96d2b7147d205eb",
+            "darwin_amd64": "853a139f0b8608074e57d594e56331f07bc09bac26bd53f83356bce9be045164",
+            "darwin_arm64": "c145b03b09de58372f1f36662f5cbef1fb47488c6e8b4f9487f65eeeae4d1681",
+            "windows_amd64": "63497308c3f18b5b26c2d7013fcf2082a209ac3d64b6420684e04de8a5457dcf",
+            "windows_arm64": "b463e119831064b63d46c5fcba022c01b88ded685372a0fc581101372f47c86f"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.5.5 (2026-12-21)\n\n### Other Changes\n\n* **release:** announce releases on Discord via hook-discord\n* **mise:** update dependency prek to v0.6.2 (#131)\n* **deps:** update debian:13-slim docker digest to faa19aa (#130)\n* **tools:** update softprops/action-gh-release digest to b8fc24e (#128)"
+        },
+        {
           "version": "0.5.4",
           "releaseDate": "2026-12-19T09:13:05Z",
           "downloadUrl": "https://github.com/SemRels/hook-gitplugin/releases/download/v0.5.4/plugin-linux-amd64",
@@ -15680,6 +16041,25 @@
       ],
       "versions": [
         {
+          "version": "0.5.5",
+          "releaseDate": "2026-12-21T10:48:54Z",
+          "downloadUrl": "https://github.com/SemRels/hook-jira/releases/download/v0.5.5/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "f336e33ecdb5fb427355cdb4f9c1e26709a5fbc666a1ee96ab3238ac094a149e",
+            "linux_arm64": "096745d447c7be5a88fb2fb38ce75b73b89af02c87b63cad86cca614a699b229",
+            "darwin_amd64": "fafc799658aef396d9dcca87bd05b2e068ff29750b6c79c7f930b23ff453f0cc",
+            "darwin_arm64": "d4ce5beb5fd40ab6e8506ca2e5ceaf0f9e1e51a6b4c9506be1cb2d725b8367ce",
+            "windows_amd64": "a17f2cebf142b35d50ba43eec0161d2c5ff87d9b194ea15698e21c880e4dd57d",
+            "windows_arm64": "4cf6d765a2ab086e2d06250d765f744c8f31b7bf34d3651f0f7b35215dcee0e9"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.5.5 (2026-12-21)\n\n### Other Changes\n\n* **release:** announce releases on Discord via hook-discord\n* **mise:** update dependency prek to v0.6.2 (#131)\n* **deps:** update debian:13-slim docker digest to faa19aa (#130)\n* **tools:** update softprops/action-gh-release digest to b8fc24e (#128)"
+        },
+        {
           "version": "0.5.4",
           "releaseDate": "2026-12-19T09:23:27Z",
           "downloadUrl": "https://github.com/SemRels/hook-jira/releases/download/v0.5.4/plugin-linux-amd64",
@@ -16498,6 +16878,25 @@
         "notifications"
       ],
       "versions": [
+        {
+          "version": "0.6.5",
+          "releaseDate": "2026-12-21T10:45:26Z",
+          "downloadUrl": "https://github.com/SemRels/hook-matrix/releases/download/v0.6.5/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "8fe64070f35db667b4986c8518204b153923d5794f94fd1d181e36930e769307",
+            "linux_arm64": "1ae66e5fb0ae77656232ea82026ad370ac59c8672314f1ff10d85a2989ce7843",
+            "darwin_amd64": "ff16449274c534944e1edc6b24d62c3da3599b979f5fccd9611300d40aa768b7",
+            "darwin_arm64": "be403d3a81703dd5a5eb9ab804957197da2fc1019199b8d43c06ee1e01d82917",
+            "windows_amd64": "f8f062fa3d7f3fa0d170dfbbe9795981d6e2cf6693845310d96b843cfe2d9032",
+            "windows_arm64": "387b45469aedb3f1f246c0b3078bbb0a9f7ef85db1d34c6b24670549c240171c"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.6.5 (2026-12-21)\n\n### Other Changes\n\n* **release:** announce releases on Discord via hook-discord\n* **mise:** update dependency prek to v0.6.2 (#139)\n* **deps:** update debian:13-slim docker digest to faa19aa (#138)\n* **tools:** update softprops/action-gh-release digest to b8fc24e (#136)"
+        },
         {
           "version": "0.6.4",
           "releaseDate": "2026-12-19T09:20:46Z",
@@ -17336,6 +17735,25 @@
         "slack"
       ],
       "versions": [
+        {
+          "version": "0.6.5",
+          "releaseDate": "2026-12-21T10:43:40Z",
+          "downloadUrl": "https://github.com/SemRels/hook-slack/releases/download/v0.6.5/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "a614ecea8f308e67e2cab59a561b4d8f9c3b3c0dfe92fe6b88f42adbe90900ff",
+            "linux_arm64": "c0b6d5eb46d29f7b1f75ddde91a56468968654e452c3b3d482dad6e541ec5e05",
+            "darwin_amd64": "51172da10c159e75ead4c6417fcf08380b501995c0a539b95d1743a519ace303",
+            "darwin_arm64": "2b7ccaa068733fd347a8f7dd8232de9a9edca1f758d741e4de1451bc4383e34c",
+            "windows_amd64": "0a1f020115c3db117880cb00e087d0be9e61fb102111a481116da81dd646ce1c",
+            "windows_arm64": "36b91edfe2fe82e82964c841d2effca2652edd999794c05bc3e5150b068bc744"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.6.5 (2026-12-21)\n\n### Other Changes\n\n* **release:** announce releases on Discord via hook-discord\n* **mise:** update dependency prek to v0.6.2 (#137)\n* **deps:** update debian:13-slim docker digest to faa19aa (#136)\n* **tools:** update softprops/action-gh-release digest to b8fc24e (#134)"
+        },
         {
           "version": "0.6.4",
           "releaseDate": "2026-12-19T09:19:33Z",
@@ -18194,6 +18612,25 @@
       ],
       "versions": [
         {
+          "version": "0.5.4",
+          "releaseDate": "2026-12-21T10:52:04Z",
+          "downloadUrl": "https://github.com/SemRels/hook-teams/releases/download/v0.5.4/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "6f2bc928d4300065bb04fc027653fda98b8882859339a74a8d161d15f36adeeb",
+            "linux_arm64": "da140ecc68d20f6d5d3ae47cf0ae8e0ce733e8be1b6e1065e793a787710e155c",
+            "darwin_amd64": "4c1fa42873c10ba4093d181d140cd093162f1c4db281fed38ea025e2ce836f68",
+            "darwin_arm64": "26ea0255c8c768c8d2d6824a05120a5042053b036f38c0f5dfa5342082d57f89",
+            "windows_amd64": "f223712aa431a42bc9aa2e8d8b357fcae760e0218f76976c895dfee0cb18da28",
+            "windows_arm64": "d4865316d9f153b5b66b32a31c81fd2233e8bced1226d0db2ac6f6799a7d8b2a"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.5.4 (2026-12-21)\n\n### Other Changes\n\n* **release:** announce releases on Discord via hook-discord\n* **mise:** update dependency prek to v0.6.2 (#99)\n* **deps:** update debian:13-slim docker digest to faa19aa (#98)\n* **tools:** update softprops/action-gh-release digest to b8fc24e (#96)"
+        },
+        {
           "version": "0.5.3",
           "releaseDate": "2026-12-19T09:25:28Z",
           "downloadUrl": "https://github.com/SemRels/hook-teams/releases/download/v0.5.3/plugin-linux-amd64",
@@ -19021,6 +19458,25 @@
         "updater"
       ],
       "versions": [
+        {
+          "version": "0.6.8",
+          "releaseDate": "2026-12-21T10:49:25Z",
+          "downloadUrl": "https://github.com/SemRels/updater-cargo/releases/download/v0.6.8/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "1e5f0ef90feeb0f6c20ce066cad1710e2955492dea2004e6af4af18607e54e2b",
+            "linux_arm64": "db3740c82494c2713c3801c769d8cb7543163d5a2f331d7f2f70e130dc6b43c3",
+            "darwin_amd64": "bc388f0a586b9d0a1f93054b931c728b79945ba69b596a8b3ca006e3f76eb281",
+            "darwin_arm64": "5618a2fc30d2868d83cd35005efc2d2ed9ec06913477ceb7ad2c17c6ebe91ac0",
+            "windows_amd64": "4ff77f65a89837fd6b4795315556755cc791dc317b05e96b9b0908e23762fdf0",
+            "windows_arm64": "95f852b1d4004f2dac4742b202cad4348f15dc4a631a2c43c680f0e7b68127ee"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.6.8 (2026-12-21)\n\n### Other Changes\n\n* **mise:** update dependency prek to v0.6.2 (#131)\n* **release:** announce releases on Discord via hook-discord\n* **deps:** update debian:13-slim docker digest to faa19aa (#130)\n* **tools:** update softprops/action-gh-release digest to b8fc24e (#128)"
+        },
         {
           "version": "0.6.7",
           "releaseDate": "2026-12-19T09:23:33Z",
@@ -20508,6 +20964,25 @@
       ],
       "versions": [
         {
+          "version": "0.6.7",
+          "releaseDate": "2026-12-21T10:45:19Z",
+          "downloadUrl": "https://github.com/SemRels/updater-docker/releases/download/v0.6.7/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "5950df1707ca356546a83c747642301a8747fe24a20a3ba2c6f4725f1b0baa81",
+            "linux_arm64": "89330f26ca88d0f2c196789d4c279925253ad2ad743ad8c43097965039a394cc",
+            "darwin_amd64": "4c3c7dad2899c40aadcbce1f9a7846c01ecdaca1665c7f6adea4d52aaddd6c7a",
+            "darwin_arm64": "5e40b18227010ead6aba58d6e178764b683bdd8848d3f0d2846f851880d04472",
+            "windows_amd64": "53d1c81bb16acc0cb743278eb0face68ddde3f58033dcc2bd1e094371c154c77",
+            "windows_arm64": "bd2102be007f5df520fe65efcbd741de4431e1bebb8a586e39fb721353e937e9"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.6.7 (2026-12-21)\n\n### Other Changes\n\n* **mise:** update dependency prek to v0.6.2 (#129)\n* **release:** announce releases on Discord via hook-discord\n* **deps:** update debian:13-slim docker digest to faa19aa (#128)\n* **tools:** update softprops/action-gh-release digest to b8fc24e (#126)"
+        },
+        {
           "version": "0.6.6",
           "releaseDate": "2026-12-19T09:20:58Z",
           "downloadUrl": "https://github.com/SemRels/updater-docker/releases/download/v0.6.6/plugin-linux-amd64",
@@ -21345,6 +21820,25 @@
         "updater"
       ],
       "versions": [
+        {
+          "version": "0.6.8",
+          "releaseDate": "2026-12-22T10:03:56Z",
+          "downloadUrl": "https://github.com/SemRels/updater-go/releases/download/v0.6.8/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "1e3ecc4ea915fec56df2e35a8a1ee3777337b8345d18b8f643ecb2a934e3dd44",
+            "linux_arm64": "08d0a41668bc70b56d6522560e0cdc2d1d16abba787bcaaf750cccf59d41fbbb",
+            "darwin_amd64": "e00d57784310976ade5c8f2c3816bf09461559bb0739440366948ea743f210bb",
+            "darwin_arm64": "5c347d551407dd49f9ac539793e6c8ce00eea3df6779248a4c3d4770a79f9d57",
+            "windows_amd64": "ca69088ca3f64edc7081f6809156262b7ccd475fa5a6df9e34be25fdc36357b3",
+            "windows_arm64": "4c20f158c48a74d62114449b31134a696909e8f27fb1ce0c818be63d76f8e598"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.6.8 (2026-12-22)\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.31.3 (#138)"
+        },
         {
           "version": "0.6.7",
           "releaseDate": "2026-12-21T10:26:19Z",
@@ -22203,6 +22697,25 @@
       ],
       "versions": [
         {
+          "version": "0.6.8",
+          "releaseDate": "2026-12-21T10:42:19Z",
+          "downloadUrl": "https://github.com/SemRels/updater-gradle/releases/download/v0.6.8/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "35e7e0d3a2470aaea494b72d1b935232009415de057d0b4122e91003caafa05c",
+            "linux_arm64": "ee8df5b746d27a01fb7b67b26c67f72292aa1139ff64035634e4f244120eed17",
+            "darwin_amd64": "cc031c5ccce97cdd647b5d9768fe859eabb3efa0e72690ffc4568e15e01e2e56",
+            "darwin_arm64": "64dc30d7dedc1fc2f6ae65bf97553c030b524d9c605e2bbf60e934dc017edd95",
+            "windows_amd64": "85c23bd7c4bf6e2c367c99b932a3298e6d8d6359f7508063b96f43e00a4528d3",
+            "windows_arm64": "d94c0396c35608a7d946f90e666420437722b49c807882b1d3f1ce17d6e599c4"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.6.8 (2026-12-21)\n\n### Other Changes\n\n* **release:** announce releases on Discord via hook-discord\n* **mise:** update dependency prek to v0.6.2 (#129)\n* **deps:** update debian:13-slim docker digest to faa19aa (#128)\n* **tools:** update softprops/action-gh-release digest to b8fc24e (#126)"
+        },
+        {
           "version": "0.6.7",
           "releaseDate": "2026-12-19T09:19:02Z",
           "downloadUrl": "https://github.com/SemRels/updater-gradle/releases/download/v0.6.7/plugin-linux-amd64",
@@ -23060,6 +23573,25 @@
       ],
       "versions": [
         {
+          "version": "0.7.11",
+          "releaseDate": "2026-12-21T10:42:26Z",
+          "downloadUrl": "https://github.com/SemRels/updater-helm/releases/download/v0.7.11/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "3027838f3b806cfbc9f40509c98bd3d7bd74815f11dd1de4f670ce23db0c6e4d",
+            "linux_arm64": "3b7b47f583852c47f674fa9ca2699477f8e69bea0da6e106b51552d3694380fd",
+            "darwin_amd64": "cc62e66e9b7e1b97492f694e0e50daca8039896eb72fc4e6c7a93a071c746ac3",
+            "darwin_arm64": "97ece13c69aa32c80bfc947fe34085d6c22f9cfa3470afdf52bf287a8be1b8e6",
+            "windows_amd64": "be4b3a0402780609a7fc069450e4dadd5810857aeeef6c8dfd5517d7deaf991c",
+            "windows_arm64": "cfd45af9e1f9c6f193e031d93d5dd02950e7d66ce4b29e0bfb4b84d14f52af0e"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.7.11 (2026-12-21)\n\n### Other Changes\n\n* **release:** announce releases on Discord via hook-discord\n* **mise:** update dependency prek to v0.6.2 (#130)\n* **deps:** update debian:13-slim docker digest to faa19aa (#129)\n* **tools:** update softprops/action-gh-release digest to b8fc24e (#127)"
+        },
+        {
           "version": "0.7.10",
           "releaseDate": "2026-12-19T09:18:57Z",
           "downloadUrl": "https://github.com/SemRels/updater-helm/releases/download/v0.7.10/plugin-linux-amd64",
@@ -23898,6 +24430,25 @@
       ],
       "versions": [
         {
+          "version": "0.6.8",
+          "releaseDate": "2026-12-22T10:09:05Z",
+          "downloadUrl": "https://github.com/SemRels/updater-homebrew/releases/download/v0.6.8/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "f84bacad5d3cb17d3c1b2da600a4ec69ba360b08ad2dfd15a1b4d78bcc837ed1",
+            "linux_arm64": "4d9179c1471e4faafb295311a3a1651041d902ae9da11c4c88782f1eb91ce422",
+            "darwin_amd64": "224c98d67f0d0d2111e0666bac6dd8f9a5d76d61fb5d9c410e1abe347e6d1617",
+            "darwin_arm64": "06754a78b3c6961f131aa58bff246ed747a1635c14655c9c2573bdd676b769a8",
+            "windows_amd64": "e61ca8b1cc6d18ea80b92fbcb078fea1af5efa711d27d25011064f61545862d2",
+            "windows_arm64": "9f9872cb23cf4f82bf6ea35716459a495c853ba9ebaac4d4a1d23b5eb025e3b2"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.6.8 (2026-12-22)\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.31.3 (#132)"
+        },
+        {
           "version": "0.6.7",
           "releaseDate": "2026-12-21T10:29:58Z",
           "downloadUrl": "https://github.com/SemRels/updater-homebrew/releases/download/v0.6.7/plugin-linux-amd64",
@@ -24735,6 +25286,25 @@
         "updater"
       ],
       "versions": [
+        {
+          "version": "0.6.10",
+          "releaseDate": "2026-12-21T10:51:30Z",
+          "downloadUrl": "https://github.com/SemRels/updater-maven/releases/download/v0.6.10/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "abb1482c3bc5bbe2807e52cc851402b350dd1429e475a88d54e801024a47ec7c",
+            "linux_arm64": "26a8e2a2cdaf5614fad29bb659687fa44b6c2e8f60421980129683d5794a869b",
+            "darwin_amd64": "4616035eb9e16619074732b0da3c16594a825f2c9cb5813000302603082fd9b3",
+            "darwin_arm64": "e106f10f0e10d58819f20a80e802e406f620929e823c32ee8d948151d4fb8c61",
+            "windows_amd64": "453a3f9f0dd41cf8d29f5ba534e7c0abbfb5d6b9defc4551c8579e66c0fdd25b",
+            "windows_arm64": "0aa9057d1d051166f8d18ed936d3f115eca542214eebc7300ae6b0744c7828dd"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.6.10 (2026-12-21)\n\n### Other Changes\n\n* **release:** announce releases on Discord via hook-discord\n* **mise:** update dependency prek to v0.6.2 (#130)\n* **deps:** update debian:13-slim docker digest to faa19aa (#129)\n* **tools:** update softprops/action-gh-release digest to b8fc24e (#127)"
+        },
         {
           "version": "0.6.9",
           "releaseDate": "2026-12-19T09:24:38Z",
@@ -25594,6 +26164,25 @@
         "updater"
       ],
       "versions": [
+        {
+          "version": "0.1.2",
+          "releaseDate": "2026-12-22T10:03:46Z",
+          "downloadUrl": "https://github.com/SemRels/updater-mcp/releases/download/v0.1.2/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "c41cd73fcdc2150eb8bb86ff5075d9f752502a15620260b97eb4a5396d6e0b9e",
+            "linux_arm64": "0fd80fc064219e04c7a118c642907e599448db3043e02d0320c2c9ac55e2281e",
+            "darwin_amd64": "9388a535b955f4dc4ad09d32775182bfb1763b45a67fe0aabc70c99b66aced92",
+            "darwin_arm64": "b75ba0d4dd579e58fdadece559edbc9f5adaf571e076b02ca96a0b78eb2ca26a",
+            "windows_amd64": "c982c15bab43ff29e249b0973c9483b9621638415877d02f9cc9869eeed7cc5c",
+            "windows_arm64": "ad207e33c31c13dc7caa9feace098c843807fe8e921bd83e98b9700c22772b85"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.1.2 (2026-12-22)\n\n### Other Changes\n\n* **mise:** update dependency prek to v0.6.2 (#7)\n* **mise:** update dependency github:semrels/semrel to v0.31.3 (#10)"
+        },
         {
           "version": "0.1.1",
           "releaseDate": "2026-12-21T10:26:30Z",
@@ -26587,6 +27176,25 @@
       ],
       "versions": [
         {
+          "version": "0.6.10",
+          "releaseDate": "2026-12-22T10:14:08Z",
+          "downloadUrl": "https://github.com/SemRels/updater-nuget/releases/download/v0.6.10/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "39dacf92bd77fa7cbc311862389de3a620b99a6ef3169a8cfe2683e00eaa9de1",
+            "linux_arm64": "526ef9fcd5b6d7499b1b5fa3d7727e6b6981f7bafe469ec523589434e13a5e76",
+            "darwin_amd64": "e4dff79a6e26680d854b3e5066f9997b6e61c341c9709bcfadc59f0b4a62cb43",
+            "darwin_arm64": "3b80d1835cf70b490b7c05cd75a954c437da19227b2fddf555942b46131192c2",
+            "windows_amd64": "79a27035c9a7aedf14c1f993c2516701548ae6c7d1c0e8825654231b020a0723",
+            "windows_arm64": "9d60bf766ed1d5539c483b3c54a65b6add3a18a330f2ec78da80bfb5c2e32df0"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.6.10 (2026-12-22)\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.31.3 (#133)"
+        },
+        {
           "version": "0.6.9",
           "releaseDate": "2026-12-21T10:34:39Z",
           "downloadUrl": "https://github.com/SemRels/updater-nuget/releases/download/v0.6.9/plugin-linux-amd64",
@@ -27444,6 +28052,25 @@
         "updater"
       ],
       "versions": [
+        {
+          "version": "0.4.9",
+          "releaseDate": "2026-12-22T10:13:21Z",
+          "downloadUrl": "https://github.com/SemRels/updater-pubspec/releases/download/v0.4.9/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "b65e6c7647197fa324168150fba1c19214f57fce67813b5b37b4b8901ca4bc23",
+            "linux_arm64": "feeae2737331376f112b229148f3cfb005f001120348941cf8b23fad3b0f644e",
+            "darwin_amd64": "37341275400429b33a5b7b35bb7e7997c8934119ca3a3cf58e989ea45a509519",
+            "darwin_arm64": "610cb73b5c453c4bd58f5ecbb5cdddb7a0da1eeba62d977554a9965eb0dc5afa",
+            "windows_amd64": "fa183d8eba3fb6d6cd9269de5e3521b0764305a8a150f554330d49e30cb8a6d5",
+            "windows_arm64": "6158b269a9c02407088f76b71ddbe481c29e725db5bf1642f4d5413577c072fc"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.4.9 (2026-12-22)\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.31.3 (#98)"
+        },
         {
           "version": "0.4.8",
           "releaseDate": "2026-12-21T10:34:13Z",
@@ -28969,6 +29596,25 @@
       ],
       "versions": [
         {
+          "version": "0.6.11",
+          "releaseDate": "2026-12-22T10:06:40Z",
+          "downloadUrl": "https://github.com/SemRels/updater-terraform/releases/download/v0.6.11/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "4700ce84c42af23b0203916213150979730d1a8b9c5895a846d3c0df53ac2eb1",
+            "linux_arm64": "47375c9937188b7efa6f3d6a441036ec1f0a2df1fcee2e185992f8c723a39f30",
+            "darwin_amd64": "87354ecd4d3e5214bd8b8bcc36bab4495df2920310a823ee180ee1390793248f",
+            "darwin_arm64": "d12ed63ab4b3f4ef99b2413f51b23cbf5575ebe4fcbc83287f64ae747ce1dfbf",
+            "windows_amd64": "e2af14487689926cc4bd14061d5f19679c387b9bd9d72e7e1889ef964955940b",
+            "windows_arm64": "91cc511fa27a07795fed937318c0b642d3220049de84d7041b95c3d199bab6a9"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.6.11 (2026-12-22)\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.31.3 (#130)"
+        },
+        {
           "version": "0.6.10",
           "releaseDate": "2026-12-21T10:28:20Z",
           "downloadUrl": "https://github.com/SemRels/updater-terraform/releases/download/v0.6.10/plugin-linux-amd64",
@@ -29788,6 +30434,25 @@
       ],
       "versions": [
         {
+          "version": "0.3.18",
+          "releaseDate": "2026-12-22T10:08:32Z",
+          "downloadUrl": "https://github.com/SemRels/updater-zig/releases/download/v0.3.18/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "7b24d201b0017ea6dfef4307efab1919c0fe29b4dc0c9bceb2c1aafcc19df83d",
+            "linux_arm64": "40e9eb49f21a3f114d2d0ee6631ef29096f4ad999becacd9d60133dee780520d",
+            "darwin_amd64": "b8ba3e24aa6ddc6b4380e9ff3effd7dd7f0d4a09b0cfc408aff25db2d76967aa",
+            "darwin_arm64": "1862a551c37826e25e42989e679dac3ce3f0bfe634954802e5244138f9eb90d2",
+            "windows_amd64": "44cc786192a44430a68e538031021f9fec3b1e6f9f7f86a824ee8e2c29e0904c",
+            "windows_arm64": "8c0f6162220a94c33f33281fa4a4abbb8d69936c1ce8fc3e3ee565bce21aba43"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.3.18 (2026-12-22)\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.31.3 (#94)"
+        },
+        {
           "version": "0.3.17",
           "releaseDate": "2026-12-21T10:29:42Z",
           "downloadUrl": "https://github.com/SemRels/updater-zig/releases/download/v0.3.17/plugin-linux-amd64",
@@ -30588,6 +31253,25 @@
       ],
       "versions": [
         {
+          "version": "0.5.8",
+          "releaseDate": "2026-12-22T10:18:55Z",
+          "downloadUrl": "https://github.com/SemRels/packager-nfpm/releases/download/v0.5.8/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "3d929de5d7ff443afe521fae03b00ccef583e13655a42b5ba40aeb271207eb32",
+            "linux_arm64": "d8b3c80cd5356f415083b9cfc94965cb1134deb98559efbbf8400cee749ace9c",
+            "darwin_amd64": "8e1b7221c7ad742fabb999e228651a001589587f5b8eea75863d78a9c9709d67",
+            "darwin_arm64": "5e3cec8a546c23f83b48286a5d7d4eb4cced22a19f6da2121e44d7cd67ae92aa",
+            "windows_amd64": "2e15c77a24741cd201bbe9854657e7c035c38ebe797597cf733a0a5ad1299729",
+            "windows_arm64": "67e3b0f12ccf1bd46caaef6772b812e3ff43e29bba30d74ec041924b184080bd"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.5.8 (2026-12-22)\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.31.3 (#91)"
+        },
+        {
           "version": "0.5.7",
           "releaseDate": "2026-12-21T10:40:53Z",
           "downloadUrl": "https://github.com/SemRels/packager-nfpm/releases/download/v0.5.7/plugin-linux-amd64",
@@ -31160,6 +31844,25 @@
         "rust"
       ],
       "versions": [
+        {
+          "version": "0.4.6",
+          "releaseDate": "2026-12-22T10:12:35Z",
+          "downloadUrl": "https://github.com/SemRels/publisher-crates/releases/download/v0.4.6/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "8d18cd6eaf35d805b8962b37a5b8ca2ad13e0303e9a39dae8140a5a60f333f14",
+            "linux_arm64": "ad2703c1886990ce5d6f76106af86627785fc0b105c32591815d3f43b12a54bb",
+            "darwin_amd64": "87d6fdec063e508557950a297883a0c188dd09b68082a9f57ecaf01cb5fe69a4",
+            "darwin_arm64": "60db787f8a469ea79e2d5294c03d0419023ab3e3dcc1b17ab35508ec757cb249",
+            "windows_amd64": "f963760f50ef76f416513df9fa439f3bd10c60e6df1e2362e77157e4897be0af",
+            "windows_arm64": "a34ee40a139a82f99265c680a1662d7cf6fca79697703f6970aa078135a5647f"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.4.6 (2026-12-22)\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.31.3 (#91)"
+        },
         {
           "version": "0.4.5",
           "releaseDate": "2026-12-21T10:33:07Z",
@@ -31845,6 +32548,25 @@
         "registry"
       ],
       "versions": [
+        {
+          "version": "0.3.6",
+          "releaseDate": "2026-12-22T10:05:09Z",
+          "downloadUrl": "https://github.com/SemRels/publisher-docker/releases/download/v0.3.6/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "a6b34b8fa397bb4d58bb7826ea2e44262fbfa6beceec74d18ac51c5d7e112da9",
+            "linux_arm64": "4490602a7e9c9d5ac1a990a9ca65a55757a22960fa99d3f555e34f805e2694f4",
+            "darwin_amd64": "ef346c2f92a0032a6d1619689f92334a0fd09ce4fc0cf19fa473087845d2c08d",
+            "darwin_arm64": "7e2bbcc32aa564d80d8c7246a676843aa9c660bbed36bee6a851c884cdd94b3e",
+            "windows_amd64": "4adbe1dd23589b61f2a3d3bc73895232f370ec8ab6439351b772112605256ef4",
+            "windows_arm64": "8e28ede6bb34e62c1a2826cb132a59a724c377c78a858b95a67189f8b653ff37"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.3.6 (2026-12-22)\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.31.3 (#99)"
+        },
         {
           "version": "0.3.5",
           "releaseDate": "2026-12-21T10:27:03Z",
@@ -33269,6 +33991,25 @@
       ],
       "versions": [
         {
+          "version": "0.4.6",
+          "releaseDate": "2026-12-22T10:10:48Z",
+          "downloadUrl": "https://github.com/SemRels/publisher-npm/releases/download/v0.4.6/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "3a40945c19399f4be7c4cdcddf459f17d0332df75844d7b746ff206ff161e7f5",
+            "linux_arm64": "7094ee2be12bfbfc0a9360d59aaab57fa1a84d485fae765d2dfad1db462ae66b",
+            "darwin_amd64": "ce70c1325a980eeeda7f899759f3ae731905e1e598525c1a9d5b09f11b7d05bc",
+            "darwin_arm64": "f102a38e28aa52203d54d374d42bd758c57d5e3953fe0f537d25b18375fde970",
+            "windows_amd64": "f3ca1a28e848aabb211a1542bbbbaeaae7c7a9d6a0a316e6b7e1ed2b8e586f43",
+            "windows_arm64": "150dda32928f9fe640f80d465f53bf3e5dfb11d4eed201329be11cf1a56a2264"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.4.6 (2026-12-22)\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.31.3 (#91)"
+        },
+        {
           "version": "0.4.5",
           "releaseDate": "2026-12-21T10:31:16Z",
           "downloadUrl": "https://github.com/SemRels/publisher-npm/releases/download/v0.4.5/plugin-linux-amd64",
@@ -34010,6 +34751,25 @@
         "registry"
       ],
       "versions": [
+        {
+          "version": "0.5.8",
+          "releaseDate": "2026-12-22T10:20:42Z",
+          "downloadUrl": "https://github.com/SemRels/publisher-oci/releases/download/v0.5.8/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "1828f580ebdf99b465e9b874169d4e9f55ba67996f0b974bd2812db813536107",
+            "linux_arm64": "ac7a6b921fff35f9885fa681d4f3513826634ef0e21be551f90d4fd517649e21",
+            "darwin_amd64": "7fedc525812f4218e71fa18a1df8877055e1e364aee6bf447345c5536432d084",
+            "darwin_arm64": "06e1bbd86017e7738da57446bfda6cb27eccbc61793b1a5fe8b255c63ab321ba",
+            "windows_amd64": "bd38cde8355642d61bba5799d9210096d429a706d3a6a619610b945c763721a6",
+            "windows_arm64": "310a7131553a4e1df618f30fbb305e0821064a88128d17b82d566d5393fc3b9f"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.5.8 (2026-12-22)\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.31.3 (#96)"
+        },
         {
           "version": "0.5.7",
           "releaseDate": "2026-12-21T10:42:22Z",
@@ -34753,6 +35513,25 @@
         "python"
       ],
       "versions": [
+        {
+          "version": "0.4.18",
+          "releaseDate": "2026-12-22T10:05:21Z",
+          "downloadUrl": "https://github.com/SemRels/publisher-pypi/releases/download/v0.4.18/plugin-linux-amd64",
+          "checksums": {
+            "linux_amd64": "98295a813ad34907a6d3b70b2b85b6642305349ecdfdfa2450f886251ce781b5",
+            "linux_arm64": "12f6b1175194c779d5947bd329c3d4aa7de9d4dfb0ab0155a7c72eca9c70fadd",
+            "darwin_amd64": "723071d08896b24be6b7c4380d05101a2ea93342e2bcdff9b84d36e5371d6caf",
+            "darwin_arm64": "923d678ab7dbe562987ae24e29bb34a8f5bf6b00c55a90c8cc1a524ba312bbc4",
+            "windows_amd64": "4875d970139991a2a396427063dfb2f95b08080092205fe579240e75aa646053",
+            "windows_arm64": "5866d4d18380834b8ba5fe05c0ff1a8793519d350cd655fc0802e12650f83f40"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.4.18 (2026-12-22)\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.31.3 (#105)"
+        },
         {
           "version": "0.4.17",
           "releaseDate": "2026-12-21T10:27:17Z",
