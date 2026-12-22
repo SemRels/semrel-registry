@@ -160,7 +160,7 @@
         },
         "downloadUrls": {
           "type": "object",
-          "description": "Per-platform download URLs keyed by GOOS_GOARCH, for example linux_amd64. Derived from downloadUrl when the release follows the standard asset naming.",
+          "description": "Per-platform download URLs keyed by GOOS_GOARCH, for example linux_amd64. Resolved per version, so a plugin may change its asset naming between releases. When omitted, URLs are derived from downloadUrl for the asset layouts plugin-{os}-{arch}, semrel-plugin-{name}-{os}-{arch} and semrel-plugin-{name}_{os}_{arch} (.exe on Windows).",
           "additionalProperties": {
             "$ref": "#/$defs/httpUrl"
           }
