@@ -2,23 +2,14 @@
 import { useEffect, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import Markdown from '../components/Markdown';
+import GitHubStar from '../components/GitHubStar';
 import CopyButton from '../components/CopyButton';
 import ReadmeSection from '../components/ReadmeSection';
 import { listVersions, revalidatePlugin } from '../lib/api';
 import { useCurrentUser } from '../hooks/useCurrentUser';
 import type { PluginVersion as Version, ValidationResult } from '../lib/api';
 import { stripReleaseVersionHeading } from '../lib/release-notes';
-
-/** Creates or updates a <meta> tag in the document head. */
-function setOrCreate(selector: string, attr: string, attrValue: string, content: string) {
-  let el = document.querySelector<HTMLMetaElement>(selector);
-  if (!el) {
-    el = document.createElement('meta');
-    el.setAttribute(attr, attrValue);
-    document.head.appendChild(el);
-  }
-  el.setAttribute('content', content);
-}
+import { pluginRefPath } from '../lib/plugin-ref';
 
 function ValidationPanel({ checks, summary, valid, validatedAt }: ValidationResult & { validatedAt?: string }) {
   return (
@@ -177,7 +168,8 @@ function DownloadLinks({ downloadUrls }: { downloadUrls?: Record<string, string>
 }
 
 export default function PluginDetailPage() {
-  const { name } = useParams<{ name: string }>();
+  const { name: legacyRef, namespace, pluginName } = useParams();
+  const name = pluginName ? `${namespace}/${pluginName}` : legacyRef;
   const [plugin, setPlugin] = useState<Plugin | null>(null);
   const [versions, setVersions] = useState<Version[]>([]);
   const [loading, setLoading] = useState(true);
@@ -190,22 +182,32 @@ export default function PluginDetailPage() {
 
   useEffect(() => {
     if (!name) return;
+    const request = new AbortController();
+    const { signal } = request;
     setLoading(true);
+    setPlugin(null);
+    setVersions([]);
+    setChecks(null);
+    setError('');
+    setExpandedVersionId(null);
+    const refPath = pluginRefPath(name);
     Promise.all([
-      fetch(`/api/v1/plugins/${name}`).then(r => {
-        if (!r.ok) throw new Error('Plugin not found');
+      fetch(`/api/v1/plugins/${refPath}`, { signal }).then(r => {
+        if (r.status === 404) throw new Error('Plugin not found');
+        if (!r.ok) throw new Error('Could not load the plugin.');
         return r.json();
       }).then(d => d.data ?? d),
-      listVersions(name),
+      listVersions(refPath, signal),
     ])
       .then(([p, v]) => {
+        if (signal.aborted) return;
         setPlugin(p);
         setVersions(v.data ?? []);
         setChecks(p.validationChecks ?? null);
-        setError('');
       })
-      .catch(e => setError(e.message))
-      .finally(() => setLoading(false));
+      .catch(e => { if (!signal.aborted) setError(e.message); })
+      .finally(() => { if (!signal.aborted) setLoading(false); });
+    return () => request.abort();
   }, [name]);
 
   async function handleRevalidate() {
@@ -218,25 +220,39 @@ export default function PluginDetailPage() {
     finally { setRevalidating(false); }
   }
 
-  // Update document meta tags for social sharing and SEO
+  // The head is rendered by the server on direct visits; keep it in sync on SPA navigation.
   useEffect(() => {
     if (!plugin) return;
     const pluginRef = plugin.namespace ? `${plugin.namespace}/${plugin.name}` : plugin.name;
-    const title = `${pluginRef} — semrel Registry`;
-    const desc  = plugin.description
-      ? `${plugin.description} | semrel plugin for ${plugin.category} — install with: semrel plugin install ${pluginRef}`
-      : `semrel ${plugin.category} plugin: ${pluginRef}. Install with semrel plugin install ${pluginRef}.`;
+    const title = `${pluginRef} — ${plugin.category} plugin for semrel`;
+    const desc = plugin.description || `Install and configure ${pluginRef}, a ${plugin.category} plugin for semrel.`;
+    const registry = 'https://registry.semrel.io/';
+    const canonical = `${registry}plugins/${pluginRefPath(pluginRef)}`;
+    const registryTitle = 'semrel Registry — Discover & Install Semantic Release Plugins';
+    const registryDescription = 'Browse and install official and community plugins for semrel, the semantic release automation CLI.';
+    const startsOnPlugin = document.head.querySelector('link[rel="canonical"]')?.getAttribute('href') !== registry;
+    const previousTitle = startsOnPlugin ? registryTitle : document.title;
 
     document.title = title;
-    setOrCreate('meta[name="description"]',       'name',     'description',       desc);
-    setOrCreate('meta[property="og:title"]',      'property', 'og:title',          title);
-    setOrCreate('meta[property="og:description"]','property', 'og:description',    desc);
-    setOrCreate('meta[property="og:url"]',        'property', 'og:url',            globalThis.location.href);
-    setOrCreate('meta[name="twitter:title"]',     'name',     'twitter:title',     title);
-    setOrCreate('meta[name="twitter:description"]','name',    'twitter:description',desc);
+    const overrides = [
+      ['link[rel="canonical"]', 'href', canonical, registry],
+      ['meta[name="description"]', 'content', desc, registryDescription],
+      ['meta[property="og:title"]', 'content', title, registryTitle],
+      ['meta[property="og:description"]', 'content', desc, registryDescription],
+      ['meta[property="og:url"]', 'content', canonical, registry],
+      ['meta[name="twitter:title"]', 'content', title, registryTitle],
+      ['meta[name="twitter:description"]', 'content', desc, registryDescription],
+    ].flatMap(([selector, attr, value, registryValue]) => {
+      const el = document.head.querySelector(selector);
+      if (!el) return [];
+      const previous = startsOnPlugin ? registryValue : el.getAttribute(attr);
+      el.setAttribute(attr, value);
+      return [() => previous === null ? el.removeAttribute(attr) : el.setAttribute(attr, previous)];
+    });
 
     return () => {
-      document.title = 'semrel Registry — Discover & Install Semantic Release Plugins';
+      for (const restore of overrides) restore();
+      document.title = previousTitle;
     };
   }, [plugin]);
 
@@ -247,14 +263,15 @@ export default function PluginDetailPage() {
       {/* Top bar */}
       <header className="public-header">
         <Link to="/" className="public-header__brand">
-          <img src="/semrel.svg" alt="semrel" />
-          semrel Registry
+          <img src="/semrel.svg" alt="" aria-hidden="true" />
+          <span>semrel Registry</span>
         </Link>
         <div className="public-header__actions">
           {isLoggedIn
             ? <Link to="/admin" className="btn btn--secondary btn--header">Admin Panel</Link>
             : <Link to="/login" className="btn btn--primary btn--header">Sign In</Link>
           }
+          <GitHubStar />
         </div>
       </header>
 
@@ -315,6 +332,11 @@ export default function PluginDetailPage() {
                 label="Install via semrel CLI"
                 code={`semrel plugin install ${plugin.namespace ? `${plugin.namespace}/${plugin.name}` : plugin.name}`}
               />
+              <p className="text-sm mb-1">
+                <a href="https://www.semrel.io/getting-started/installation/">Install the semrel CLI</a>
+                {' · '}
+                <a href="https://www.semrel.io/plugins/registry/#find-plugins-for-common-workflows">Plugin workflow examples</a>
+              </p>
               <p className="muted text-xs mt-1 m-0">
                 Set <code className="inline-code">SEMREL_REGISTRY_URL</code> to
                 point at your registry instance, or leave unset to use the default public registry.

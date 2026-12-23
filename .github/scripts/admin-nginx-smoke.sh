@@ -15,7 +15,7 @@ image="${ADMIN_SMOKE_IMAGE:-semrel-registry-admin:smoke}"
 # The unprivileged nginx image listens on 8080; API, schema, auth, OpenAPI and
 # docs routes are proxied to the API.
 admin_port=8080
-proxy_locations=5
+proxy_locations=7
 build_image=1
 
 usage() {
@@ -201,6 +201,14 @@ backend_command=$(cat <<'BACKEND_COMMAND'
 cat > /etc/nginx/conf.d/default.conf <<'NGINX_CONFIG'
 server {
     listen 8080;
+    location = /plugins/example {
+        default_type text/html;
+        add_header Content-Security-Policy "default-src 'none'" always;
+        return 200 '<title>Example plugin</title><!--# include virtual="/__registry-app.html" --><h1>Example plugin</h1>';
+    }
+    location = /plugins/missing {
+        return 404;
+    }
     location / {
         default_type text/plain;
         return 200 "uri=$request_uri|host=$host|real=$http_x_real_ip|forwarded=$http_x_forwarded_for|proto=$http_x_forwarded_proto";
@@ -262,6 +270,29 @@ openapi_response="$(request_through_admin '/openapi.json?probe=openapi')"
 docs_response="$(request_through_admin '/docs?probe=docs')"
 [[ "$docs_response" == "uri=/docs?probe=docs|$forwarded" ]] ||
   fail "/docs URI or forwarding headers changed: $docs_response"
+
+for path in /sitemap.xml /feed.atom; do
+  response="$(request_through_admin "$path")"
+  [[ "$response" == "uri=$path|$forwarded" ]] || fail "$path did not reach the API"
+done
+
+plugin_response="$(request_through_admin '/plugins/example')"
+[[ "$plugin_response" == *'<h1>Example plugin</h1>'* &&
+   "$plugin_response" == *'<script type="module" src="/assets/'* &&
+   "$plugin_response" != *'<!--# include'* ]] ||
+  fail "plugin page did not include both server HTML and current SPA assets: $plugin_response"
+
+plugin_headers="$(container exec "$admin" wget -S -T 5 -O /dev/null "http://127.0.0.1:$admin_port/plugins/example" 2>&1)" ||
+  fail "could not read plugin page headers"
+grep -Fq "script-src 'self'" <<<"$plugin_headers" || fail "public plugin page is missing the frontend CSP"
+if grep -Fq "default-src 'none'" <<<"$plugin_headers"; then
+  fail "API CSP would block the frontend on a public plugin page"
+fi
+
+if missing_headers="$(container exec "$admin" wget -S -T 5 -O /dev/null "http://127.0.0.1:$admin_port/plugins/missing" 2>&1)"; then
+  fail "missing plugin was served as a successful SPA page"
+fi
+grep -Eq 'HTTP/[0-9.]+ 404 ' <<<"$missing_headers" || fail "missing plugin did not return HTTP 404"
 
 is_running "$admin" || fail "admin stopped after backend recovery"
 echo "Admin runtime DNS smoke test passed"

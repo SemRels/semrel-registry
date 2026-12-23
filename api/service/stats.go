@@ -34,17 +34,24 @@ type TopVersionStat struct {
 	Downloads  int64  `json:"downloads"`
 }
 
+type DownloadSources struct {
+	CLIInstalls int64 `json:"cliInstalls"`
+	Redirects   int64 `json:"redirects"`
+	Other       int64 `json:"other"`
+}
+
 type RegistryStats struct {
-	TotalPlugins   int64                         `json:"totalPlugins"`
-	TotalUsers     int64                         `json:"totalUsers"`
-	Categories     map[string]int64              `json:"categories"`
-	StatusCounts   map[string]int64              `json:"statusCounts"`
-	TotalViews     int64                         `json:"totalViews"`
-	TotalDownloads int64                         `json:"totalDownloads"`
-	TopPlugins     []TopPluginStat               `json:"topPlugins"`
-	TopVersions    []TopVersionStat              `json:"topVersions"`
-	Series         map[string][]StatsSeriesPoint `json:"series"`
-	Timestamp      time.Time                     `json:"timestamp"`
+	TotalPlugins       int64                         `json:"totalPlugins"`
+	TotalUsers         int64                         `json:"totalUsers"`
+	Categories         map[string]int64              `json:"categories"`
+	StatusCounts       map[string]int64              `json:"statusCounts"`
+	TotalViews         int64                         `json:"totalViews"`
+	TotalDownloads     int64                         `json:"totalDownloads"`
+	DownloadSources28d *DownloadSources              `json:"downloadSources28d,omitempty"`
+	TopPlugins         []TopPluginStat               `json:"topPlugins"`
+	TopVersions        []TopVersionStat              `json:"topVersions"`
+	Series             map[string][]StatsSeriesPoint `json:"series"`
+	Timestamp          time.Time                     `json:"timestamp"`
 }
 
 type RegistryStatsProvider interface {
@@ -81,6 +88,9 @@ func (p *PostgresRegistryStatsProvider) GetRegistryStats(ctx context.Context) (R
 	}
 
 	if err := p.loadTotals(ctx, &stats); err != nil {
+		return RegistryStats{}, err
+	}
+	if err := p.loadDownloadSources(ctx, &stats); err != nil {
 		return RegistryStats{}, err
 	}
 	if err := p.loadCategories(ctx, &stats); err != nil {
@@ -130,6 +140,23 @@ WHERE deleted_at IS NULL
 	if err := row.Scan(&stats.TotalPlugins, &stats.TotalUsers, &stats.TotalViews, &stats.TotalDownloads); err != nil {
 		return fmt.Errorf("query totals: %w", err)
 	}
+	return nil
+}
+
+func (p *PostgresRegistryStatsProvider) loadDownloadSources(ctx context.Context, stats *RegistryStats) error {
+	end := stats.Timestamp.Truncate(24 * time.Hour)
+	row := p.db.Pool().QueryRow(ctx, `
+SELECT COUNT(*) FILTER (WHERE source = 'cli-install'),
+       COUNT(*) FILTER (WHERE source = 'download-redirect'),
+       COUNT(*) FILTER (WHERE source NOT IN ('cli-install', 'download-redirect'))
+FROM metric_events
+WHERE metric_type = 'download' AND occurred_at >= $1 AND occurred_at < $2
+`, end.AddDate(0, 0, -28), end)
+	var sources DownloadSources
+	if err := row.Scan(&sources.CLIInstalls, &sources.Redirects, &sources.Other); err != nil {
+		return fmt.Errorf("query download sources for last 28 complete UTC days: %w", err)
+	}
+	stats.DownloadSources28d = &sources
 	return nil
 }
 

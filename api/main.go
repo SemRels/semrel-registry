@@ -291,6 +291,7 @@ func newRouter(pluginService service.PluginManager, deps ...routerDependencies) 
 
 	api := router.Group("/api/v1")
 	requireAdmin := middleware.RequireAdmin(authHandler)
+	router.GET(handlers.GitHubStarsPath, rlPublic, handlers.NewGitHubStarsHandler())
 
 	// Public read endpoints — with OptionalAuth so admins can filter by status.
 	optionalAuth := middleware.OptionalAuth(authHandler)
@@ -328,6 +329,10 @@ func newRouter(pluginService service.PluginManager, deps ...routerDependencies) 
 	// Sitemap for SEO — lists all active plugin pages.
 	sitemapHandler := handlers.NewSitemapHandler(pluginService)
 	router.GET("/sitemap.xml", sitemapHandler.Sitemap)
+	router.HEAD("/sitemap.xml", sitemapHandler.Sitemap)
+	pluginPage := handlers.NewPluginPageHandler(pluginService)
+	router.GET("/plugins/*ref", rlPublic, pluginPage)
+	router.HEAD("/plugins/*ref", rlPublic, pluginPage)
 
 	// Atom feed of recent releases, so consumers can follow the registry
 	// without polling and diffing the catalogue themselves.

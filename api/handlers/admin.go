@@ -230,16 +230,17 @@ func (h *AdminHandler) GetStats(c *gin.Context) {
 		}
 
 		c.JSON(http.StatusOK, gin.H{
-			"totalPlugins":   stats.TotalPlugins,
-			"totalUsers":     stats.TotalUsers,
-			"categories":     stats.Categories,
-			"statusCounts":   stats.StatusCounts,
-			"totalViews":     stats.TotalViews,
-			"totalDownloads": stats.TotalDownloads,
-			"topPlugins":     stats.TopPlugins,
-			"topVersions":    stats.TopVersions,
-			"series":         stats.Series,
-			"timestamp":      stats.Timestamp,
+			"totalPlugins":       stats.TotalPlugins,
+			"totalUsers":         stats.TotalUsers,
+			"categories":         stats.Categories,
+			"statusCounts":       stats.StatusCounts,
+			"totalViews":         stats.TotalViews,
+			"totalDownloads":     stats.TotalDownloads,
+			"downloadSources28d": stats.DownloadSources28d,
+			"topPlugins":         stats.TopPlugins,
+			"topVersions":        stats.TopVersions,
+			"series":             stats.Series,
+			"timestamp":          stats.Timestamp,
 		})
 		return
 	}

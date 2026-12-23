@@ -115,6 +115,8 @@ WHERE deleted_at IS NULL`)
 			query.WriteString(" ORDER BY name ASC")
 		}
 	}
+	// A plugin name can recur in other namespaces. Break ties before paging.
+	query.WriteString(", id ASC")
 	if limit > 0 {
 		args = append(args, limit)
 		fmt.Fprintf(&query, " LIMIT $%d", len(args))

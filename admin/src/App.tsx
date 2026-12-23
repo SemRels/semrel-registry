@@ -74,6 +74,7 @@ export default function App() {
         {/* Public */}
         <Route path="/" element={<RegistryPage />} />
         <Route path="/plugins/:name" element={<PluginDetailPage />} />
+        <Route path="/plugins/:namespace/:pluginName" element={<PluginDetailPage />} />
         <Route path="/login" element={<LoginPage />} />
 
         {/* Protected admin area */}

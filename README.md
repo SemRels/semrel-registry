@@ -100,9 +100,21 @@ The `admin/` directory contains an nginx-served SPA that acts as the public entr
 - `/schemas/` → API container (serves embedded JSON schemas)
 - `/auth/` → API container (GitHub OAuth entry point and callback)
 - `/api/` → API container (REST endpoints)
+- `/plugins/<ref>` → API container (server-rendered detail pages with the built SPA added by nginx)
+- `/sitemap.xml` and `/feed.atom` → API container (crawlable XML)
 - Everything else → SPA (`index.html`)
 
 The admin login and authenticated plugin-management screens surface Terms, Privacy, and Imprint links. Destructive plugin and version removals are intentionally gated in the SPA with typed confirmations before the existing authenticated delete endpoints are called.
+
+Public plugin pages use their catalogue reference as the canonical URL, e.g.
+`/plugins/@semrel/provider-gitlab`. Legacy encoded URLs redirect; unpublished
+or unknown plugins return HTTP 404. Deploy the API before the admin image,
+then verify the XML sitemap and canonical URLs on the public host before
+submitting `https://registry.semrel.io/sitemap.xml` in Search Console.
+
+The public header fetches the current GitHub star count from the cached
+Registry endpoint and counts up to it on load. Reduced-motion users see the
+value immediately; if unavailable, the repository link stays usable.
 
 ### Targeted admin frontend checks
 
@@ -215,12 +227,20 @@ plugins' versions; admins may yank any.
 
 ## Feeds and caching
 
+- `GET /api/v1/github/stars` provides the public star count for `SemRels/semrel`
+  to the Registry and Docs headers. The Registry refreshes the count from
+  GitHub at most once per five minutes on demand, without sending visitor
+  details. The link still works when the count is temporarily unavailable.
 - `GET /feed.atom` — the 50 most recent releases across the registry.
 - `GET /plugins.json` carries a strong `ETag` and `Cache-Control`. Clients that
   send `If-None-Match` get a `304` instead of the whole catalogue.
 - `POST /api/v1/plugins/:id/versions/:version/downloads` counts one download per
   client per version per hour, so the figure reflects adoption rather than how
   often a CI pipeline ran.
+- The PostgreSQL admin dashboard separates unverified download redirects
+  from CLI install reports and other events over the last 28 complete UTC days.
+  Public cumulative plugin counts combine sources and should not be added to
+  GitHub CLI release-asset requests.
 
 ## Review notifications
 
