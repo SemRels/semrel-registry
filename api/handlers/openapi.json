@@ -160,6 +160,69 @@
             "description": "XML sitemap."
           }
         }
+      },
+      "head": {
+        "tags": ["catalogue"],
+        "summary": "Check the registry sitemap",
+        "security": [],
+        "responses": { "200": { "description": "Sitemap response headers." } }
+      }
+    },
+    "/plugins/{ref}": {
+      "parameters": [
+        {
+          "name": "ref",
+          "in": "path",
+          "required": true,
+          "description": "Public plugin reference, for example @semrel/provider-gitlab.",
+          "schema": { "type": "string" }
+        }
+      ],
+      "get": {
+        "tags": ["catalogue"],
+        "summary": "Crawlable detail page for an active plugin",
+        "security": [],
+        "responses": {
+          "200": { "description": "HTML plugin detail page." },
+          "308": { "description": "Redirect to the canonical plugin URL." },
+          "404": { "description": "Plugin not in the public catalogue." },
+          "503": { "description": "Catalogue temporarily unavailable." }
+        }
+      },
+      "head": {
+        "tags": ["catalogue"],
+        "summary": "Check the public plugin page",
+        "security": [],
+        "responses": {
+          "200": { "description": "Plugin page response headers." },
+          "308": { "description": "Redirect to the canonical plugin URL." },
+          "404": { "description": "Plugin not in the public catalogue." },
+          "503": { "description": "Catalogue temporarily unavailable." }
+        }
+      }
+    },
+    "/api/v1/github/stars": {
+      "get": {
+        "tags": ["catalogue"],
+        "summary": "Cached GitHub star count for the semrel CLI repository",
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "Star count reported by GitHub.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": ["stars"],
+                  "properties": {
+                    "stars": { "type": "integer", "minimum": 0 }
+                  }
+                }
+              }
+            }
+          },
+          "502": { "description": "The GitHub count is temporarily unavailable." }
+        }
       }
     },
     "/api/v1/plugins": {
@@ -1487,7 +1550,7 @@
         "summary": "Registry statistics",
         "responses": {
           "200": {
-            "description": "Totals, per-category counts and top plugins."
+            "description": "Totals, per-category counts and top plugins. PostgreSQL includes `downloadSources28d` with `cliInstalls`, `redirects`, and `other` for the last 28 complete UTC days. Backends without source data return null or omit the field."
           },
           "401": {
             "$ref": "#/components/responses/Unauthorized"

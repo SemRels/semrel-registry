@@ -933,6 +933,7 @@ tbody tr:hover td { background: var(--surface-subtle); }
   padding: 0 1.5rem;
   height: 3.25rem;
   display: flex;
+  gap: .5rem;
   align-items: center;
   justify-content: space-between;
   position: sticky;
@@ -944,12 +945,46 @@ tbody tr:hover td { background: var(--surface-subtle); }
   display: flex;
   align-items: center;
   gap: .5rem;
+  min-width: 0;
   text-decoration: none;
   color: var(--fg);
   font-weight: 700;
 }
-.public-header__brand img { width: 1.4rem; height: 1.4rem; }
-.public-header__actions { display: flex; gap: .5rem; align-items: center; }
+.public-header__brand img { width: 1.4rem; height: 1.4rem; flex-shrink: 0; }
+.public-header__brand span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.public-header__actions { display: flex; gap: .5rem; align-items: center; flex-shrink: 0; }
+.public-header__star {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  min-height: 2.25rem;
+  padding-inline: .65rem;
+  border: 1px solid #e4e4e7;
+  border-radius: .65rem;
+  color: #141417;
+  background: #fafafa;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.public-header__star:hover { color: #141417; background: #eeeef0; }
+.public-header__star:focus-visible { outline: 2px solid currentColor; outline-offset: -4px; }
+.public-header__star-count {
+  display: inline-grid;
+  justify-items: center;
+  font-variant-numeric: tabular-nums;
+}
+.public-header__star-count > span, .public-header__star-count::after { grid-area: 1 / 1; }
+.public-header__star-count::after { content: attr(data-total); visibility: hidden; }
+@media (max-width: 30rem) {
+  .public-header { padding-inline: .5rem; }
+  .public-header__actions { gap: .3rem; }
+  .public-header__actions :is(.btn--header, .theme-toggle) { padding-inline: .45rem; }
+  .public-header__actions .theme-toggle > span:not([aria-hidden]) { display: none; }
+  .public-header__star { padding-inline: .45rem; gap: .3rem; }
+}
 .public-main {
   max-width: 1100px;
   margin: 0 auto;

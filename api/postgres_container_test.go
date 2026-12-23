@@ -71,6 +71,38 @@ func TestPostgresProductionBehavior(t *testing.T) {
 		assert.Equal(t, ">=0.30.0", plugins[0].LatestSemrelCore)
 	})
 
+	t.Run("splits download sources for complete UTC days only", func(t *testing.T) {
+		db, err := database.Connect(createDatabase(t, dsn, "download_sources"))
+		require.NoError(t, err)
+		t.Cleanup(func() { _ = db.Close() })
+		require.NoError(t, db.RunMigrations("database/migrations"))
+
+		ctx := context.Background()
+		_, err = db.Pool().Exec(ctx, `
+WITH plugin AS (
+    INSERT INTO plugins (name, description, author, category, repository, license)
+    VALUES ('metrics-test', '', 'semrel', 'provider', 'https://example.invalid/metrics', 'MIT')
+    RETURNING id
+), day AS (SELECT date_trunc('day', NOW() AT TIME ZONE 'UTC') AS utc)
+INSERT INTO metric_events (plugin_id, metric_type, source, occurred_at)
+SELECT plugin.id, event.type, event.source, day.utc + event.offset_from_midnight
+FROM plugin, day, (VALUES
+    ('download', 'cli-install', INTERVAL '-28 days'),
+    ('download', 'download-redirect', INTERVAL '-2 hours'),
+    ('download', 'download-redirect', INTERVAL '-1 hour'),
+    ('download', 'api', INTERVAL '-1 day'),
+    ('download', 'cli-install', INTERVAL '-29 days'),
+    ('download', 'download-redirect', INTERVAL '0 days'),
+    ('view', 'api', INTERVAL '-1 day')
+) AS event(type, source, offset_from_midnight)
+`)
+		require.NoError(t, err)
+
+		stats, err := service.NewPostgresRegistryStatsProvider(db).GetRegistryStats(ctx)
+		require.NoError(t, err)
+		assert.Equal(t, &service.DownloadSources{CLIInstalls: 1, Redirects: 2, Other: 1}, stats.DownloadSources28d)
+	})
+
 	t.Run("migrates empty database to latest idempotently", func(t *testing.T) {
 		testDSN := createDatabase(t, dsn, "migrate_latest")
 		db, err := database.Connect(testDSN)

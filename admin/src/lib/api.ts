@@ -198,6 +198,7 @@ export interface Stats {
   statusCounts?: Record<string, number>;
   totalViews: number;
   totalDownloads: number;
+  downloadSources28d?: { cliInstalls: number; redirects: number; other: number } | null;
   topPlugins?: Array<{
     pluginId: number;
     namespace?: string;
@@ -335,11 +336,13 @@ export async function deleteAccount(data: {
 
 export async function listVersions(
   pluginId: string | number,
+  signal?: AbortSignal,
 ): Promise<{ data: PluginVersion[] }> {
   const data: PluginVersion[] = [];
   for (let offset = 0; ; offset += 100) {
     const batch = await request<{ data: PluginVersion[] }>(
       `/plugins/${pluginId}/versions?limit=100&offset=${offset}`,
+      { signal },
     );
     data.push(...batch.data);
     if (batch.data.length < 100) return { data };

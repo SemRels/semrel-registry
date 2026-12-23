@@ -396,6 +396,20 @@ export default function DashboardPage() {
             </div>
           </div>
 
+          {stats.downloadSources28d ? (
+            <section className="card section-card" aria-labelledby="download-sources-title">
+              <h2 id="download-sources-title" className="section-card__title">Registry download signals · last 28 complete UTC days</h2>
+              <dl className="dashboard-metrics">
+                <div><dt>CLI install reports</dt><dd>{stats.downloadSources28d.cliInstalls.toLocaleString()}</dd></div>
+                <div><dt>Download redirects</dt><dd>{stats.downloadSources28d.redirects.toLocaleString()}</dd></div>
+                <div><dt>Other download events</dt><dd>{stats.downloadSources28d.other.toLocaleString()}</dd></div>
+              </dl>
+              <p className="muted text-sm">Redirects do not confirm a transfer. CLI reports, redirects, and GitHub CLI archive requests are separate signals.</p>
+            </section>
+          ) : (
+            <p className="muted text-sm">The 28-day download source breakdown is not available on this Registry backend.</p>
+          )}
+
           {/* The four totals above stay numbers: a single current value has no
               shape, and a one-bar chart says less than the figure does. These
               two carry structure — a magnitude comparison and a part-to-whole
