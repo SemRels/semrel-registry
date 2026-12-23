@@ -106,6 +106,9 @@ The admin login and authenticated plugin-management screens surface Terms, Priva
 
 ### Targeted admin frontend checks
 
+Use Node.js 26 to match the container and web deployment builds. CI also
+checks Node.js 24.
+
 ```bash
 cd admin
 npm install
