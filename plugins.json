@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-23T09:51:35.778Z",
+  "generatedAt": "2026-12-24T10:21:18.178Z",
   "plugins": [
     {
       "namespace": "@semrel",
@@ -21,6 +21,33 @@
         "releases"
       ],
       "versions": [
+        {
+          "version": "0.7.7",
+          "releaseDate": "2026-12-23T10:14:43Z",
+          "downloadUrl": "https://github.com/SemRels/provider-bitbucket/releases/download/v0.7.7/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/provider-bitbucket/releases/download/v0.7.7/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/provider-bitbucket/releases/download/v0.7.7/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/provider-bitbucket/releases/download/v0.7.7/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/provider-bitbucket/releases/download/v0.7.7/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/provider-bitbucket/releases/download/v0.7.7/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/provider-bitbucket/releases/download/v0.7.7/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "c1ba95ad91f912f612d82faacb6e319a111f79cab8410ca9b1df3639af7efc24",
+            "linux_arm64": "e3ad4def247d60c7fa5ca10274f46ce25d07106b6fe6f1a4668bef2de2e89ced",
+            "darwin_amd64": "3d435927db75eed68b4cf9fb2c1b1c877dd159d6db3a5efa11573ce6a83ebfcc",
+            "darwin_arm64": "ce2313fd01ca1402d84b98be3c652a16b5e70fdf12ba5c4b700da5dd2281bded",
+            "windows_amd64": "bc8914c61f3c8bf05e8dfd480bbb4a1c3e6a364467a1b3b71d2b0040e5c658f6",
+            "windows_arm64": "1b990fd9bfdc46860389cf32b35fb5d88885bc91caf4cedd83687804c9ed56e6"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.7.7 (2026-12-23)\n\n### Bug Fixes\n\n* **task:** send the bare repository name in the registry webhook\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.32.0 (#131)"
+        },
         {
           "version": "0.7.6",
           "releaseDate": "2026-12-22T10:22:57Z",
@@ -1257,6 +1284,33 @@
         "repository"
       ],
       "versions": [
+        {
+          "version": "0.6.19",
+          "releaseDate": "2026-12-23T09:52:54Z",
+          "downloadUrl": "https://github.com/SemRels/provider-git/releases/download/v0.6.19/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/provider-git/releases/download/v0.6.19/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/provider-git/releases/download/v0.6.19/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/provider-git/releases/download/v0.6.19/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/provider-git/releases/download/v0.6.19/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/provider-git/releases/download/v0.6.19/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/provider-git/releases/download/v0.6.19/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "bebd707a71cb51ec25dc19bfc73202e185f512fa81d3ec70592d99de0eb416b5",
+            "linux_arm64": "2fcc6fcb8e5d5aeeadb8abfc45427fc18dfce5bc6c003fe60608f05e3beb430e",
+            "darwin_amd64": "38798e7b80987e1e302ff2ba7cdd1887541a519308495b52b735713e5f7f9199",
+            "darwin_arm64": "cf389442273749ee3657f0d2a718d4aa474508cbacea1d6ec701166b854440bf",
+            "windows_amd64": "87724ace2580db763e0ee804099b64c80265bd4448cc709e51a6d73d41f307f7",
+            "windows_arm64": "2195d54a38f10cb66c4c952502363c9755f64a2e05492f0eb4aae6088847beb2"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.6.19 (2026-12-23)\n\n### Bug Fixes\n\n* **task:** send the bare repository name in the registry webhook\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.32.0 (#134)"
+        },
         {
           "version": "0.6.18",
           "releaseDate": "2026-12-22T10:04:00Z",
@@ -2521,6 +2575,33 @@
       ],
       "versions": [
         {
+          "version": "0.7.7",
+          "releaseDate": "2026-12-23T09:58:57Z",
+          "downloadUrl": "https://github.com/SemRels/provider-gitea/releases/download/v0.7.7/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/provider-gitea/releases/download/v0.7.7/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/provider-gitea/releases/download/v0.7.7/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/provider-gitea/releases/download/v0.7.7/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/provider-gitea/releases/download/v0.7.7/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/provider-gitea/releases/download/v0.7.7/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/provider-gitea/releases/download/v0.7.7/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "46d2607da8d51c697a56b14c4b6d9990a9a478c1f9bacca4dfd180f73fd20d39",
+            "linux_arm64": "f3853fdb2e0a095d8a542556ff9b944ea0ab997e6b361d0f6045976e5828e430",
+            "darwin_amd64": "68e5124728302f1ea0c0f6fa5b071db3b2fe073ad00db07093b7272b416e13d4",
+            "darwin_arm64": "44a40ea3b6e25a1b008b8577606067639b39fea59e3768d0f1170055ba9d0bc9",
+            "windows_amd64": "da4d4322f5ad56e25835b3fcc04edee3c9ef1a77c3d7fc43a27bd608e453a556",
+            "windows_arm64": "4bab82cb9ce54cfa31058184dd0c5e73ac3740d422d843ba19d14dd3ecc73ca0"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.7.7 (2026-12-23)\n\n### Bug Fixes\n\n* **task:** send the bare repository name in the registry webhook\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.32.0 (#137)"
+        },
+        {
           "version": "0.7.6",
           "releaseDate": "2026-12-22T10:13:12Z",
           "downloadUrl": "https://github.com/SemRels/provider-gitea/releases/download/v0.7.6/plugin-linux-amd64",
@@ -3756,6 +3837,33 @@
         "releases"
       ],
       "versions": [
+        {
+          "version": "0.8.2",
+          "releaseDate": "2026-12-23T10:25:22Z",
+          "downloadUrl": "https://github.com/SemRels/provider-github/releases/download/v0.8.2/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/provider-github/releases/download/v0.8.2/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/provider-github/releases/download/v0.8.2/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/provider-github/releases/download/v0.8.2/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/provider-github/releases/download/v0.8.2/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/provider-github/releases/download/v0.8.2/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/provider-github/releases/download/v0.8.2/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "7c75d1637326dda183ede42eaaae48c383cc4dc9d89ff7b3b5f41aa1fe040c53",
+            "linux_arm64": "c6ea998d07716a68485d78d2d9ebf28c281d8667d47b0ada02c24f2171cd6ed0",
+            "darwin_amd64": "9961b91a3cf20907f0388542575fef7ca2b0a8f03ea8214b2f3096883df46efe",
+            "darwin_arm64": "3640e353b215cfdef6244260600036fc76d7ca8fcf75d63412102fed826a52b6",
+            "windows_amd64": "066b14ab71f3591bccc0f700173d347f565efc01308155c4d6a7b4aa640cfc6d",
+            "windows_arm64": "c10d9be2170ccf8a3342c7cc9c65e25b8c4205234fcda952e77d101d792471ec"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.8.2 (2026-12-23)\n\n### Bug Fixes\n\n* **task:** send the bare repository name in the registry webhook\n* **deps:** update github.com/semrels/semrel-api digest to 4bf0858 (#138)\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.32.0 (#143)"
+        },
         {
           "version": "0.8.1",
           "releaseDate": "2026-12-22T10:29:15Z",
@@ -5019,6 +5127,33 @@
         "releases"
       ],
       "versions": [
+        {
+          "version": "0.10.2",
+          "releaseDate": "2026-12-23T09:55:22Z",
+          "downloadUrl": "https://github.com/SemRels/provider-gitlab/releases/download/v0.10.2/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/provider-gitlab/releases/download/v0.10.2/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/provider-gitlab/releases/download/v0.10.2/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/provider-gitlab/releases/download/v0.10.2/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/provider-gitlab/releases/download/v0.10.2/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/provider-gitlab/releases/download/v0.10.2/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/provider-gitlab/releases/download/v0.10.2/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "6b84174bf17d61e9d3eec3704d57f947d033bdb8f3740f3fee03c2f389cd1cb5",
+            "linux_arm64": "908d80b4200a8e24b3ac47ec02fd79ba376c6d75aacbb6ef34acd2d1d9da800c",
+            "darwin_amd64": "913f96bf119bc541e79b933f391e6be3367b1e5423cbb2b5df58e927946ab37b",
+            "darwin_arm64": "04618d7e822dce4b321fc08739bc8798c272bade5f9ee25b29005d86756bf883",
+            "windows_amd64": "7a266f929efdedd18ef80cb16a43c66c7ab3f0f01ffdf1386b1fe87188cfa826",
+            "windows_arm64": "148966be7a66618d3b12a51c8e57cd9b69734f636ab78a809bc642a8221cdb51"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.10.2 (2026-12-23)\n\n### Bug Fixes\n\n* **task:** send the bare repository name in the registry webhook\n* **deps:** update github.com/semrels/semrel-api digest to 4bf0858 (#142)\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.32.0 (#147)"
+        },
         {
           "version": "0.10.1",
           "releaseDate": "2026-12-22T10:07:52Z",
@@ -6310,6 +6445,33 @@
       ],
       "versions": [
         {
+          "version": "0.5.7",
+          "releaseDate": "2026-12-23T10:15:48Z",
+          "downloadUrl": "https://github.com/SemRels/analyzer-conventional/releases/download/v0.5.7/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/analyzer-conventional/releases/download/v0.5.7/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/analyzer-conventional/releases/download/v0.5.7/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/analyzer-conventional/releases/download/v0.5.7/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/analyzer-conventional/releases/download/v0.5.7/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/analyzer-conventional/releases/download/v0.5.7/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/analyzer-conventional/releases/download/v0.5.7/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "227385059c1911f36a57e9518e607521d268542bee22ecd1b18162686f05b6e2",
+            "linux_arm64": "799f0b9c0c4cae3ad030b8d02e83c792114f181548869cd1e96a18fc089e27f6",
+            "darwin_amd64": "2df826a7d356da519ff7c294b68f9e92e8903c847290b998d3f3e19d58d326af",
+            "darwin_arm64": "6137d6f5722350333db4f0e2ea151ea31cdb1d6e613773956198fdc30613eadf",
+            "windows_amd64": "bd4394164cdaf5123492a6e0768e8b7988876ecbd771c3d925ab400587519d81",
+            "windows_arm64": "69f12dc9caa1f330269927940261948b0cb67e5cdba84b2d5cc908e95c85b50f"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.5.7 (2026-12-23)\n\n### Bug Fixes\n\n* **task:** send the bare repository name in the registry webhook\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.32.0 (#142)"
+        },
+        {
           "version": "0.5.6",
           "releaseDate": "2026-12-22T10:23:30Z",
           "downloadUrl": "https://github.com/SemRels/analyzer-conventional/releases/download/v0.5.6/plugin-linux-amd64",
@@ -7464,6 +7626,33 @@
         "semver"
       ],
       "versions": [
+        {
+          "version": "0.6.3",
+          "releaseDate": "2026-12-23T09:57:13Z",
+          "downloadUrl": "https://github.com/SemRels/analyzer-default/releases/download/v0.6.3/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/analyzer-default/releases/download/v0.6.3/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/analyzer-default/releases/download/v0.6.3/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/analyzer-default/releases/download/v0.6.3/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/analyzer-default/releases/download/v0.6.3/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/analyzer-default/releases/download/v0.6.3/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/analyzer-default/releases/download/v0.6.3/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "c378e0d6af044508d022558c3d3a7bb6b424c8975c899f361193f406facad1d1",
+            "linux_arm64": "2843467d1ed220910b860c2b720e10775199e863b25cec8af3a9448747d2e1a3",
+            "darwin_amd64": "ba10c87dd5ccd65c8aa10a09f6d814982ad4d8946160b8329dee918d69691f2a",
+            "darwin_arm64": "51ca392af1fa4e5b40afdd59796d03753e4a2cdc6ac3a031f6e4f5e392c7407f",
+            "windows_amd64": "07f17f07178da17be6b7cd28fec0a005d7fa9624cc7452de58866a9c14bb211e",
+            "windows_arm64": "c054d2d2f3c0e05834e096f2da4d1fb87cb713096adea81e1e083cafcc05c540"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.6.3 (2026-12-23)\n\n### Bug Fixes\n\n* **task:** send the bare repository name in the registry webhook\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.32.0 (#146)"
+        },
         {
           "version": "0.6.2",
           "releaseDate": "2026-12-22T10:11:08Z",
@@ -8700,6 +8889,33 @@
         "generator"
       ],
       "versions": [
+        {
+          "version": "0.9.1",
+          "releaseDate": "2026-12-23T09:58:20Z",
+          "downloadUrl": "https://github.com/SemRels/generator-changelog-html/releases/download/v0.9.1/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/generator-changelog-html/releases/download/v0.9.1/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/generator-changelog-html/releases/download/v0.9.1/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/generator-changelog-html/releases/download/v0.9.1/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/generator-changelog-html/releases/download/v0.9.1/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/generator-changelog-html/releases/download/v0.9.1/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/generator-changelog-html/releases/download/v0.9.1/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "a06a4c2f035c39d617c662dc05bec6f5f48c25bdc01ef18c3e067a1ae0823073",
+            "linux_arm64": "15c511f7a8acd7ae269df69d0d40f5481770950244380e1af6933232056362ea",
+            "darwin_amd64": "e1c6151e14a06f767fa7998c7327fe04ea3ca1a8baeb832e76c8621bc19badd9",
+            "darwin_arm64": "5fe7c21f4df71fc6c41125f6cc3740eb757797c844b854a4b69fe376893e9183",
+            "windows_amd64": "f19e37c8f49faf00af8b4dd076de5eeaa12b6df470d23999ca4a62e41aac5491",
+            "windows_arm64": "a0408e447423cf9d9e5e97300a5e9b09d217b8d32d79926d121b0cec9180e45b"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.9.1 (2026-12-23)\n\n### Bug Fixes\n\n* **task:** send the bare repository name in the registry webhook\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.32.0 (#135)"
+        },
         {
           "version": "0.9.0",
           "releaseDate": "2026-12-22T11:57:54Z",
@@ -10071,6 +10287,33 @@
         "generator"
       ],
       "versions": [
+        {
+          "version": "0.11.1",
+          "releaseDate": "2026-12-23T10:21:58Z",
+          "downloadUrl": "https://github.com/SemRels/generator-changelog-md/releases/download/v0.11.1/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/generator-changelog-md/releases/download/v0.11.1/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/generator-changelog-md/releases/download/v0.11.1/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/generator-changelog-md/releases/download/v0.11.1/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/generator-changelog-md/releases/download/v0.11.1/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/generator-changelog-md/releases/download/v0.11.1/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/generator-changelog-md/releases/download/v0.11.1/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "c6e802a2a0b8d84cb238d428595d05a86a30e2c2b4c009fc2a7cf24e65887ce1",
+            "linux_arm64": "eb5d31ce4b59e7ecce03fe20177937dd4a73a81d38d6ca8df67420024abcd27f",
+            "darwin_amd64": "b9090d9e876d3a63f863c7c3d954617ce3b9ce96c8bb0f9f582f208004da4248",
+            "darwin_arm64": "4296b845bf17dcb077b64f9501339b8d06027f90816a6424f8c9f102a4a9777d",
+            "windows_amd64": "f2d78622ebd723a3ef3022a07e86c2623c067b48b65e440308413407c583ccf3",
+            "windows_arm64": "2cf47a4777917c02a5f209334dc160f22ca5f613f243f99ea476d3f6d339779b"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.11.1 (2026-12-23)\n\n### Bug Fixes\n\n* **task:** send the bare repository name in the registry webhook\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.32.0 (#142)"
+        },
         {
           "version": "0.11.0",
           "releaseDate": "2026-12-22T11:57:35Z",
@@ -11578,6 +11821,33 @@
       ],
       "versions": [
         {
+          "version": "0.9.1",
+          "releaseDate": "2026-12-23T10:15:52Z",
+          "downloadUrl": "https://github.com/SemRels/generator-release-notes/releases/download/v0.9.1/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/generator-release-notes/releases/download/v0.9.1/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/generator-release-notes/releases/download/v0.9.1/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/generator-release-notes/releases/download/v0.9.1/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/generator-release-notes/releases/download/v0.9.1/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/generator-release-notes/releases/download/v0.9.1/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/generator-release-notes/releases/download/v0.9.1/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "fb5fe2674d4c1babf472e06d2f8e1fc4a18b4482d24daf352b1c1f4d4f46bfe4",
+            "linux_arm64": "3263c1b1b419f89a424847a7d05722573c541dc1693d9a4444c5a84c1cdf2bcf",
+            "darwin_amd64": "5cc8327ef8a4e416e97faeb824331a40465039daba317459fe73488d90f9a7fd",
+            "darwin_arm64": "7fea2e2f11c9d65818dcdf0d50308edc3f46cb466c33f7b027f242849e834b7c",
+            "windows_amd64": "d397db5c38d154147f24155618e986bf540039ae4f64fa59ea8af4af1dc36fc3",
+            "windows_arm64": "eb39d65b7d8f515da009d5de0d258e5ee21033977a41e4002fb34a0b5ec41bd7"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.9.1 (2026-12-23)\n\n### Bug Fixes\n\n* **task:** send the bare repository name in the registry webhook\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.32.0 (#130)"
+        },
+        {
           "version": "0.9.0",
           "releaseDate": "2026-12-22T11:57:34Z",
           "downloadUrl": "https://github.com/SemRels/generator-release-notes/releases/download/v0.9.0/plugin-linux-amd64",
@@ -12868,6 +13138,33 @@
       ],
       "versions": [
         {
+          "version": "0.3.7",
+          "releaseDate": "2026-12-23T10:14:20Z",
+          "downloadUrl": "https://github.com/SemRels/condition-bitbucket-pipelines/releases/download/v0.3.7/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/condition-bitbucket-pipelines/releases/download/v0.3.7/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/condition-bitbucket-pipelines/releases/download/v0.3.7/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/condition-bitbucket-pipelines/releases/download/v0.3.7/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/condition-bitbucket-pipelines/releases/download/v0.3.7/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/condition-bitbucket-pipelines/releases/download/v0.3.7/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/condition-bitbucket-pipelines/releases/download/v0.3.7/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "4b7d8e733f1d168d96813e66cc51e3bc68c92343f514a06d44c261d2691d900f",
+            "linux_arm64": "c6e70defcd6a2d4d0c58e191bf725aa9e4e7bfff222b588f28ffc65e626b7fd7",
+            "darwin_amd64": "f99397c6e8d458d746462a7d2ef7d7d3bbea82b731edbe2b82980e22c397ae64",
+            "darwin_arm64": "c54adc264ba1932dce6aa8f1a7f5324bed4c85988b6ad6db1904c6fa2944460c",
+            "windows_amd64": "52e673e3616a15fb1a04407d5a9719c2a963c2bdb52e6036c6cbb9bcaaf247f0",
+            "windows_arm64": "af2720092f359e641c623f489cab09ba13e093f7453a96f7fcc0101984585f4f"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.3.7 (2026-12-23)\n\n### Bug Fixes\n\n* **task:** send the bare repository name in the registry webhook\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.32.0 (#109)"
+        },
+        {
           "version": "0.3.6",
           "releaseDate": "2026-12-22T10:23:00Z",
           "downloadUrl": "https://github.com/SemRels/condition-bitbucket-pipelines/releases/download/v0.3.6/plugin-linux-amd64",
@@ -13915,6 +14212,33 @@
       ],
       "versions": [
         {
+          "version": "0.3.7",
+          "releaseDate": "2026-12-23T10:05:16Z",
+          "downloadUrl": "https://github.com/SemRels/condition-circleci/releases/download/v0.3.7/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/condition-circleci/releases/download/v0.3.7/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/condition-circleci/releases/download/v0.3.7/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/condition-circleci/releases/download/v0.3.7/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/condition-circleci/releases/download/v0.3.7/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/condition-circleci/releases/download/v0.3.7/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/condition-circleci/releases/download/v0.3.7/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "51ac23429ac42671f05146ede6925980586448445659041d172102d066485c08",
+            "linux_arm64": "92e12a2e8e18df90f9112a0b0a1d0f91a34b8fdf987508ead9cf783c7b979e70",
+            "darwin_amd64": "7273e3fc32cae8394ce5c4678722518cddbce9ceadf361d12818d325110455d1",
+            "darwin_arm64": "14840dee366fc9b21e89dacf6a737e624d483e721d970af36f4a0aa18ff9f19a",
+            "windows_amd64": "a9938811faf4fdc77f95e5b70dcae492b75332ae08134f1ddc44460d11ce0f4d",
+            "windows_arm64": "18aa41f8da4551c2c7a91b472184b2ce68995e04b6992e262171ffcd489b925e"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.3.7 (2026-12-23)\n\n### Bug Fixes\n\n* **task:** send the bare repository name in the registry webhook\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.32.0 (#110)"
+        },
+        {
           "version": "0.3.6",
           "releaseDate": "2026-12-22T10:17:00Z",
           "downloadUrl": "https://github.com/SemRels/condition-circleci/releases/download/v0.3.6/plugin-linux-amd64",
@@ -14961,6 +15285,33 @@
         "workflow"
       ],
       "versions": [
+        {
+          "version": "0.6.8",
+          "releaseDate": "2026-12-23T10:17:06Z",
+          "downloadUrl": "https://github.com/SemRels/condition-generic/releases/download/v0.6.8/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/condition-generic/releases/download/v0.6.8/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/condition-generic/releases/download/v0.6.8/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/condition-generic/releases/download/v0.6.8/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/condition-generic/releases/download/v0.6.8/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/condition-generic/releases/download/v0.6.8/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/condition-generic/releases/download/v0.6.8/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "6c17d9d51a5b91e92d7f472c4365f2b788efd97b8e7960fbd6fd4b2bf0a0f70d",
+            "linux_arm64": "17196916a8f7d53b05595562232e70583d1c94cc1f6242a9b085ede441021f32",
+            "darwin_amd64": "20d2b3732de9cd0a5c8eb29d80d1d1120768a9d49b45ef0ffcb79db8758c89c4",
+            "darwin_arm64": "d4ed80b2d3461b3c19eb5d948703b02a7ed3afcb6a6cbf4266aa4b2dde2d6f6c",
+            "windows_amd64": "165d84ae955a8e9f0375f31d19dbe77d92029b2ab2ddb6b68e69680ef5fe8d84",
+            "windows_arm64": "34da7a5b02a1dbe7c8c584ee962daff97ac7855550890bc8238c7c74ab96c9b0"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.6.8 (2026-12-23)\n\n### Bug Fixes\n\n* **task:** send the bare repository name in the registry webhook\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.32.0 (#132)"
+        },
         {
           "version": "0.6.7",
           "releaseDate": "2026-12-22T10:23:43Z",
@@ -16198,6 +16549,33 @@
       ],
       "versions": [
         {
+          "version": "0.5.7",
+          "releaseDate": "2026-12-23T10:00:22Z",
+          "downloadUrl": "https://github.com/SemRels/condition-gitea-actions/releases/download/v0.5.7/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/condition-gitea-actions/releases/download/v0.5.7/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/condition-gitea-actions/releases/download/v0.5.7/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/condition-gitea-actions/releases/download/v0.5.7/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/condition-gitea-actions/releases/download/v0.5.7/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/condition-gitea-actions/releases/download/v0.5.7/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/condition-gitea-actions/releases/download/v0.5.7/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "e4bb82d3ddd8e975f14f9e9fcfc4a42038d884ca5ed381cccd3423a04a03123c",
+            "linux_arm64": "7982a1397c73a00e9f0b56601834f012d4d562e1ab0d96984bcf64ae97a63f83",
+            "darwin_amd64": "a06ad807fb009dd530c8cdebf5389e84ae143609c0da2d04a19227c4c6ba76b1",
+            "darwin_arm64": "3a9f7f5287a0c965a41ee0db3371d6d5cefd16393c6aafe5b885e7f5a3a54a2f",
+            "windows_amd64": "f7fa8981294d85e82c922bc348eb2ea66517ba6c7ed44e5d40d0feccbcbd445b",
+            "windows_arm64": "4fa8e272ec36790ed22f55d35deb4bd181689244e2ddd9b1996f0c6e0e309515"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.5.7 (2026-12-23)\n\n### Bug Fixes\n\n* **task:** send the bare repository name in the registry webhook\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.32.0 (#141)"
+        },
+        {
           "version": "0.5.6",
           "releaseDate": "2026-12-22T10:14:17Z",
           "downloadUrl": "https://github.com/SemRels/condition-gitea-actions/releases/download/v0.5.6/plugin-linux-amd64",
@@ -17434,6 +17812,33 @@
       ],
       "versions": [
         {
+          "version": "0.4.7",
+          "releaseDate": "2026-12-23T10:06:32Z",
+          "downloadUrl": "https://github.com/SemRels/condition-github-actions/releases/download/v0.4.7/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/condition-github-actions/releases/download/v0.4.7/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/condition-github-actions/releases/download/v0.4.7/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/condition-github-actions/releases/download/v0.4.7/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/condition-github-actions/releases/download/v0.4.7/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/condition-github-actions/releases/download/v0.4.7/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/condition-github-actions/releases/download/v0.4.7/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "9c61b98dd97870381f49017acb77aa811f234fa3b87fdd3671ff5287aa50d9f5",
+            "linux_arm64": "21a2d54a95ee7881501bf914681c3df15bf95cf435d42838e04f85fa30efd8be",
+            "darwin_amd64": "d0e210d4aaece16a4f8265a3861a65523d6d75de5ecf5dbad276932ad53db5b4",
+            "darwin_arm64": "26a4a9bb4228e1cf9b87dfabcb682f53e0314663f6096ba6af7f4184b2e76795",
+            "windows_amd64": "4203dec5045e1552200955e88593bb755f6e0ea3858e3043778004ca57804eee",
+            "windows_arm64": "94bb878897a614feb2395e1b8b244d57b42778d0ea5533e3a21e7112e057389c"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.4.7 (2026-12-23)\n\n### Bug Fixes\n\n* **task:** send the bare repository name in the registry webhook\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.32.0 (#140)"
+        },
+        {
           "version": "0.4.6",
           "releaseDate": "2026-12-22T10:17:51Z",
           "downloadUrl": "https://github.com/SemRels/condition-github-actions/releases/download/v0.4.6/plugin-linux-amd64",
@@ -18534,6 +18939,33 @@
         "ci"
       ],
       "versions": [
+        {
+          "version": "0.6.8",
+          "releaseDate": "2026-12-23T10:13:09Z",
+          "downloadUrl": "https://github.com/SemRels/condition-gitlab-ci/releases/download/v0.6.8/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/condition-gitlab-ci/releases/download/v0.6.8/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/condition-gitlab-ci/releases/download/v0.6.8/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/condition-gitlab-ci/releases/download/v0.6.8/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/condition-gitlab-ci/releases/download/v0.6.8/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/condition-gitlab-ci/releases/download/v0.6.8/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/condition-gitlab-ci/releases/download/v0.6.8/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "239c150ecaa367c4c4f1f860d26a4dfede8dd3bca54a67f3d00438529efa6a50",
+            "linux_arm64": "7ac08f8685d4c1f3f7e7dd20a43d31dbf5a64c59747e8bcd258d3c20377a649b",
+            "darwin_amd64": "b8929bf689dee2df65d2a9aa1834842d18d77edcb8ab802cdc7af8711ce97094",
+            "darwin_arm64": "bacf1858c2bd1dfd1ebb4166451e48bddb7a33174ca4074edc440325adff4a9e",
+            "windows_amd64": "b97140274661caaed5ce028bcd78bd9d556fbca5acdb0bb921b32d271fa878ac",
+            "windows_arm64": "649eaefb2403720c3578ed08c3bd5f77e8f0e5644c27495b1c77c02d8628ca2f"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.6.8 (2026-12-23)\n\n### Bug Fixes\n\n* **task:** send the bare repository name in the registry webhook\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.32.0 (#136)"
+        },
         {
           "version": "0.6.7",
           "releaseDate": "2026-12-22T10:21:12Z",
@@ -19771,6 +20203,33 @@
       ],
       "versions": [
         {
+          "version": "0.3.7",
+          "releaseDate": "2026-12-23T10:20:58Z",
+          "downloadUrl": "https://github.com/SemRels/hook-discord/releases/download/v0.3.7/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/hook-discord/releases/download/v0.3.7/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/hook-discord/releases/download/v0.3.7/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/hook-discord/releases/download/v0.3.7/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/hook-discord/releases/download/v0.3.7/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/hook-discord/releases/download/v0.3.7/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/hook-discord/releases/download/v0.3.7/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "8f57ebffca797f12c5ab53bb9ba61d6602c4cc0f807c28d93ee9f095b34a02a3",
+            "linux_arm64": "84717f5815f675bcaadfe534f48c67b94836eff4359ace0d3e862bd828abb5b4",
+            "darwin_amd64": "d7d9f0eb9830cdc8d188188d52e7ab0fc81def8a65fa2051f0615c4c1dc956f4",
+            "darwin_arm64": "d3615d8afd5a45e60a5cb383da34d3fd8e30cf0d692217aa11de9444a9fee449",
+            "windows_amd64": "b826e8164f6e1cb8b127cd48c6bdd086c2726624c585887900f6b79742b22a84",
+            "windows_arm64": "5783a6ee3d398a1a8b72bdd5abd94a4846f0e084acc5214bf85a11968835fdca"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.3.7 (2026-12-23)\n\n### Bug Fixes\n\n* **task:** send the bare repository name in the registry webhook\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.32.0 (#90)"
+        },
+        {
           "version": "0.3.6",
           "releaseDate": "2026-12-22T10:26:05Z",
           "downloadUrl": "https://github.com/SemRels/hook-discord/releases/download/v0.3.6/plugin-linux-amd64",
@@ -20736,6 +21195,33 @@
         "notifications"
       ],
       "versions": [
+        {
+          "version": "0.5.8",
+          "releaseDate": "2026-12-23T10:06:39Z",
+          "downloadUrl": "https://github.com/SemRels/hook-email/releases/download/v0.5.8/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/hook-email/releases/download/v0.5.8/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/hook-email/releases/download/v0.5.8/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/hook-email/releases/download/v0.5.8/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/hook-email/releases/download/v0.5.8/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/hook-email/releases/download/v0.5.8/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/hook-email/releases/download/v0.5.8/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "a78690788b41d308054d7de5e5e0d8495cb80f1a829e128eb172de52336a7014",
+            "linux_arm64": "3675ea9013b4f09dcd416ea68e11cc17dc91db93b10d20e35ca52c25498f0125",
+            "darwin_amd64": "3569ba688c6f287f1a89fc505b400aa94d01bc8a2e750666b37bffc8706c0e03",
+            "darwin_arm64": "c71c03381ec7fbb9cc00318c078b0acf895b3380afad0cd6fc77ac718abf7506",
+            "windows_amd64": "6f424876ce42986c739002f8685b8e7ff010a848453100249db6da712db8284e",
+            "windows_arm64": "ff6a96a7d63bd0ad6f4b3d6819191e7e9f1cd9825efb021b75568d01d99c6512"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.5.8 (2026-12-23)\n\n### Bug Fixes\n\n* **task:** send the bare repository name in the registry webhook\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.32.0 (#137)"
+        },
         {
           "version": "0.5.7",
           "releaseDate": "2026-12-22T10:17:44Z",
@@ -21994,6 +22480,33 @@
       ],
       "versions": [
         {
+          "version": "0.5.7",
+          "releaseDate": "2026-12-23T09:59:25Z",
+          "downloadUrl": "https://github.com/SemRels/hook-gitplugin/releases/download/v0.5.7/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/hook-gitplugin/releases/download/v0.5.7/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/hook-gitplugin/releases/download/v0.5.7/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/hook-gitplugin/releases/download/v0.5.7/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/hook-gitplugin/releases/download/v0.5.7/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/hook-gitplugin/releases/download/v0.5.7/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/hook-gitplugin/releases/download/v0.5.7/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "e01a8707f1c309375c04d5c783ba3046cbb3737887d40f6c0436bfdf242689ab",
+            "linux_arm64": "438e1c9fd48f1ca4cf75818b71c05b28ae86a0af3b32f49d5b1d9c507a04363a",
+            "darwin_amd64": "e13fd79487a9cd764f8ec364e747ec02dba22f111ed6ebdc345ca45cbc17aec3",
+            "darwin_arm64": "3e9ad38a60ec140aed0d7e2436bce1626a43a21b0b290e609134249564c34f76",
+            "windows_amd64": "f58b7b5c2f26e240fde796834574b418a9d97f5f4448fd0cf5de52334e1566f7",
+            "windows_arm64": "eb7fb7aa066ada9b697e81f0ee69533f7e89a93575610e81ec43f9a1ce03f9cc"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.5.7 (2026-12-23)\n\n### Bug Fixes\n\n* **task:** send the bare repository name in the registry webhook\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.32.0 (#135)"
+        },
+        {
           "version": "0.5.6",
           "releaseDate": "2026-12-22T10:13:03Z",
           "downloadUrl": "https://github.com/SemRels/hook-gitplugin/releases/download/v0.5.6/plugin-linux-amd64",
@@ -23203,6 +23716,33 @@
       ],
       "versions": [
         {
+          "version": "0.5.7",
+          "releaseDate": "2026-12-23T10:22:01Z",
+          "downloadUrl": "https://github.com/SemRels/hook-jira/releases/download/v0.5.7/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/hook-jira/releases/download/v0.5.7/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/hook-jira/releases/download/v0.5.7/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/hook-jira/releases/download/v0.5.7/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/hook-jira/releases/download/v0.5.7/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/hook-jira/releases/download/v0.5.7/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/hook-jira/releases/download/v0.5.7/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "19463041dbc9787c9b10fe482e29fba1427c607e7c19ca388be08e808dd082db",
+            "linux_arm64": "e63cc162d25cf47f1ff8eefcd05f75b4af628af36900e649a29140c7963e6373",
+            "darwin_amd64": "cf9edc6bb66adb989e52d5aad949896920031dced73a6b0eaea6c6648f63d923",
+            "darwin_arm64": "403cd1090e35b1123561f970a854a60601d3a067075bfc4c525bb1d11bef344b",
+            "windows_amd64": "16ab6f3c65de5846c1ee7e010a470cb37ca39c19f984e26a2f744bce610a6f00",
+            "windows_arm64": "f2aa2a237b22586f0d00ffce3d212e6ec3cb50a0361cd4a5e9400345953d0b51"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.5.7 (2026-12-23)\n\n### Bug Fixes\n\n* **task:** send the bare repository name in the registry webhook\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.32.0 (#135)"
+        },
+        {
           "version": "0.5.6",
           "releaseDate": "2026-12-22T10:26:29Z",
           "downloadUrl": "https://github.com/SemRels/hook-jira/releases/download/v0.5.6/plugin-linux-amd64",
@@ -24411,6 +24951,33 @@
         "notifications"
       ],
       "versions": [
+        {
+          "version": "0.6.7",
+          "releaseDate": "2026-12-23T10:16:01Z",
+          "downloadUrl": "https://github.com/SemRels/hook-matrix/releases/download/v0.6.7/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/hook-matrix/releases/download/v0.6.7/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/hook-matrix/releases/download/v0.6.7/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/hook-matrix/releases/download/v0.6.7/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/hook-matrix/releases/download/v0.6.7/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/hook-matrix/releases/download/v0.6.7/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/hook-matrix/releases/download/v0.6.7/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "16b32a4b4047c5bff77d2443da17d5a786d2dce7d58faf0ba1dc7bd263419b7b",
+            "linux_arm64": "61fcb1a981f929e9f5ae06d58d2b087fdb069b1ed3dd5b80697cd0326192fe85",
+            "darwin_amd64": "6e5a9f44dbc27cfbaf39fb0d0f07bd9e5bc39b58d1f720a9438c7c98a11ee453",
+            "darwin_arm64": "736084de825fdbf35cc96e67661696ebf10525a44aa1d12fd9417c01c36e26ca",
+            "windows_amd64": "fabd216f69d8992e9ac966007ad026b191bb01f86eb4bc21bc0598dba6c53b75",
+            "windows_arm64": "34af907907b506b81c9e8f647dfa90f4d1e60384642c0a3030c6298539050e03"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.6.7 (2026-12-23)\n\n### Bug Fixes\n\n* **task:** send the bare repository name in the registry webhook\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.32.0 (#143)"
+        },
         {
           "version": "0.6.6",
           "releaseDate": "2026-12-22T10:23:24Z",
@@ -25647,6 +26214,33 @@
         "slack"
       ],
       "versions": [
+        {
+          "version": "0.6.7",
+          "releaseDate": "2026-12-23T10:13:24Z",
+          "downloadUrl": "https://github.com/SemRels/hook-slack/releases/download/v0.6.7/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/hook-slack/releases/download/v0.6.7/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/hook-slack/releases/download/v0.6.7/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/hook-slack/releases/download/v0.6.7/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/hook-slack/releases/download/v0.6.7/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/hook-slack/releases/download/v0.6.7/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/hook-slack/releases/download/v0.6.7/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "8381a00a90249d29ef757b0ff829581e12445fee626d9cf7e3ca6e0f11f674a4",
+            "linux_arm64": "61403169a978aebf3742ff2ff0e14867546e3edd08e5c82dc38f5601e5418ac3",
+            "darwin_amd64": "7c873a96ea4b5410a5bed7c77786bb02212cd0167b017291ea5c7b1a2ec60791",
+            "darwin_arm64": "3ee15d6d75795e2bd5f67e7907440b4ab7cf8e3242c6a9f8cc882677bfc7803d",
+            "windows_amd64": "b1edb20ecfe8178904891faffd7834de96c11b203c5625255834d704fee776cf",
+            "windows_arm64": "fae835912462e242e5ef3c3b3aef920d53265a2be0b0d06da5017c0e6a1d65f9"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.6.7 (2026-12-23)\n\n### Bug Fixes\n\n* **task:** send the bare repository name in the registry webhook\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.32.0 (#141)"
+        },
         {
           "version": "0.6.6",
           "releaseDate": "2026-12-22T10:22:00Z",
@@ -26911,6 +27505,33 @@
       ],
       "versions": [
         {
+          "version": "0.5.6",
+          "releaseDate": "2026-12-23T10:25:20Z",
+          "downloadUrl": "https://github.com/SemRels/hook-teams/releases/download/v0.5.6/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/hook-teams/releases/download/v0.5.6/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/hook-teams/releases/download/v0.5.6/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/hook-teams/releases/download/v0.5.6/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/hook-teams/releases/download/v0.5.6/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/hook-teams/releases/download/v0.5.6/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/hook-teams/releases/download/v0.5.6/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "01e833b7fc872485bc8e82e88d664ced25dfb3c42a5e716b3e323abacbe79b18",
+            "linux_arm64": "3c70521b5d56a314d2da2d565a19b0c4256f67347860d3277d705a8b0355bd28",
+            "darwin_amd64": "606a2ed2b1f18c990c0e300cd2b6fd9b3e6d7c4a06af81e906f1e64d48abd08b",
+            "darwin_arm64": "f737919adc25c99626d28b2180c19b38566ec0dc5bfe45da692d8b76e6499f00",
+            "windows_amd64": "55a076a19414f4facbeca231f243aeacaacbc5869699d1dcc41839a09830e36e",
+            "windows_arm64": "19011ecc452d9bc98881dd779084a4e610b2749e3b559f0c55e11c2302ad50ba"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.5.6 (2026-12-23)\n\n### Bug Fixes\n\n* **task:** send the bare repository name in the registry webhook\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.32.0 (#103)"
+        },
+        {
           "version": "0.5.5",
           "releaseDate": "2026-12-22T10:29:12Z",
           "downloadUrl": "https://github.com/SemRels/hook-teams/releases/download/v0.5.5/plugin-linux-amd64",
@@ -28019,6 +28640,33 @@
       ],
       "versions": [
         {
+          "version": "0.1.4",
+          "releaseDate": "2026-12-23T10:11:23Z",
+          "downloadUrl": "https://github.com/SemRels/updater-ai-plugin/releases/download/v0.1.4/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/updater-ai-plugin/releases/download/v0.1.4/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/updater-ai-plugin/releases/download/v0.1.4/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/updater-ai-plugin/releases/download/v0.1.4/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/updater-ai-plugin/releases/download/v0.1.4/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/updater-ai-plugin/releases/download/v0.1.4/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/updater-ai-plugin/releases/download/v0.1.4/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "7a7015bec32102792bd82789c55255f7fe1e7c45b848b0a5e20272e125c3e654",
+            "linux_arm64": "18ca317ee3a9d37d01653143d97da7d8a2c7a36ed49bf3d8b8fa1b67a11bca6f",
+            "darwin_amd64": "749a3e43712c1e345977088b74b31575d63695c4e02d7cc7d4a9bcf51882c2a9",
+            "darwin_arm64": "a2203d184df010c86d19171b16c22c32a0be0a8c1a706ae91f8120a604269a90",
+            "windows_amd64": "72349c390def8530797c2a8d788d096996b45a8b6b64f7bd9535659d001666fe",
+            "windows_arm64": "3dfb67d7491401faf78c58fd9c191a625e32bae7cb54f9ae231cd5cc4d2838b8"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.1.4 (2026-12-23)\n\n### Bug Fixes\n\n* **task:** send the bare repository name in the registry webhook\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.32.0 (#12)"
+        },
+        {
           "version": "0.1.3",
           "releaseDate": "2026-12-22T10:20:25Z",
           "downloadUrl": "https://github.com/SemRels/updater-ai-plugin/releases/download/v0.1.3/plugin-linux-amd64",
@@ -28147,6 +28795,33 @@
         "updater"
       ],
       "versions": [
+        {
+          "version": "0.6.10",
+          "releaseDate": "2026-12-23T10:21:50Z",
+          "downloadUrl": "https://github.com/SemRels/updater-cargo/releases/download/v0.6.10/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/updater-cargo/releases/download/v0.6.10/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/updater-cargo/releases/download/v0.6.10/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/updater-cargo/releases/download/v0.6.10/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/updater-cargo/releases/download/v0.6.10/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/updater-cargo/releases/download/v0.6.10/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/updater-cargo/releases/download/v0.6.10/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "be356baf82cf00af32e85a170211e4511bfa67c2e2ce5a137a4426a4aed7d875",
+            "linux_arm64": "48c8aa5261ce10280c6501d095a5e981f26435d78704f2b90a260891238da70c",
+            "darwin_amd64": "ffb08e7197494c8e41b97ac74a9ddbe645aa1a9d034aa15362328caec683376c",
+            "darwin_arm64": "06f08a420f0dde9c2c6c561a997e94eeb78e890ce9ca3f345df5e3c6572575c4",
+            "windows_amd64": "5fbb0462486f23fbaa93c9dcc128eb2f2923b6eae1ab1e6b9646720aec0b1ac2",
+            "windows_arm64": "789f869c1a6e312f58b9fd625e74eec516c390e56d7eda91563d39950dd6c663"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.6.10 (2026-12-23)\n\n### Bug Fixes\n\n* **task:** send the bare repository name in the registry webhook\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.32.0 (#135)"
+        },
         {
           "version": "0.6.9",
           "releaseDate": "2026-12-22T10:26:23Z",
@@ -29384,6 +30059,33 @@
       ],
       "versions": [
         {
+          "version": "0.4.12",
+          "releaseDate": "2026-12-23T10:22:45Z",
+          "downloadUrl": "https://github.com/SemRels/updater-composer/releases/download/v0.4.12/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/updater-composer/releases/download/v0.4.12/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/updater-composer/releases/download/v0.4.12/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/updater-composer/releases/download/v0.4.12/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/updater-composer/releases/download/v0.4.12/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/updater-composer/releases/download/v0.4.12/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/updater-composer/releases/download/v0.4.12/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "b46c2743747c6c2ae8f2bdbd512d7b53f42f9d7305e99a272087821112caea09",
+            "linux_arm64": "63139519ca5750ec4c2c5a5a1e1e3ec93998a8471ec49e05abf879e17c0b932d",
+            "darwin_amd64": "bef3de75955f5289b81326f67964556a3b52a99af322604b3ee6bfc188331be0",
+            "darwin_arm64": "73cc70e7721f93a0086488978a1b1f576faac9ee72b8f638e1efb9f649e6398a",
+            "windows_amd64": "b09bc69ac4d6b3373d84c567517d9680c53157410679a0be3a7bba43039dbe89",
+            "windows_arm64": "bbd788aa092f5fe53829807216831e190df0b8b88964d74fa64d6d15776f42e5"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.4.12 (2026-12-23)\n\n### Bug Fixes\n\n* **task:** send the bare repository name in the registry webhook\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.32.0 (#107)"
+        },
+        {
           "version": "0.4.11",
           "releaseDate": "2026-12-22T10:27:16Z",
           "downloadUrl": "https://github.com/SemRels/updater-composer/releases/download/v0.4.11/plugin-linux-amd64",
@@ -30322,6 +31024,33 @@
         "updater"
       ],
       "versions": [
+        {
+          "version": "0.6.9",
+          "releaseDate": "2026-12-23T10:16:32Z",
+          "downloadUrl": "https://github.com/SemRels/updater-docker/releases/download/v0.6.9/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/updater-docker/releases/download/v0.6.9/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/updater-docker/releases/download/v0.6.9/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/updater-docker/releases/download/v0.6.9/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/updater-docker/releases/download/v0.6.9/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/updater-docker/releases/download/v0.6.9/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/updater-docker/releases/download/v0.6.9/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "059ebd3c51a5b590e2ea1110379e3cfb5359f4d3e55d8a2918625c90df0ec915",
+            "linux_arm64": "e0d3767394d3eab436bba164055d227bab5aa31a3ac6225176709b1c4d64c87f",
+            "darwin_amd64": "dcdb048f06a2dfe053d2c76a57ca5f217c02ce3783fb76d260e73e6315f31ca6",
+            "darwin_arm64": "f090847a4f72a5521f390544a47971ff762a97de179afd2ee6a0c5052f6448f7",
+            "windows_amd64": "68825de83138662f6104d6c040e19f39a85791b2fb26ec0345c681e86a45f084",
+            "windows_arm64": "b6ebbfe557c2c85d53b863f570d97afd8dac49e07066ccf0b3cb3e5a098d07e4"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.6.9 (2026-12-23)\n\n### Bug Fixes\n\n* **task:** send the bare repository name in the registry webhook\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.32.0 (#133)"
+        },
         {
           "version": "0.6.8",
           "releaseDate": "2026-12-22T10:23:21Z",
@@ -31559,6 +32288,33 @@
       ],
       "versions": [
         {
+          "version": "0.6.9",
+          "releaseDate": "2026-12-23T09:52:57Z",
+          "downloadUrl": "https://github.com/SemRels/updater-go/releases/download/v0.6.9/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/updater-go/releases/download/v0.6.9/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/updater-go/releases/download/v0.6.9/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/updater-go/releases/download/v0.6.9/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/updater-go/releases/download/v0.6.9/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/updater-go/releases/download/v0.6.9/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/updater-go/releases/download/v0.6.9/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "59ca2cb8a4cea8865a621fab3a8f0091bc63daa48ba7712367ca32368944f29c",
+            "linux_arm64": "7d287393e1a6e50f96f342cc266f8b6269bdfa69aaf8b7b4a2e0de6abdc95520",
+            "darwin_amd64": "976b832ffc19a98a8fd0502a2763c927c86ec89d56a995369ed2978b7d8c7c2c",
+            "darwin_arm64": "8532f92a09f3b42c7d243bf806599ecffc954937e6ad357a091b133f98a99675",
+            "windows_amd64": "8f64d6601ef8f9992e04a7aa9e054d8a340b935490d85acb125135315cf2faa1",
+            "windows_arm64": "6240d1d14f4dcdf1cb1f4672b4980c47487f61c62676ba49618c2212e29f56d0"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.6.9 (2026-12-23)\n\n### Bug Fixes\n\n* **task:** send the bare repository name in the registry webhook\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.32.0 (#140)"
+        },
+        {
           "version": "0.6.8",
           "releaseDate": "2026-12-22T10:03:56Z",
           "downloadUrl": "https://github.com/SemRels/updater-go/releases/download/v0.6.8/plugin-linux-amd64",
@@ -32794,6 +33550,33 @@
         "updater"
       ],
       "versions": [
+        {
+          "version": "0.6.10",
+          "releaseDate": "2026-12-23T10:12:26Z",
+          "downloadUrl": "https://github.com/SemRels/updater-gradle/releases/download/v0.6.10/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/updater-gradle/releases/download/v0.6.10/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/updater-gradle/releases/download/v0.6.10/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/updater-gradle/releases/download/v0.6.10/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/updater-gradle/releases/download/v0.6.10/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/updater-gradle/releases/download/v0.6.10/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/updater-gradle/releases/download/v0.6.10/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "d862dbba77abd5eb37be6163d35c60eae3712dbb6444e1607146774259b42ca6",
+            "linux_arm64": "b35b83b81d793dec0efb8d939de6678948bca951df795de6024a4eca187ce729",
+            "darwin_amd64": "a9e0f6b3b847aedc5bf0e4ae244133d219f28ce48e8d879d3219cc9a828728eb",
+            "darwin_arm64": "8fab80009b2b2de54ba49b1b8325cd0ef3290817334a5140509d024c723a1a14",
+            "windows_amd64": "6f365867153484578fa2e0c9e02ac872fc1bc2446fb093dd2aaaf13ef70ab698",
+            "windows_arm64": "48c41a42e839e62bac0590a8ce6bcf7cf230144cc5f2a7ff9670ff29ac797d28"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.6.10 (2026-12-23)\n\n### Bug Fixes\n\n* **task:** send the bare repository name in the registry webhook\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.32.0 (#133)"
+        },
         {
           "version": "0.6.9",
           "releaseDate": "2026-12-22T10:20:48Z",
@@ -34058,6 +34841,33 @@
       ],
       "versions": [
         {
+          "version": "0.7.13",
+          "releaseDate": "2026-12-23T10:12:35Z",
+          "downloadUrl": "https://github.com/SemRels/updater-helm/releases/download/v0.7.13/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/updater-helm/releases/download/v0.7.13/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/updater-helm/releases/download/v0.7.13/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/updater-helm/releases/download/v0.7.13/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/updater-helm/releases/download/v0.7.13/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/updater-helm/releases/download/v0.7.13/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/updater-helm/releases/download/v0.7.13/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "0ba45213f5ba652e563d557766d473cf2715825c5fdc53784f4f12c05afb92b3",
+            "linux_arm64": "01c900171dbe150d43dc0f56622ea6dba6d52c26f52206230012667c5621ea11",
+            "darwin_amd64": "169e0b6dc15064ffe0187737e8324de0043127867dfbbeb698ed213f3328d8cb",
+            "darwin_arm64": "09740917002747882981b9b7b2f7a2b5abe7b0f3b3c9132a7a3779677a0975af",
+            "windows_amd64": "3f5c68e71c484fa1ffd1571e4881fff9fafe7add4e74f6a2ac5bdd93704271ac",
+            "windows_arm64": "25b88dd756a188ed52bb2df26438f728dfadf5728d3bd0bbf9b70a7d3cde5004"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.7.13 (2026-12-23)\n\n### Bug Fixes\n\n* **task:** send the bare repository name in the registry webhook\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.32.0 (#134)"
+        },
+        {
           "version": "0.7.12",
           "releaseDate": "2026-12-22T10:20:58Z",
           "downloadUrl": "https://github.com/SemRels/updater-helm/releases/download/v0.7.12/plugin-linux-amd64",
@@ -35294,6 +36104,33 @@
       ],
       "versions": [
         {
+          "version": "0.6.9",
+          "releaseDate": "2026-12-23T09:55:38Z",
+          "downloadUrl": "https://github.com/SemRels/updater-homebrew/releases/download/v0.6.9/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/updater-homebrew/releases/download/v0.6.9/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/updater-homebrew/releases/download/v0.6.9/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/updater-homebrew/releases/download/v0.6.9/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/updater-homebrew/releases/download/v0.6.9/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/updater-homebrew/releases/download/v0.6.9/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/updater-homebrew/releases/download/v0.6.9/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "4347331a97c97a40a75c7be30a253f29c29835f944b4f0d53567e347a71696a0",
+            "linux_arm64": "b8501a7d0f07b085b01c966ccd74f4c3d8ce300a992df1821a02da3eddbf3648",
+            "darwin_amd64": "63e2cd25128e77efa02d6fa917434f35a8cb816845e8e830428554233da08b6b",
+            "darwin_arm64": "3dec9155e6a704b2d0afc353225316b0e07da16bcc7e701ef947bfa9153c4da2",
+            "windows_amd64": "564e8dbde5c6c36c3a5de115ef499e067abe5ad393ac2974f770def52a208e3c",
+            "windows_arm64": "4f471ef45acd2e4d4d04ad283c840f99a9236d0ab1a2e5df62803a9095353381"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.6.9 (2026-12-23)\n\n### Bug Fixes\n\n* **task:** send the bare repository name in the registry webhook\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.32.0 (#134)"
+        },
+        {
           "version": "0.6.8",
           "releaseDate": "2026-12-22T10:09:05Z",
           "downloadUrl": "https://github.com/SemRels/updater-homebrew/releases/download/v0.6.8/plugin-linux-amd64",
@@ -36502,6 +37339,33 @@
         "updater"
       ],
       "versions": [
+        {
+          "version": "0.6.12",
+          "releaseDate": "2026-12-23T10:24:21Z",
+          "downloadUrl": "https://github.com/SemRels/updater-maven/releases/download/v0.6.12/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/updater-maven/releases/download/v0.6.12/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/updater-maven/releases/download/v0.6.12/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/updater-maven/releases/download/v0.6.12/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/updater-maven/releases/download/v0.6.12/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/updater-maven/releases/download/v0.6.12/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/updater-maven/releases/download/v0.6.12/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "0b56445d55901c50c2d246c1c930076b60fd81c890c2615e42aed3835631bc4c",
+            "linux_arm64": "eb51ea35e676ac1ff7973c59ae93a0f73df5521a7f27310d116a97219da56ba6",
+            "darwin_amd64": "e3bcdb8d7e961ab658c68299906519f5721df0d29f4ee0580115059f92ef56e1",
+            "darwin_arm64": "d303696b5d23dec2514525b20b5f38c56269e08abe8fc05b1f9fafa4dc3c24c8",
+            "windows_amd64": "5be8c1ba467b16c26dad8223729b950fe83957f766ab28c19b8b2887052f1a43",
+            "windows_arm64": "80edd5fd2fa960fec62414ea9d50694d8a18bfb04b1dea5ea0d6fd6f738787b0"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.6.12 (2026-12-23)\n\n### Bug Fixes\n\n* **task:** send the bare repository name in the registry webhook\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.32.0 (#134)"
+        },
         {
           "version": "0.6.11",
           "releaseDate": "2026-12-22T10:28:02Z",
@@ -37768,6 +38632,33 @@
       ],
       "versions": [
         {
+          "version": "0.1.3",
+          "releaseDate": "2026-12-23T09:53:06Z",
+          "downloadUrl": "https://github.com/SemRels/updater-mcp/releases/download/v0.1.3/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/updater-mcp/releases/download/v0.1.3/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/updater-mcp/releases/download/v0.1.3/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/updater-mcp/releases/download/v0.1.3/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/updater-mcp/releases/download/v0.1.3/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/updater-mcp/releases/download/v0.1.3/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/updater-mcp/releases/download/v0.1.3/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "845c514f4cab397a99e32743784f073b16425d195e1b15a2637356d9eb2ee207",
+            "linux_arm64": "3e3024b0128036b78e0078f5acf53c7ea500912dcfd0ad2a1a1da27155d06671",
+            "darwin_amd64": "a86e4fc58743879b68e5cb8fb562cbef85a30e4f09db2fe5be9bb8a22176cc68",
+            "darwin_arm64": "0d1e0d4d1b2a1135682600e631afb60ad5f19118d627e8237c53cf668ebcef30",
+            "windows_amd64": "63447397b5875847dee707e0c8afd6780e880a6d9fcb6bcc74297e82c693d55e",
+            "windows_arm64": "b73ebdfe4cd13b14a536a667ebba62fb631143253d17bdebdd08c5bed37154e2"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.1.3 (2026-12-23)\n\n### Bug Fixes\n\n* **task:** send the bare repository name in the registry webhook\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.32.0 (#13)"
+        },
+        {
           "version": "0.1.2",
           "releaseDate": "2026-12-22T10:03:46Z",
           "downloadUrl": "https://github.com/SemRels/updater-mcp/releases/download/v0.1.2/plugin-linux-amd64",
@@ -37868,6 +38759,33 @@
       ],
       "versions": [
         {
+          "version": "0.1.2",
+          "releaseDate": "2026-12-23T09:52:40Z",
+          "downloadUrl": "https://github.com/SemRels/updater-mix/releases/download/v0.1.2/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/updater-mix/releases/download/v0.1.2/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/updater-mix/releases/download/v0.1.2/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/updater-mix/releases/download/v0.1.2/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/updater-mix/releases/download/v0.1.2/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/updater-mix/releases/download/v0.1.2/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/updater-mix/releases/download/v0.1.2/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "3239821a034d4d5dc47783501e4f2fffb8b7c1be315c132ef0b14778b671b826",
+            "linux_arm64": "7f9458ee3f524f8d01ca94f1b2988a9548e992b41855e8cc37f49624c1c57f94",
+            "darwin_amd64": "d7dadf504a25f9504d945e727055442b137c2725ee5aca1e5c5a24107eb06d48",
+            "darwin_arm64": "94db21f1f39b3b02fa3622352eca3c86b35354162bd35f8f3c5c68bfc2ab58d4",
+            "windows_amd64": "0dee62e9d265e75f25b2d287ad55a19d2b3e34dacc809fd4402e51a29b04c81c",
+            "windows_arm64": "4aebc7cd5d0c1f064fd3e460be17d8523c340bf8f708389bf1c4fe9093dd1d54"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.1.2 (2026-12-23)\n\n### Bug Fixes\n\n* **task:** send the bare repository name in the registry webhook\n* **ci:** build plugin containers with Go 1.27.5\n\n### Other Changes\n\n* **deps:** update debian:13-slim docker digest to faa19aa (#10)\n* **mise:** update dependency github:semrels/semrel to v0.32.0 (#13)"
+        },
+        {
           "version": "0.1.1",
           "releaseDate": "2026-12-18T06:51:01Z",
           "downloadUrl": "https://github.com/SemRels/updater-mix/releases/download/v0.1.1/plugin-linux-amd64",
@@ -37942,6 +38860,33 @@
         "updater"
       ],
       "versions": [
+        {
+          "version": "0.7.13",
+          "releaseDate": "2026-12-23T09:53:35Z",
+          "downloadUrl": "https://github.com/SemRels/updater-npm/releases/download/v0.7.13/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/updater-npm/releases/download/v0.7.13/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/updater-npm/releases/download/v0.7.13/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/updater-npm/releases/download/v0.7.13/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/updater-npm/releases/download/v0.7.13/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/updater-npm/releases/download/v0.7.13/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/updater-npm/releases/download/v0.7.13/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "671291e0ca3509eb8295eb75a4d15c972234fba832a738bfbc364e3f554cf5a6",
+            "linux_arm64": "8bc1ceeba13d6849068219111fb639d4f8b8e182e59a2d22bbfe81473544e656",
+            "darwin_amd64": "26464818e553223fd381ea3433383b2185727a4e375ab52214ded7558811b0b5",
+            "darwin_arm64": "1d44560bafe576e65ce76ae5d4706e7d36663ef995a5478b09ee6d5bc9327825",
+            "windows_amd64": "ed85c67148b96b47f64a65d77dce5698b68224838d80fb42c85cb59349e82f9f",
+            "windows_arm64": "d75237cde38ee51d684aff6468ba96681abccf29ffbd8c95d92a0b70936ecf40"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.7.13 (2026-12-23)\n\n### Bug Fixes\n\n* **task:** send the bare repository name in the registry webhook\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.32.0 (#141)"
+        },
         {
           "version": "0.7.12",
           "releaseDate": "2026-12-22T10:05:12Z",
@@ -39206,6 +40151,33 @@
       ],
       "versions": [
         {
+          "version": "0.6.11",
+          "releaseDate": "2026-12-23T09:59:23Z",
+          "downloadUrl": "https://github.com/SemRels/updater-nuget/releases/download/v0.6.11/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/updater-nuget/releases/download/v0.6.11/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/updater-nuget/releases/download/v0.6.11/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/updater-nuget/releases/download/v0.6.11/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/updater-nuget/releases/download/v0.6.11/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/updater-nuget/releases/download/v0.6.11/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/updater-nuget/releases/download/v0.6.11/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "2fef9aefaf3977ab14435304eef50501a71cae644304cba37be095d299fe92d7",
+            "linux_arm64": "f19e39723b5cb76edc3ad3d7ac0f10a6f3b0cf5661e22e9ce281d6b005ce3250",
+            "darwin_amd64": "f38edba753e426f363dab8eefda429e3c98677efa0246e20a3b90c1e25cf6609",
+            "darwin_arm64": "42cffec30000ddb83985d7861fcf515af6901a200e668523d325081bfcfd4f89",
+            "windows_amd64": "5f407fc7b6878604295150ec7b422e82238fee39b6e376d57d9031d97e709a13",
+            "windows_arm64": "7ef4ab6bfa3db86d185279205d196abfff13b4b9e336e82bdc98779dede3c193"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.6.11 (2026-12-23)\n\n### Bug Fixes\n\n* **task:** send the bare repository name in the registry webhook\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.32.0 (#135)"
+        },
+        {
           "version": "0.6.10",
           "releaseDate": "2026-12-22T10:14:08Z",
           "downloadUrl": "https://github.com/SemRels/updater-nuget/releases/download/v0.6.10/plugin-linux-amd64",
@@ -40443,6 +41415,33 @@
       ],
       "versions": [
         {
+          "version": "0.4.10",
+          "releaseDate": "2026-12-23T09:59:02Z",
+          "downloadUrl": "https://github.com/SemRels/updater-pubspec/releases/download/v0.4.10/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/updater-pubspec/releases/download/v0.4.10/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/updater-pubspec/releases/download/v0.4.10/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/updater-pubspec/releases/download/v0.4.10/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/updater-pubspec/releases/download/v0.4.10/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/updater-pubspec/releases/download/v0.4.10/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/updater-pubspec/releases/download/v0.4.10/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "ad16e272777e595ca2da6c9fa86f755fa9b34660737a28339dd2aff3570600f8",
+            "linux_arm64": "a8dbce77b3e028159615d2fa5d15e6f882e13fdaa3acf5ba90bd5fef99124b0c",
+            "darwin_amd64": "c5a6cc9896deae284f0cb90ea42b28279233f5cc487b7fea580676fc28f4b6c6",
+            "darwin_arm64": "6f509009660d1fbf10cb1be43682dc0380aec956879e860f8781b4b4985da839",
+            "windows_amd64": "cf2a6e904d394c8990ec29b2516030cbca52b0396ffe6a00f0905d0df8a28b8d",
+            "windows_arm64": "a001cedb0c051a1d3b1ce0b027c4a9e740900e4861596ed971b800520ff62a4c"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.4.10 (2026-12-23)\n\n### Bug Fixes\n\n* **task:** send the bare repository name in the registry webhook\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.32.0 (#100)"
+        },
+        {
           "version": "0.4.9",
           "releaseDate": "2026-12-22T10:13:21Z",
           "downloadUrl": "https://github.com/SemRels/updater-pubspec/releases/download/v0.4.9/plugin-linux-amd64",
@@ -41435,6 +42434,33 @@
         "updater"
       ],
       "versions": [
+        {
+          "version": "0.6.10",
+          "releaseDate": "2026-12-23T09:58:48Z",
+          "downloadUrl": "https://github.com/SemRels/updater-python/releases/download/v0.6.10/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/updater-python/releases/download/v0.6.10/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/updater-python/releases/download/v0.6.10/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/updater-python/releases/download/v0.6.10/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/updater-python/releases/download/v0.6.10/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/updater-python/releases/download/v0.6.10/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/updater-python/releases/download/v0.6.10/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "7ffc25b8280e0edc5c4427855d3f647c24071adab4a693052218a7df5c2c0c03",
+            "linux_arm64": "114441cff8f8857b120b0d39cab533808d305fb18abf9b33205adf740ca2facd",
+            "darwin_amd64": "73a5465a2c835780de585e9d5295f46205c5b4a1b374a33df69fb2c96b231e44",
+            "darwin_arm64": "247be18d863638b2b79ef7fc3ecf384dd8f754733a4dc2050fa339219cf3847b",
+            "windows_amd64": "8814e0bd7ea35656c7c0f3e4d5a756eab7dd09c1388f0b9b955c7634c06221a9",
+            "windows_arm64": "9cde4d170c5977ea3fa14828f13cf37c1b6a61342f4f6cfe253e5e67451b1a0f"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.6.10 (2026-12-23)\n\n### Bug Fixes\n\n* **task:** send the bare repository name in the registry webhook\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.32.0 (#143)"
+        },
         {
           "version": "0.6.9",
           "releaseDate": "2026-12-22T10:13:06Z",
@@ -42554,6 +43580,33 @@
       ],
       "versions": [
         {
+          "version": "0.1.2",
+          "releaseDate": "2026-12-23T10:15:21Z",
+          "downloadUrl": "https://github.com/SemRels/updater-ruby/releases/download/v0.1.2/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/updater-ruby/releases/download/v0.1.2/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/updater-ruby/releases/download/v0.1.2/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/updater-ruby/releases/download/v0.1.2/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/updater-ruby/releases/download/v0.1.2/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/updater-ruby/releases/download/v0.1.2/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/updater-ruby/releases/download/v0.1.2/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "d35b5b6d4aaca5bb7ceb9bbda9236c9bd1421a02fb7d5e2cfda491932d75cea3",
+            "linux_arm64": "a6775a0c5c47999b750135bf56e9b1dbb92308c78a983f491716dcb130f9c54b",
+            "darwin_amd64": "8c45598c76023104c41ef8d6aa55a6edb85ece2590f54e639bb08be911ad53e8",
+            "darwin_arm64": "c12beed067c940a2124523f26f9fae0613b321bb8708fa8322084b319f127ebf",
+            "windows_amd64": "01891d4352bcc912d8df836f3bc38d019778858749c06a7141e260079e8bb604",
+            "windows_arm64": "434f69d0a7145c39b578df973a3d13321ff4332f79dc39986a8f526203a54a13"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.1.2 (2026-12-23)\n\n### Bug Fixes\n\n* **task:** send the bare repository name in the registry webhook\n* **ci:** build plugin containers with Go 1.27.5\n\n### Other Changes\n\n* **deps:** update debian:13-slim docker digest to faa19aa (#10)\n* **tools:** update build tools (#9)\n* **mise:** update dependency prek to v0.6.2 (#12)\n* resolve typo for security workflow digest\n* use a valid version ref for security workflow\n* **settings:** require the container scan checks for pull requests\n* **scorecard:** update the codeql-action upload-sarif pin\n* **container:** scan the image with trivy before publishing it\n* **auto-label:** use pull_request instead of pull_request_target\n* **scorecard:** global perms are not allowed for the workflow\n* **release:** drop the Discord repository argument\n* **release:** pass the repository URL to the plugins\n* **readme:** document the installation through the registry\n* **readme:** use the standard layout\n* **github:** drop the AI note from settings.yml\n* **reuse:** align dep5 with the shared template\n* **container:** derive the image title label from the repository name\n* **release:** announce releases on Discord via hook-discord (#5)\n* **release:** run daily and on demand"
+        },
+        {
           "version": "0.1.1",
           "releaseDate": "2026-12-18T06:44:04Z",
           "downloadUrl": "https://github.com/SemRels/updater-ruby/releases/download/v0.1.1/plugin-linux-amd64",
@@ -42628,6 +43681,33 @@
         "updater"
       ],
       "versions": [
+        {
+          "version": "0.6.12",
+          "releaseDate": "2026-12-23T09:53:43Z",
+          "downloadUrl": "https://github.com/SemRels/updater-terraform/releases/download/v0.6.12/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/updater-terraform/releases/download/v0.6.12/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/updater-terraform/releases/download/v0.6.12/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/updater-terraform/releases/download/v0.6.12/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/updater-terraform/releases/download/v0.6.12/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/updater-terraform/releases/download/v0.6.12/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/updater-terraform/releases/download/v0.6.12/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "223442e7a331e4f431c84d3afbec1616977b7066c7f3a9b4c7856ac48a3e0e9a",
+            "linux_arm64": "191c3826d39826d691ba937680f61c165307992d144964a208dd5a82fc5e0f81",
+            "darwin_amd64": "29b51a1b7b2fb83755fb1de5cff61eb5a2937902177079ef0c0e7916e03300a9",
+            "darwin_arm64": "5d6045f9969e1f1f06439382bcfb717bca3f5a096eec8ab0951055889a8f62a6",
+            "windows_amd64": "0a4bbe621e475ffe560deb0772b75bf59751a3678ac93d6cead4e9c9e0b87d0d",
+            "windows_arm64": "084b365f4b302b4fc7751871f2bb4bf64d8af3031ea327bbb795dd6b823accba"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.6.12 (2026-12-23)\n\n### Bug Fixes\n\n* **task:** send the bare repository name in the registry webhook\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.32.0 (#132)"
+        },
         {
           "version": "0.6.11",
           "releaseDate": "2026-12-22T10:06:40Z",
@@ -43811,6 +44891,33 @@
       ],
       "versions": [
         {
+          "version": "0.3.19",
+          "releaseDate": "2026-12-23T09:56:00Z",
+          "downloadUrl": "https://github.com/SemRels/updater-zig/releases/download/v0.3.19/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/updater-zig/releases/download/v0.3.19/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/updater-zig/releases/download/v0.3.19/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/updater-zig/releases/download/v0.3.19/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/updater-zig/releases/download/v0.3.19/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/updater-zig/releases/download/v0.3.19/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/updater-zig/releases/download/v0.3.19/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "0208a7174981f6b5081a1bde566c23d73d0b25d37264d3aaa54483792ea5114d",
+            "linux_arm64": "69eb9b4244f68a789d1225c7d834726be20677b621f1e61939c808a6612085f2",
+            "darwin_amd64": "6ddc9b31a17220d022521d31bb841985631f0aab0526b6112986512959dd2436",
+            "darwin_arm64": "d8b519f87dd3e23437c3bb84782dd5450f60884f621aad91160b8ae2f1b57734",
+            "windows_amd64": "21faa9c62dd29a71a971705dc3a100ee91ca496e57d69a5c9187e501756244c5",
+            "windows_arm64": "64c6306c62edb2dde1f5f22f6240f5e472ce1252a6f8d9a18c8cd8428926f96f"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.3.19 (2026-12-23)\n\n### Bug Fixes\n\n* **task:** send the bare repository name in the registry webhook\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.32.0 (#96)"
+        },
+        {
           "version": "0.3.18",
           "releaseDate": "2026-12-22T10:08:32Z",
           "downloadUrl": "https://github.com/SemRels/updater-zig/releases/download/v0.3.18/plugin-linux-amd64",
@@ -44966,6 +46073,33 @@
       ],
       "versions": [
         {
+          "version": "0.5.9",
+          "releaseDate": "2026-12-23T10:08:31Z",
+          "downloadUrl": "https://github.com/SemRels/packager-nfpm/releases/download/v0.5.9/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/packager-nfpm/releases/download/v0.5.9/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/packager-nfpm/releases/download/v0.5.9/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/packager-nfpm/releases/download/v0.5.9/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/packager-nfpm/releases/download/v0.5.9/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/packager-nfpm/releases/download/v0.5.9/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/packager-nfpm/releases/download/v0.5.9/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "be908b6381886f97e9f2fd06d2c50a92717812d29aec262d7960827032680cdc",
+            "linux_arm64": "6a125f14ab955262dfee4b2f0c67c67e9f320d0bfc3cc67832708b47fa132ffd",
+            "darwin_amd64": "91e83c15c7434b21822ed84fcad39ffa371552259eb76385b271dbcb30cf4b97",
+            "darwin_arm64": "3441b1f1df3b0c740f076e06ee79975ac8a91b115a7913ae6d06039b503202ba",
+            "windows_amd64": "24c06cae4938de614f0d0b07f7d30c28fc4ec0fd49c3f8939ef7d68cc2f5268c",
+            "windows_arm64": "ad22d88f8f05cda984ea218865edef6b488785e2d554b332790db313e6beaff8"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.5.9 (2026-12-23)\n\n### Bug Fixes\n\n* **task:** send the bare repository name in the registry webhook\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.32.0 (#93)"
+        },
+        {
           "version": "0.5.8",
           "releaseDate": "2026-12-22T10:18:55Z",
           "downloadUrl": "https://github.com/SemRels/packager-nfpm/releases/download/v0.5.8/plugin-linux-amd64",
@@ -45797,6 +46931,33 @@
         "rust"
       ],
       "versions": [
+        {
+          "version": "0.4.7",
+          "releaseDate": "2026-12-23T09:58:18Z",
+          "downloadUrl": "https://github.com/SemRels/publisher-crates/releases/download/v0.4.7/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/publisher-crates/releases/download/v0.4.7/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/publisher-crates/releases/download/v0.4.7/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/publisher-crates/releases/download/v0.4.7/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/publisher-crates/releases/download/v0.4.7/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/publisher-crates/releases/download/v0.4.7/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/publisher-crates/releases/download/v0.4.7/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "1eb5d9d385b201dbec4dba877ab6cc0c2d2179f98abac4fadc214ba046c27486",
+            "linux_arm64": "1f43c56e6251c4343d885c23cbdd63493ea1883dabb233205678a62b59dd8a63",
+            "darwin_amd64": "19147934a4302400c0c28ac27b2ae68ed77027632e1ee75eaca3fec76325e6c7",
+            "darwin_arm64": "c6d18408829eb4c16d8d6abfaab21ed7461e6dd0b16961ecb1394c8178c53a54",
+            "windows_amd64": "05038791d749467e3ab70919f566fdaa30c8b59817bb22f9fa23148f6e543334",
+            "windows_arm64": "6bfc284de8afb2cd4111ce47fbb38829416b3b8d495100e424bbc5050a84226c"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.4.7 (2026-12-23)\n\n### Bug Fixes\n\n* **task:** send the bare repository name in the registry webhook\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.32.0 (#93)"
+        },
         {
           "version": "0.4.6",
           "releaseDate": "2026-12-22T10:12:35Z",
@@ -46790,6 +47951,33 @@
       ],
       "versions": [
         {
+          "version": "0.3.7",
+          "releaseDate": "2026-12-23T09:53:14Z",
+          "downloadUrl": "https://github.com/SemRels/publisher-docker/releases/download/v0.3.7/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/publisher-docker/releases/download/v0.3.7/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/publisher-docker/releases/download/v0.3.7/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/publisher-docker/releases/download/v0.3.7/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/publisher-docker/releases/download/v0.3.7/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/publisher-docker/releases/download/v0.3.7/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/publisher-docker/releases/download/v0.3.7/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "845ca6fb69a911dd744db51d1e689c4c57d138a0e1b14f72c022be25f4b890e9",
+            "linux_arm64": "bd1b1dbc37b075c0f24ed01e986a195f84ede314446af83e53ec49bdea32bada",
+            "darwin_amd64": "9e4d56cca60738ccabbea1cb5bf33b54ff9c701d5597f3c86b569c5dade5023d",
+            "darwin_arm64": "a9eff7132b28b7390ea9ecc30a796ac89086b970c2a420b5a1d720eeb285e6e5",
+            "windows_amd64": "eda51b86f36ce7049ba32f36764c77ef3d1e2312c384b0c5ada8b7f296b659be",
+            "windows_arm64": "3b594322bd615013d72525d10f8ac95b1378aaef1fb91a1d866e9496668e74cb"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.3.7 (2026-12-23)\n\n### Bug Fixes\n\n* **task:** send the bare repository name in the registry webhook\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.32.0 (#101)"
+        },
+        {
           "version": "0.3.6",
           "releaseDate": "2026-12-22T10:05:09Z",
           "downloadUrl": "https://github.com/SemRels/publisher-docker/releases/download/v0.3.6/plugin-linux-amd64",
@@ -47619,6 +48807,33 @@
         "artifacts"
       ],
       "versions": [
+        {
+          "version": "0.5.9",
+          "releaseDate": "2026-12-23T10:23:52Z",
+          "downloadUrl": "https://github.com/SemRels/publisher-generic-http/releases/download/v0.5.9/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/publisher-generic-http/releases/download/v0.5.9/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/publisher-generic-http/releases/download/v0.5.9/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/publisher-generic-http/releases/download/v0.5.9/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/publisher-generic-http/releases/download/v0.5.9/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/publisher-generic-http/releases/download/v0.5.9/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/publisher-generic-http/releases/download/v0.5.9/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "273054902fe920b86e182d8843c213d707a03135d65439b8196c998b600ec104",
+            "linux_arm64": "49188c816449bed1c8a7a1d75a46a2c3e86040c80675b694f5c241c3933f8626",
+            "darwin_amd64": "c8bf746d7cacdb28ae9f38b2903555eb3fddd9d68e72371b85768aa9276954d6",
+            "darwin_arm64": "bef68e5cedbde8d16943074115685797de8cde765ff2281e99798ae71011033e",
+            "windows_amd64": "e7e6ebfbd93c5fb0b7959f6626956d48223fc325d0f423c7e256a002e04f749c",
+            "windows_arm64": "488edfcf348d0f93df2a9237885b1d33a170cdb140e15a3aae3ec6c6072ead54"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.5.9 (2026-12-23)\n\n### Bug Fixes\n\n* **task:** send the bare repository name in the registry webhook\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.32.0 (#97)"
+        },
         {
           "version": "0.5.8",
           "releaseDate": "2026-12-22T10:27:43Z",
@@ -48610,6 +49825,33 @@
       ],
       "versions": [
         {
+          "version": "0.1.2",
+          "releaseDate": "2026-12-23T10:12:37Z",
+          "downloadUrl": "https://github.com/SemRels/publisher-gradle-plugin/releases/download/v0.1.2/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/publisher-gradle-plugin/releases/download/v0.1.2/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/publisher-gradle-plugin/releases/download/v0.1.2/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/publisher-gradle-plugin/releases/download/v0.1.2/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/publisher-gradle-plugin/releases/download/v0.1.2/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/publisher-gradle-plugin/releases/download/v0.1.2/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/publisher-gradle-plugin/releases/download/v0.1.2/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "e2c7bafc18fb3dbef44eb9e5eecf36dcace962e97d195c019a126b753b16c437",
+            "linux_arm64": "77eeaeb6cae652061b2b0db28e96853999d760b8e096c08c952a807b4ac5aa55",
+            "darwin_amd64": "5c8f4571707a52c3b603aa54ff10e583eb6296f6898700f97faf20c8c67525a1",
+            "darwin_arm64": "2eacab67fd03edb89d80c54745bb474d1820eb674d94010ee2ba594905d3d2e5",
+            "windows_amd64": "3aeefec345c294628b0a2ab202c9c500748d7bc9a401f8063dbd9156b6db3e95",
+            "windows_arm64": "36d8262c348ba2de715fe61dc5523b36e9c54b91f441ee1ef31985a41a10c450"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.1.2 (2026-12-23)\n\n### Bug Fixes\n\n* **task:** send the bare repository name in the registry webhook\n\n### Other Changes\n\n* **mise:** update module go:github.com/golangci/golangci-lint/v2/cmd/golangci-lint to v2.16.0 (#14)\n* **tools:** update build tools (#8)\n* **mise:** update dependency cosign to v3.1.7 (#10)\n* resolve typo for security workflow digest\n* **mise:** update dependency go to v1.27.5\n* **settings:** require the container scan checks for pull requests\n* **scorecard:** update the codeql-action upload-sarif pin\n* **container:** scan the image with trivy before publishing it\n* **auto-label:** use pull_request instead of pull_request_target\n* **scorecard:** global perms are not allowed for the workflow\n* use a valid version ref for security workflow\n* align publisher-gradle-plugin with the shared plugin structure (#6)\n* **release:** announce releases on Discord via hook-discord (#5)\n* **release:** run daily and on demand"
+        },
+        {
           "version": "0.1.1",
           "releaseDate": "2026-12-18T07:30:56Z",
           "downloadUrl": "https://github.com/SemRels/publisher-gradle-plugin/releases/download/v0.1.1/plugin-linux-amd64",
@@ -48683,6 +49925,33 @@
       ],
       "versions": [
         {
+          "version": "0.1.2",
+          "releaseDate": "2026-12-23T10:22:43Z",
+          "downloadUrl": "https://github.com/SemRels/publisher-hex/releases/download/v0.1.2/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/publisher-hex/releases/download/v0.1.2/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/publisher-hex/releases/download/v0.1.2/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/publisher-hex/releases/download/v0.1.2/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/publisher-hex/releases/download/v0.1.2/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/publisher-hex/releases/download/v0.1.2/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/publisher-hex/releases/download/v0.1.2/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "58a3f976a08882b5f2f5762d7d7565fca61f0f4ea7388d2acc0d2fe1dd3f8d12",
+            "linux_arm64": "c8dfd080a82088f9f3a87c6fbe5f665cedc226dc170cdda01989119e699ea9e8",
+            "darwin_amd64": "7a54308fed3d53d3d86878a4875e33bdc24669387774b5fa539fd147057f87cd",
+            "darwin_arm64": "2527b93599c85e4e4d391b1916343fb6c30140dcc67c639f642c1d448141d002",
+            "windows_amd64": "3312c92c901a3f10c6f426e14b23794f6d997d0cb3c833393e3dd017906df52c",
+            "windows_arm64": "697eaa33a9b445050fd443e317a85fb94aab9852aa9dacea36709a9080d11644"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.1.2 (2026-12-23)\n\n### Bug Fixes\n\n* **task:** send the bare repository name in the registry webhook\n\n### Other Changes\n\n* **mise:** update dependency cosign to v3.1.7 (#10)\n* **mise:** update dependency github:semrels/semrel to v0.32.0 (#13)\n* **mise:** update dependency go to v1.27.5"
+        },
+        {
           "version": "0.1.1",
           "releaseDate": "2026-12-18T07:30:30Z",
           "downloadUrl": "https://github.com/SemRels/publisher-hex/releases/download/v0.1.1/plugin-linux-amd64",
@@ -48755,6 +50024,33 @@
       ],
       "versions": [
         {
+          "version": "0.1.2",
+          "releaseDate": "2026-12-23T09:54:08Z",
+          "downloadUrl": "https://github.com/SemRels/publisher-maven/releases/download/v0.1.2/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/publisher-maven/releases/download/v0.1.2/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/publisher-maven/releases/download/v0.1.2/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/publisher-maven/releases/download/v0.1.2/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/publisher-maven/releases/download/v0.1.2/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/publisher-maven/releases/download/v0.1.2/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/publisher-maven/releases/download/v0.1.2/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "9cf65ed8622bc0801859254cfd71b74ca2688919e739fb5f8cd8cc085fe2a212",
+            "linux_arm64": "cccae1ed70c68e4e0c5ead170da201098bf72f68b8e555b9cba4ce2b941e8b24",
+            "darwin_amd64": "c1fd528ed22e4d9e3c314fe69a8f9e3fa4dc030f478c5cf079b13be2e8fc5e62",
+            "darwin_arm64": "fa4a2763c0ddfa409199287fef82542645596413ee9da2f3889d5aa0185ec7f4",
+            "windows_amd64": "5e0e400802e01407c77617c55eac41546d1f7f445201c8634c3651ccaa12a5ae",
+            "windows_arm64": "452f9075ba6e63d64fdff9def00181df0d671f01c28a715d7e4cafca5b1a0cfa"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.1.2 (2026-12-23)\n\n### Bug Fixes\n\n* **task:** send the bare repository name in the registry webhook\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.32.0 (#13)\n* **mise:** update module go:github.com/golangci/golangci-lint/v2/cmd/golangci-lint to v2.16.0 (#14)\n* **mise:** update dependency go to v1.27.5"
+        },
+        {
           "version": "0.1.1",
           "releaseDate": "2026-12-18T07:30:22Z",
           "downloadUrl": "https://github.com/SemRels/publisher-maven/releases/download/v0.1.1/plugin-linux-amd64",
@@ -48826,6 +50122,33 @@
         "publisher"
       ],
       "versions": [
+        {
+          "version": "0.4.7",
+          "releaseDate": "2026-12-23T09:56:50Z",
+          "downloadUrl": "https://github.com/SemRels/publisher-npm/releases/download/v0.4.7/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/publisher-npm/releases/download/v0.4.7/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/publisher-npm/releases/download/v0.4.7/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/publisher-npm/releases/download/v0.4.7/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/publisher-npm/releases/download/v0.4.7/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/publisher-npm/releases/download/v0.4.7/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/publisher-npm/releases/download/v0.4.7/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "999caa68ca7862dcced3004005ca6ad6af6961e2ddf836d262b988e8c495ff6a",
+            "linux_arm64": "5e820bfe7dbbb25704334a4f88c09a8fa3e3b08c727f5de7792073175b3805a2",
+            "darwin_amd64": "9a4d40075eb275db9d02a08a6100c67415749da42d99a39d65b0b2e3ab88b563",
+            "darwin_arm64": "8d63f851df5b0d40bcc0e401c10e7a91d86a1edcdd2ad52b4697f37b3ee28355",
+            "windows_amd64": "dbfb22229fe2f8fa322d2d86fe640e55891b7078d9e7093a443d64d4d743351c",
+            "windows_arm64": "2664889143acd5518a7b9d88ad9ad5d59b19e96298d6503616f58828da121432"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.4.7 (2026-12-23)\n\n### Bug Fixes\n\n* **task:** send the bare repository name in the registry webhook\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.32.0 (#93)"
+        },
         {
           "version": "0.4.6",
           "releaseDate": "2026-12-22T10:10:48Z",
@@ -49817,6 +51140,33 @@
       ],
       "versions": [
         {
+          "version": "0.1.2",
+          "releaseDate": "2026-12-23T09:56:47Z",
+          "downloadUrl": "https://github.com/SemRels/publisher-nuget/releases/download/v0.1.2/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/publisher-nuget/releases/download/v0.1.2/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/publisher-nuget/releases/download/v0.1.2/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/publisher-nuget/releases/download/v0.1.2/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/publisher-nuget/releases/download/v0.1.2/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/publisher-nuget/releases/download/v0.1.2/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/publisher-nuget/releases/download/v0.1.2/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "27552d641a89a4549c5ce7a149dc087e28b6f85fec2e92e3beda8ab72179b408",
+            "linux_arm64": "9fdbbebea9186d4200bcd6b3b8d3dbbe0979b12f3e53d3f1411136a5a65de63f",
+            "darwin_amd64": "acd49f8d4ddc77e022f834bce555cbc29b0db5ac5251d903ff2a6211fb94d410",
+            "darwin_arm64": "790e70cdefa676916c75c9273db4f1613d222e58f061ebf9b4d9f3c1db9c3bd0",
+            "windows_amd64": "945920eb73e2701704da659fc5a8138dce4bc868a3dfd68eb1fab70145a97cbb",
+            "windows_arm64": "7d2bb47d9835cf6cbc7d36224389070735b44dab452e5ea587e3a01a3c2a59d1"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.1.2 (2026-12-23)\n\n### Bug Fixes\n\n* **task:** send the bare repository name in the registry webhook\n* **ci:** build plugin containers with Go 1.27.5\n\n### Other Changes\n\n* **deps:** update debian:13-slim docker digest to faa19aa (#10)\n* **mise:** update dependency github:semrels/semrel to v0.32.0 (#13)"
+        },
+        {
           "version": "0.1.1",
           "releaseDate": "2026-12-18T06:36:01Z",
           "downloadUrl": "https://github.com/SemRels/publisher-nuget/releases/download/v0.1.1/plugin-linux-amd64",
@@ -49891,6 +51241,33 @@
         "registry"
       ],
       "versions": [
+        {
+          "version": "0.5.9",
+          "releaseDate": "2026-12-23T10:12:15Z",
+          "downloadUrl": "https://github.com/SemRels/publisher-oci/releases/download/v0.5.9/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/publisher-oci/releases/download/v0.5.9/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/publisher-oci/releases/download/v0.5.9/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/publisher-oci/releases/download/v0.5.9/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/publisher-oci/releases/download/v0.5.9/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/publisher-oci/releases/download/v0.5.9/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/publisher-oci/releases/download/v0.5.9/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "f56f24f4bc7880ddcaf879e52eb0ab89d6149439543ebc39f79561395f69db39",
+            "linux_arm64": "419eb5a1606449e516ae8dc7256e781d262dc5af403081fb99e74b88139f0da8",
+            "darwin_amd64": "a6f52cbb812f6245e11840bb1b6ee640d1415c7e7ca75817f1d9d6387f58cb9c",
+            "darwin_arm64": "1a483f311d1a24147ae31015045969dc83eb847b112e9e4aa509cacf2b64910e",
+            "windows_amd64": "1c6b13b907e5ff33433eb901d31bc2fd1338c24900db24cacd9c2dee6faf95cc",
+            "windows_arm64": "5a38cb559ca808a833fe831e468da5f3cb2feb62b160e6a61d2fc34909c4c66a"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.5.9 (2026-12-23)\n\n### Bug Fixes\n\n* **task:** send the bare repository name in the registry webhook\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.32.0 (#98)"
+        },
         {
           "version": "0.5.8",
           "releaseDate": "2026-12-22T10:20:42Z",
@@ -50883,6 +52260,33 @@
       ],
       "versions": [
         {
+          "version": "0.1.2",
+          "releaseDate": "2026-12-23T10:08:21Z",
+          "downloadUrl": "https://github.com/SemRels/publisher-pubdev/releases/download/v0.1.2/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/publisher-pubdev/releases/download/v0.1.2/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/publisher-pubdev/releases/download/v0.1.2/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/publisher-pubdev/releases/download/v0.1.2/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/publisher-pubdev/releases/download/v0.1.2/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/publisher-pubdev/releases/download/v0.1.2/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/publisher-pubdev/releases/download/v0.1.2/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "3dfd68fb69f9d31e8d32ba0c9eefdd73bb705dc2172a574912cc118e0f61249e",
+            "linux_arm64": "16dc1ad39b202f3a616efef541a8c4b355cd7d0cd1d41049e5c2c268096fd76f",
+            "darwin_amd64": "b10e9ff0a458bdec0ed90a8ef3f1aa11b416216fab7ce656bfa14d9812796d96",
+            "darwin_arm64": "9de64181af4948c951ecd5bd2407dddab33e5f341d9461d66c53d91a28b0cb4c",
+            "windows_amd64": "0b26b511851363fe41a6e00398df3c4b5d1f81d0b85094f5679946b77e880be4",
+            "windows_arm64": "1466518157268dc79d376d93066a8554218a2adf89a4bdcff9386639f5d7f9a9"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.1.2 (2026-12-23)\n\n### Bug Fixes\n\n* **task:** send the bare repository name in the registry webhook\n\n### Other Changes\n\n* **tools:** update build tools (#8)\n* **mise:** update dependency cosign to v3.1.7 (#10)\n* **mise:** update dependency prek to v0.6.2 (#12)\n* resolve typo for security workflow digest\n* **mise:** update dependency go to v1.27.5\n* **settings:** require the container scan checks for pull requests\n* **scorecard:** update the codeql-action upload-sarif pin\n* **container:** scan the image with trivy before publishing it\n* **auto-label:** use pull_request instead of pull_request_target\n* **scorecard:** global perms are not allowed for the workflow\n* use a valid version ref for security workflow\n* align publisher-pubdev with the shared plugin structure (#6)\n* **release:** announce releases on Discord via hook-discord (#5)\n* **release:** run daily and on demand"
+        },
+        {
           "version": "0.1.1",
           "releaseDate": "2026-12-18T07:30:19Z",
           "downloadUrl": "https://github.com/SemRels/publisher-pubdev/releases/download/v0.1.1/plugin-linux-amd64",
@@ -50957,6 +52361,33 @@
         "python"
       ],
       "versions": [
+        {
+          "version": "0.4.19",
+          "releaseDate": "2026-12-23T09:53:15Z",
+          "downloadUrl": "https://github.com/SemRels/publisher-pypi/releases/download/v0.4.19/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/publisher-pypi/releases/download/v0.4.19/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/publisher-pypi/releases/download/v0.4.19/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/publisher-pypi/releases/download/v0.4.19/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/publisher-pypi/releases/download/v0.4.19/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/publisher-pypi/releases/download/v0.4.19/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/publisher-pypi/releases/download/v0.4.19/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "0f0abe6f20cb1f364471398d92d582a1feb13e074590d329a3857e95cf7470e2",
+            "linux_arm64": "478a4d43b8c8c6accab0a151b4055272304f67a855661b8f3193590174f35ba2",
+            "darwin_amd64": "a7aa34fa982122b04209a20ddad0a8d4d5405aabc659eb634cf9c6a2f40afaff",
+            "darwin_arm64": "3594d12c1cf3e2084fb2fa441047e8f81c3f51173b90506c748053779b5fedd7",
+            "windows_amd64": "18549bfd73f43ed0235be4743cda5dc85f1461df5fffc422c1a9cbe61f76b06b",
+            "windows_arm64": "410f199ef751322cd1ddf224aef444246d7a351e961c94d0630d39043c41d05d"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.4.19 (2026-12-23)\n\n### Bug Fixes\n\n* **task:** send the bare repository name in the registry webhook\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.32.0 (#107)"
+        },
         {
           "version": "0.4.18",
           "releaseDate": "2026-12-22T10:05:21Z",
@@ -51949,6 +53380,33 @@
       ],
       "versions": [
         {
+          "version": "0.1.2",
+          "releaseDate": "2026-12-23T09:57:42Z",
+          "downloadUrl": "https://github.com/SemRels/publisher-rubygems/releases/download/v0.1.2/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/publisher-rubygems/releases/download/v0.1.2/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/publisher-rubygems/releases/download/v0.1.2/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/publisher-rubygems/releases/download/v0.1.2/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/publisher-rubygems/releases/download/v0.1.2/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/publisher-rubygems/releases/download/v0.1.2/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/publisher-rubygems/releases/download/v0.1.2/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "28fff54005695fc2bcf998bf120521e5f3f05db6abb5dc9091140435f540bcb7",
+            "linux_arm64": "111d41426dc7055e4a24cc2a9645e3820b4597ed5a6651570c8a1ef662a8e2b4",
+            "darwin_amd64": "d68a6d660c5ef5ec878aeddfb7cd04e30e28ac14c721e8ad070f219869a294ef",
+            "darwin_arm64": "e9e0bc000b20ca276b35224606ee5fdb22222ab44a3665cc89dcba11ea2a46b7",
+            "windows_amd64": "31878686fc4db41e875da1e0835bbbe0b3fe257a57e736f82fb246db103ee16b",
+            "windows_arm64": "8332887fdafc29f65bdfffb7d73537de49f32fe3edcf7071c8b3a41e69bc80f0"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.1.2 (2026-12-23)\n\n### Bug Fixes\n\n* **task:** send the bare repository name in the registry webhook\n\n### Other Changes\n\n* **tools:** update build tools (#8)\n* **mise:** update dependency prek to v0.6.2 (#12)\n* **mise:** update dependency cosign to v3.1.7 (#10)\n* resolve typo for security workflow digest\n* **mise:** update dependency go to v1.27.5\n* **settings:** require the container scan checks for pull requests\n* **scorecard:** update the codeql-action upload-sarif pin\n* **container:** scan the image with trivy before publishing it\n* **auto-label:** use pull_request instead of pull_request_target\n* **scorecard:** global perms are not allowed for the workflow\n* use a valid version ref for security workflow\n* align publisher-rubygems with the shared plugin structure (#6)\n* **release:** announce releases on Discord via hook-discord (#5)\n* **release:** run daily and on demand"
+        },
+        {
           "version": "0.1.1",
           "releaseDate": "2026-12-18T07:30:20Z",
           "downloadUrl": "https://github.com/SemRels/publisher-rubygems/releases/download/v0.1.1/plugin-linux-amd64",
@@ -52020,6 +53478,33 @@
         "vscode"
       ],
       "versions": [
+        {
+          "version": "0.1.2",
+          "releaseDate": "2026-12-23T10:25:22Z",
+          "downloadUrl": "https://github.com/SemRels/publisher-vscode/releases/download/v0.1.2/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/publisher-vscode/releases/download/v0.1.2/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/publisher-vscode/releases/download/v0.1.2/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/publisher-vscode/releases/download/v0.1.2/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/publisher-vscode/releases/download/v0.1.2/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/publisher-vscode/releases/download/v0.1.2/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/publisher-vscode/releases/download/v0.1.2/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "618ab25291369aa7a96aee1033c1443406e8f5166ff571aa858e3afb90173756",
+            "linux_arm64": "37f6be5b095c609ad918c0959c97a197a57415e0dbb22e8b3a493dbd4cd256cf",
+            "darwin_amd64": "9c44c38cbcba40fdeb8d1967e6806b721b8d3b0e34cafc8e686c63f2fc27cf21",
+            "darwin_arm64": "67a8f8880eac10d824985d5a4bfd631e483dc055aaeb7a9450b4fdb12a650319",
+            "windows_amd64": "d02c2525e4f29b783eeec9293130692cf49a7f639798ba1309c74b33ca012f48",
+            "windows_arm64": "cb36f12a2348c68e97f1f19eceedeb41565ae93d2a16ac1c85bc156de6f3ad00"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.1.2 (2026-12-23)\n\n### Bug Fixes\n\n* **task:** send the bare repository name in the registry webhook\n\n### Other Changes\n\n* **mise:** update dependency cosign to v3.1.7 (#10)\n* **mise:** update dependency github:semrels/semrel to v0.32.0 (#12)"
+        },
         {
           "version": "0.1.1",
           "releaseDate": "2026-12-18T07:30:16Z",
