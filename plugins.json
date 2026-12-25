@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-24T10:21:18.178Z",
+  "generatedAt": "2026-12-25T10:23:03.189Z",
   "plugins": [
     {
       "namespace": "@semrel",
@@ -43580,6 +43580,33 @@
       ],
       "versions": [
         {
+          "version": "0.1.3",
+          "releaseDate": "2026-12-24T10:32:34Z",
+          "downloadUrl": "https://github.com/SemRels/updater-ruby/releases/download/v0.1.3/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/updater-ruby/releases/download/v0.1.3/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/updater-ruby/releases/download/v0.1.3/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/updater-ruby/releases/download/v0.1.3/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/updater-ruby/releases/download/v0.1.3/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/updater-ruby/releases/download/v0.1.3/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/updater-ruby/releases/download/v0.1.3/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "133da4142a150f0f5ead683a07ec9f32529ce3f3218632fac5030a6682e92fe5",
+            "linux_arm64": "96ee78c9d3efa1c05b5f7307520a328f50cdcda38c2340823c5b80b910fa81d9",
+            "darwin_amd64": "719be8aa0fb3e16a3f749490bbcfd9a2deed9a11d44a39659ccd63c0f5af9544",
+            "darwin_arm64": "a489c2dfc1b411fbb989fcd711292bd6e88d86e454d578f4f58da0936586abd6",
+            "windows_amd64": "9e7ef750d7d42375220aff96d723fbecf538c89548b13865277a91b02b679ea4",
+            "windows_arm64": "ee45f917412744d02a935c8c983b10abef5cb2dc6c15eca807d0b643a462be69"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.1.3 (2026-12-24)\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.32.1 (#19)\n* **mise:** update dependency cosign to v3.1.7 (#11)\n* **mise:** update dependency github:semrels/semrel to v0.32.0 (#13)\n* **mise:** update module go:github.com/golangci/golangci-lint/v2/cmd/golangci-lint to v2.16.0 (#14)"
+        },
+        {
           "version": "0.1.2",
           "releaseDate": "2026-12-23T10:15:21Z",
           "downloadUrl": "https://github.com/SemRels/updater-ruby/releases/download/v0.1.2/plugin-linux-amd64",
@@ -49825,6 +49852,33 @@
       ],
       "versions": [
         {
+          "version": "0.1.3",
+          "releaseDate": "2026-12-24T10:28:56Z",
+          "downloadUrl": "https://github.com/SemRels/publisher-gradle-plugin/releases/download/v0.1.3/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/publisher-gradle-plugin/releases/download/v0.1.3/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/publisher-gradle-plugin/releases/download/v0.1.3/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/publisher-gradle-plugin/releases/download/v0.1.3/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/publisher-gradle-plugin/releases/download/v0.1.3/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/publisher-gradle-plugin/releases/download/v0.1.3/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/publisher-gradle-plugin/releases/download/v0.1.3/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "d267d12969563c6b61aae9b48abd50c8c38a9ff0e87a1febb77d0cd97404ad7a",
+            "linux_arm64": "67d6305c04e9fe9c1bb9dba493a7b1e65a49830c09dd97e97510a06af7addc11",
+            "darwin_amd64": "fa89c7ca40ee3c15dfa1dbfcb0e4d82f0f78602e4982bc4701ffd0826a3ba1a1",
+            "darwin_arm64": "c8af8b727242d9dd992491bdd131c72c02b6a956845e98aefbe8f337eca81cd2",
+            "windows_amd64": "b72b5122f0a0c4b1900818bfe1dd58c480212d7f2992450c534a0973267f6df3",
+            "windows_arm64": "3e853a1ca02083367446cc2e1d33b9a8ee6d0000ee44ec90cb2c070c542d8208"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.1.3 (2026-12-24)\n\n### Other Changes\n\n* **patch:** update ghcr.io/jdx/mise docker tag to v2026.12.16 (#20)\n* **mise:** update dependency github:semrels/semrel to v0.32.0 (#13)\n* **mise:** update dependency prek to v0.6.2 (#12)"
+        },
+        {
           "version": "0.1.2",
           "releaseDate": "2026-12-23T10:12:37Z",
           "downloadUrl": "https://github.com/SemRels/publisher-gradle-plugin/releases/download/v0.1.2/plugin-linux-amd64",
@@ -52260,6 +52314,33 @@
       ],
       "versions": [
         {
+          "version": "0.1.3",
+          "releaseDate": "2026-12-24T10:27:36Z",
+          "downloadUrl": "https://github.com/SemRels/publisher-pubdev/releases/download/v0.1.3/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/publisher-pubdev/releases/download/v0.1.3/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/publisher-pubdev/releases/download/v0.1.3/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/publisher-pubdev/releases/download/v0.1.3/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/publisher-pubdev/releases/download/v0.1.3/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/publisher-pubdev/releases/download/v0.1.3/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/publisher-pubdev/releases/download/v0.1.3/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "f0524bb4c3ea56e185a53638298000b36d7f7e4ecad5f20604ca1666ca67a25f",
+            "linux_arm64": "5ed02e62cc8657c1e6e5d6b7f08a604f821903bf60a6066cabf30aec211f38cd",
+            "darwin_amd64": "d9dc098794a738637d5abf8638b76c000f3a63c0604d2e41b21281d4e3825ac4",
+            "darwin_arm64": "2587aa4813c6a78488340076295e52b9da3af8b7654719f57085a84eaa3de031",
+            "windows_amd64": "f9fa01b012d40eea7610201d2dd7519ac34b8ca025cdd6d9fc0765e1ee6ec1e2",
+            "windows_arm64": "76b754d7d2cfe957249c4b61a1ec1db493e5a8c13e2d4504e873486952641145"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.1.3 (2026-12-24)\n\n### Other Changes\n\n* **patch:** update ghcr.io/jdx/mise docker tag to v2026.12.16 (#22)\n* **mise:** update module go:github.com/golangci/golangci-lint/v2/cmd/golangci-lint to v2.16.0 (#15)\n* **mise:** update dependency github:semrels/semrel to v0.32.0 (#14)\n* **major:** update module go.yaml.in/yaml/v3 to v4 (#16)"
+        },
+        {
           "version": "0.1.2",
           "releaseDate": "2026-12-23T10:08:21Z",
           "downloadUrl": "https://github.com/SemRels/publisher-pubdev/releases/download/v0.1.2/plugin-linux-amd64",
@@ -53379,6 +53460,33 @@
         "rubygems"
       ],
       "versions": [
+        {
+          "version": "0.1.3",
+          "releaseDate": "2026-12-24T10:21:03Z",
+          "downloadUrl": "https://github.com/SemRels/publisher-rubygems/releases/download/v0.1.3/plugin-linux-amd64",
+          "downloadUrls": {
+            "darwin_amd64": "https://github.com/SemRels/publisher-rubygems/releases/download/v0.1.3/plugin-darwin-amd64",
+            "darwin_arm64": "https://github.com/SemRels/publisher-rubygems/releases/download/v0.1.3/plugin-darwin-arm64",
+            "linux_amd64": "https://github.com/SemRels/publisher-rubygems/releases/download/v0.1.3/plugin-linux-amd64",
+            "linux_arm64": "https://github.com/SemRels/publisher-rubygems/releases/download/v0.1.3/plugin-linux-arm64",
+            "windows_amd64": "https://github.com/SemRels/publisher-rubygems/releases/download/v0.1.3/plugin-windows-amd64.exe",
+            "windows_arm64": "https://github.com/SemRels/publisher-rubygems/releases/download/v0.1.3/plugin-windows-arm64.exe"
+          },
+          "checksums": {
+            "linux_amd64": "b11289f60ba0e8073aa930b91c8d9c3e0c6f3d83ff7f8285169b67fd58fb6834",
+            "linux_arm64": "9079183e4b49a13e309cf92c3ef5a94f888e378481812a8afbdb165a021617e9",
+            "darwin_amd64": "3ffae2647590c2cf7e26863e68941e489c2ddbef9f182924c4eb247a680e1d45",
+            "darwin_arm64": "a00b441c1969e91cb82a03b7d6fd9b36cf27a77470addac833b144df784c4707",
+            "windows_amd64": "01323937909d9b92b175764250b073dcd5b99a1c0f670d1fb5be9e3648dcd585",
+            "windows_arm64": "73558d766318c1d3903283572a67ccc222091e5ccfc26451bc8627b2d88c84ee"
+          },
+          "prerelease": false,
+          "compatibility": {
+            "minSemrelVersion": "0.15.0",
+            "gRPCVersion": "v1"
+          },
+          "changelog": "## v0.1.3 (2026-12-24)\n\n### Other Changes\n\n* **mise:** update dependency github:semrels/semrel to v0.32.1 (#21)\n* **mise:** update dependency github:semrels/semrel to v0.32.0 (#14)\n* **mise:** update module go:github.com/golangci/golangci-lint/v2/cmd/golangci-lint to v2.16.0 (#15)\n* **major:** update module go.yaml.in/yaml/v3 to v4 (#16)"
+        },
         {
           "version": "0.1.2",
           "releaseDate": "2026-12-23T09:57:42Z",
